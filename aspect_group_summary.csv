@@ -1,0 +1,97 @@
+product_category,grouped_aspect,total_mentions,expression_count,example_expressions
+Books,Unclassified,26911,4339,abandoned | abilities | ability | able read | abnormal | abroad | absolute | absolutely | absolutely love | absolutely loved
+Health_and_Household,Unclassified,25688,4414,aa batteries | aa batteries adapter | aa batteries included | aa batteries micro | aaa batteries | aaa batteries cable | aaa batteries connection | aaa batteries included | aaa batteries lcd | aaa batteries led
+Beauty_and_Personal_Care,Unclassified,11764,2384,absolutely | absolutely hate | absolutely love | absorb | absorbed | absorbed quickly | absorbs | absorbs doesn | absorbs doesn leave | absorbs pretty
+Toys_and_Games,Unclassified,8616,1845,aaa batteries | ability | absence | absolute | absolutely | absolutely love | absolutely loved | accessories | accompanying | accuracy
+All_Beauty,Unclassified,8274,1771,able leave | able make | able wear | absolutely | absolutely hate | absolutely love | absorb | absorbed | absorbs | absorbs easily
+Amazon_Fashion,Unclassified,8162,1706,absolutely | absolutely recommend | accented | accents | accepted | accessory | accommodate | accordingly | accurate | acrylic
+Baby_Products,Unclassified,7631,1684,able let | able let want | absolutely | absolutely love | absorb | absorbant | absorbency | absorbent | absorbs | absorbs quickly
+Grocery_and_Gourmet_Food,Unclassified,7180,1526,able use | absolute | absolutely | accept | accept free | accept free products | according | according friend | according friend tasty | accurate
+Clothing_Shoes_and_Jewelry,Unclassified,6741,1427,absolutely | absolutely love | accurate | actual | actually | added | addition | additional | adequate | adjust
+Health_and_Personal_Care,Unclassified,6117,1345,absolute | absolutely | absorbed | absorption | account | accumulate | accurate | active | actually | added
+Software,Unclassified,3942,957,able watch | absolutely | absolutely love | accept | access | account | accountant | accounts | accurate | activate
+Appliances,Unclassified,2232,570,able use | absolutely | accept | accept free | accept free products | accurate | actually | actually purchased | actually purchased pour | additional
+Home_and_Kitchen,Unclassified,1978,542,absolutely | accommodate | actual | actually | addition | adjust | adorable | advertised | affordable | afraid
+Cell_Phones_and_Accessories,Unclassified,1606,426,absolutely | absolutely love | actually | added | additional | adequate | adhesive | adjusted | air bubble | air bubbles
+Electronics,Unclassified,1249,365,accessories | actually | adapter | adding | advertised | aftermarket | aftermarket radio | alarm | allow | allowed
+Health_and_Household,Display,389,37,adapter display | adapter display large | angle display | angle display makes | asobilor large display | average feature display | batteries lcd display | bluetooth angle display | cable adapter display | display
+Health_and_Household,Price,293,54,cabinet current price | current price | current price bottles | current price come | current price comes | current price competitive | current price competitively | current price expensive | current price minus | current price plus
+Beauty_and_Personal_Care,Price,273,57,adhere current cost | budge current price | colors current price | comes price | current cost | current price | current price bit | current price comes | current price competitive | current price competitively
+Health_and_Household,Battery,163,21,addition battery | addition battery operation | battery level | battery operated | battery operated aaa | battery operated ac | battery operated addition | battery operated batteries | battery operated stars | battery operation
+Baby_Products,Price,87,26,best price | better price | china current price | current price | current price comes | current price competitively | current price high | current price minus | especially price | fisher price
+Grocery_and_Gourmet_Food,Price,76,23,coffee price | current price | current price comes | current price minus | current price ounces | current price reasonable | fair price | flavor great price | good price | great price
+Cell_Phones_and_Accessories,Display,68,9,glass screen | great screen | new screen | phone screen | screen | screen phone | screen protector | screen protectors | touch screen
+All_Beauty,Price,49,16,current price | current price pricey | current price reasonable | discounted price | discounted price exchange | excellent price | good price | great price | price amazon | price exchange
+Toys_and_Games,Build Quality,39,5,build | build lego | durability | just loves build | loves build
+Toys_and_Games,Price,29,12,amazon price | buy price | current price | current price minus | decent price | fisher price | low price | price minus | price point | price really
+Health_and_Personal_Care,Price,23,9,current price | good price | price easy | price easy use | price good | price right | product price | reasonable price | worth price
+Electronics,Audio,22,6,audio | better sound quality | great sound quality | home audio | sound quality | speaker
+Software,Display,21,3,display | screen | screen shots
+Amazon_Fashion,Price,16,5,great price | price good | price point | price reasonable | sure price
+Home_and_Kitchen,Price,16,6,excellent price | good price | good value price | great value price | quality price | value price
+Health_and_Household,Design,16,5,cuff design | cuff design does | design does | design does allow | unit cuff design
+Toys_and_Games,Display,13,2,display | want display
+Health_and_Personal_Care,Noise,13,3,block noise | noise | noise canceling
+Toys_and_Games,Noise,11,3,doesn make noise | make noise | noise
+Health_and_Household,Noise,10,2,noise | white noise
+Toys_and_Games,Delivery,9,3,fast shipping | shipping | shipping box
+Appliances,Display,9,2,display | screen
+Electronics,Display,9,2,screen | screen tv
+Amazon_Fashion,Design,8,4,appearance | design just | design looks | nice design
+All_Beauty,Delivery,8,2,fast shipping | shipping
+Health_and_Household,Delivery,8,4,delivery quick | price right delivery | right delivery | right delivery quick
+Health_and_Personal_Care,Delivery,7,3,fast delivery | quick delivery | shipping
+Clothing_Shoes_and_Jewelry,Price,7,3,especially price | good price | quality price
+Books,Build Quality,7,1,build
+Home_and_Kitchen,Delivery,7,2,fast shipping | shipping
+Health_and_Household,Build Quality,7,3,build | medium build | use medium build
+Grocery_and_Gourmet_Food,Delivery,6,2,fast delivery | shipping
+Electronics,Price,6,3,best price | good price | price wasn
+Software,Price,6,3,great price | price time | worth price
+Baby_Products,Design,6,3,cute design | great design | unique design
+Appliances,Price,5,2,beat price | good price
+All_Beauty,Charging,5,1,charging
+All_Beauty,Build Quality,5,1,build
+Cell_Phones_and_Accessories,Delivery,5,2,fast shipping | shipping
+Books,Design,5,1,appearance
+Electronics,Charging,5,1,charging
+Electronics,Camera,5,1,camera
+Cell_Phones_and_Accessories,Price,5,2,case price | value price
+Beauty_and_Personal_Care,Design,5,2,appearance | new design
+Baby_Products,Display,5,2,display | screen
+Baby_Products,Delivery,4,2,fast shipping | shipping
+Appliances,Delivery,4,1,shipping
+Health_and_Household,Charging,4,1,charging
+Clothing_Shoes_and_Jewelry,Delivery,4,2,shipping | slow shipping
+Health_and_Personal_Care,Build Quality,4,1,build
+Software,Camera,3,1,camera
+Clothing_Shoes_and_Jewelry,Display,3,1,screen
+Cell_Phones_and_Accessories,Battery,3,1,battery pack
+Toys_and_Games,Design,3,1,appearance
+Books,Display,3,1,screen
+Books,Price,3,1,price book
+Cell_Phones_and_Accessories,Charging,3,1,charging
+Appliances,Noise,3,1,noise
+Baby_Products,Noise,3,1,noise
+All_Beauty,Design,3,1,appearance
+Beauty_and_Personal_Care,Build Quality,3,1,build
+Amazon_Fashion,Build Quality,2,1,durability
+Amazon_Fashion,Noise,2,1,noise
+Amazon_Fashion,Camera,2,1,camera
+Amazon_Fashion,Delivery,2,1,shipping
+Baby_Products,Build Quality,2,1,build
+Baby_Products,Audio,2,1,audio
+Baby_Products,Battery,2,1,battery pack
+All_Beauty,Display,2,1,screen
+Cell_Phones_and_Accessories,Build Quality,2,1,durability
+Books,Noise,2,1,noise
+Clothing_Shoes_and_Jewelry,Build Quality,2,1,durability
+Clothing_Shoes_and_Jewelry,Design,2,1,appearance
+Electronics,Battery,2,1,battery life
+Electronics,Delivery,2,1,shipping
+Health_and_Personal_Care,Design,2,1,appearance
+Health_and_Personal_Care,Display,2,1,screen
+Home_and_Kitchen,Design,2,1,poor design
+Software,Audio,2,1,audio
+Home_and_Kitchen,Display,2,1,screen
+Toys_and_Games,Battery,2,1,battery does

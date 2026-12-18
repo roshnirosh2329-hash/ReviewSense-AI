@@ -1,0 +1,77 @@
+﻿product_category,aspect,aspect_sentiment,review_count
+Appliances,Battery,Positive,1
+Appliances,Customer Service,Negative,1
+Appliances,Customer Service,Positive,1
+Appliances,Delivery,Neutral,3
+Appliances,Delivery,Positive,7
+Appliances,Design,Neutral,2
+Appliances,Design,Positive,3
+Appliances,Packaging,Neutral,3
+Appliances,Packaging,Positive,4
+Appliances,Performance,Neutral,5
+Appliances,Performance,Positive,7
+Appliances,Price,Negative,1
+Appliances,Price,Neutral,7
+Appliances,Price,Positive,13
+Appliances,Quality,Negative,2
+Appliances,Quality,Neutral,1
+Appliances,Quality,Positive,5
+Cell_Phones_and_Accessories,Battery,Negative,1
+Cell_Phones_and_Accessories,Battery,Neutral,3
+Cell_Phones_and_Accessories,Battery,Positive,7
+Cell_Phones_and_Accessories,Customer Service,Negative,1
+Cell_Phones_and_Accessories,Customer Service,Positive,2
+Cell_Phones_and_Accessories,Delivery,Negative,1
+Cell_Phones_and_Accessories,Delivery,Neutral,2
+Cell_Phones_and_Accessories,Delivery,Positive,3
+Cell_Phones_and_Accessories,Design,Negative,1
+Cell_Phones_and_Accessories,Design,Neutral,2
+Cell_Phones_and_Accessories,Design,Positive,18
+Cell_Phones_and_Accessories,Packaging,Neutral,3
+Cell_Phones_and_Accessories,Packaging,Positive,2
+Cell_Phones_and_Accessories,Performance,Negative,3
+Cell_Phones_and_Accessories,Performance,Neutral,4
+Cell_Phones_and_Accessories,Performance,Positive,2
+Cell_Phones_and_Accessories,Price,Negative,2
+Cell_Phones_and_Accessories,Price,Neutral,4
+Cell_Phones_and_Accessories,Price,Positive,14
+Cell_Phones_and_Accessories,Quality,Negative,1
+Cell_Phones_and_Accessories,Quality,Neutral,5
+Cell_Phones_and_Accessories,Quality,Positive,13
+Electronics,Battery,Neutral,5
+Electronics,Battery,Positive,4
+Electronics,Customer Service,Negative,1
+Electronics,Customer Service,Positive,7
+Electronics,Delivery,Negative,2
+Electronics,Delivery,Positive,3
+Electronics,Design,Negative,2
+Electronics,Design,Positive,12
+Electronics,Packaging,Neutral,1
+Electronics,Packaging,Positive,2
+Electronics,Performance,Negative,2
+Electronics,Performance,Neutral,6
+Electronics,Performance,Positive,2
+Electronics,Price,Neutral,1
+Electronics,Price,Positive,18
+Electronics,Quality,Negative,3
+Electronics,Quality,Neutral,5
+Electronics,Quality,Positive,13
+Home_and_Kitchen,Battery,Negative,2
+Home_and_Kitchen,Battery,Positive,2
+Home_and_Kitchen,Customer Service,Positive,6
+Home_and_Kitchen,Delivery,Negative,3
+Home_and_Kitchen,Delivery,Neutral,3
+Home_and_Kitchen,Delivery,Positive,9
+Home_and_Kitchen,Design,Negative,6
+Home_and_Kitchen,Design,Neutral,2
+Home_and_Kitchen,Design,Positive,34
+Home_and_Kitchen,Packaging,Negative,5
+Home_and_Kitchen,Packaging,Positive,7
+Home_and_Kitchen,Performance,Neutral,1
+Home_and_Kitchen,Performance,Positive,2
+Home_and_Kitchen,Price,Negative,1
+Home_and_Kitchen,Price,Neutral,4
+Home_and_Kitchen,Price,Positive,16
+Home_and_Kitchen,Quality,Negative,6
+Home_and_Kitchen,Quality,Neutral,3
+Home_and_Kitchen,Quality,Positive,20
