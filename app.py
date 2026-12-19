@@ -470,72 +470,153 @@ def plot_theme(fig, height=340):
 cleaned_raw = load_csv("cleaned_reviews.csv")
 aspect_raw = load_csv("aspect_reviews.csv")
 sentiment_raw = load_csv("enhanced_sentiment_results.csv")
-
 category_aspect = load_csv("category_aspect_summary.csv")
 
 reviews = standardize(cleaned_raw)
 aspects = standardize(aspect_raw)
 sentiments = standardize(sentiment_raw)
 
-if not sentiment_raw.empty and "review_index" in sentiment_raw.columns:
-    review_source = cleaned_raw.copy().reset_index(drop=True)
+# Prepare original review lookup
+original = cleaned_raw.copy().reset_index(drop=True)
 
-    if "review_index" not in review_source.columns:
-        review_source["review_index"] = review_source.index
+if not original.empty:
+    original["review_index"] = original.index
 
-    review_details = standardize(review_source)
-    review_details["review_index"] = review_source["review_index"].values
+# Prepare aspect-level sentiment data
+if (
+    not sentiment_raw.empty
+    and not original.empty
+    and "review_index" in sentiment_raw.columns
+):
+    sentiment_source = sentiment_raw.copy()
 
-    aspect_source = sentiment_raw.copy()
-    aspect_source["review_index"] = pd.to_numeric(
-        aspect_source["review_index"], errors="coerce"
+    sentiment_source["review_index"] = pd.to_numeric(
+        sentiment_source["review_index"],
+        errors="coerce"
     )
 
-    aspect_source = aspect_source.merge(
-        review_details,
-        on="review_index",
-        how="left",
-        suffixes=("", "_original")
+    original_lookup = original.set_index("review_index")
+
+    # Add original review fields only when they are missing
+    field_mapping = {
+        "review_text": "Review",
+        "title": "Title",
+        "product_category": "Category",
+        "rating": "Rating",
+        "review_date": "Date",
+        "product_id": "Product ID"
+    }
+
+    aspect_data = pd.DataFrame(index=sentiment_source.index)
+
+    for source_column, output_column in field_mapping.items():
+
+        if source_column in sentiment_source.columns:
+            values = sentiment_source[source_column]
+
+        elif source_column in original_lookup.columns:
+            values = sentiment_source["review_index"].map(
+                original_lookup[source_column]
+            )
+
+        else:
+            values = pd.Series(
+                [None] * len(sentiment_source),
+                index=sentiment_source.index
+            )
+
+        if output_column == "Rating":
+            aspect_data[output_column] = pd.to_numeric(
+                values, errors="coerce"
+            )
+
+        elif output_column == "Date":
+            aspect_data[output_column] = pd.to_datetime(
+                values, errors="coerce"
+            )
+
+        else:
+            aspect_data[output_column] = (
+                values.fillna("").astype(str)
+            )
+
+    # Aspect and sentiment labels
+    aspect_column = (
+        "grouped_aspect"
+        if "grouped_aspect" in sentiment_source.columns
+        else None
     )
 
-    aspect_data = standardize(aspect_source)
+    sentiment_column = (
+        "aspect_sentiment"
+        if "aspect_sentiment" in sentiment_source.columns
+        else None
+    )
 
-    for column in ["Review", "Title", "Rating", "Date", "Product ID"]:
-        original_column = column + "_original"
+    aspect_data["Aspect"] = (
+        sentiment_source[aspect_column].fillna("General").astype(str)
+        if aspect_column else "General"
+    )
 
-        if original_column in aspect_source.columns:
-            aspect_data[column] = aspect_source[
-                original_column
-            ].fillna(aspect_data[column])
+    aspect_data["Sentiment"] = (
+        sentiment_source[sentiment_column].fillna("Unknown").astype(str).str.title()
+        if sentiment_column else "Unknown"
+    )
+
+    # Map aspect sentiment records to review-level sentiment
+    valid = sentiment_source.copy()
+
+    if sentiment_column:
+        valid = valid[
+            valid[sentiment_column].astype(str).str.strip().str.lower().isin(
+                ["positive", "negative", "neutral"]
+            )
+        ]
+
+        if not valid.empty:
+            review_sentiment = (
+                valid.groupby("review_index")[sentiment_column]
+                .agg(lambda values: values.astype(str).str.title().mode().iloc[0])
+            )
+
+            reviews["Sentiment"] = reviews.index.map(
+                review_sentiment
+            ).fillna("Unknown")
+        else:
+            reviews["Sentiment"] = "Unknown"
+
+    else:
+        reviews["Sentiment"] = "Unknown"
+
 else:
-    aspect_data = (
-        sentiments.copy()
-        if not sentiments.empty and sentiments["Aspect"].ne("General").any()
-        else aspects.copy()
-    )
+    aspect_data = aspects.copy() if not aspects.empty else sentiments.copy()
+
+# Normalize sentiment labels
+for frame in [reviews, aspect_data]:
+    if not frame.empty and "Sentiment" in frame.columns:
+        frame["Sentiment"] = (
+            frame["Sentiment"]
+            .fillna("Unknown")
+            .astype(str)
+            .str.strip()
+            .str.title()
+        )
+
+# Remove empty reviews
+if not reviews.empty:
+    reviews["Review"] = reviews["Review"].fillna("").astype(str)
+    reviews = reviews[
+        reviews["Review"].str.strip().ne("")
+    ].copy()
 
 if reviews.empty:
-    st.error(
-        "No cleaned reviews were found. Check "
-        "data/processed/cleaned_reviews.csv."
-    )
+    st.error("No cleaned reviews found. Check cleaned_reviews.csv.")
     st.stop()
 
-if not sentiments.empty:
-    sentiment_lookup = (
-        sentiments.drop_duplicates("Review")
-        .set_index("Review")["Sentiment"]
-    )
-
-    missing = reviews["Sentiment"].isin(["Unknown", ""])
-
-    reviews.loc[missing, "Sentiment"] = (
-        reviews.loc[missing, "Review"]
-        .map(sentiment_lookup)
-        .fillna("Unknown")
-    )
-
-
+st.success(
+    f"Loaded {len(reviews):,} reviews and "
+    f"{len(aspect_data):,} aspect sentiment records."
+)
 # -------------------- SIDEBAR --------------------
 
 PAGES = [
