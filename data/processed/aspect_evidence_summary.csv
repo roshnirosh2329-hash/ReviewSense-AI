@@ -1,0 +1,24 @@
+﻿product_category,grouped_aspect,total_mentions,positive_count,negative_count,neutral_count,average_sentiment,negative_percentage,positive_percentage
+Home_and_Kitchen,Design,2,0,2,0,-0.4767,100.0,0.0
+Appliances,Noise,3,0,2,1,-0.1347,66.67,0.0
+Electronics,Delivery,2,1,1,0,-0.0616,50.0,50.0
+Electronics,Camera,5,3,1,1,0.0423,20.0,60.0
+Electronics,Display,7,3,1,3,0.1759,14.29,42.86
+Electronics,Audio,11,8,1,2,0.4284,9.09,72.73
+Cell_Phones_and_Accessories,Display,23,14,2,7,0.2485,8.7,60.87
+Appliances,Display,5,3,0,2,0.2942,0.0,60.0
+Home_and_Kitchen,Delivery,5,3,0,2,0.297,0.0,60.0
+Electronics,Charging,4,0,0,4,0.0,0.0,0.0
+Electronics,Price,4,4,0,0,0.5286,0.0,100.0
+Home_and_Kitchen,Price,4,4,0,0,0.7108,0.0,100.0
+Appliances,Price,3,3,0,0,0.4404,0.0,100.0
+Cell_Phones_and_Accessories,Battery,3,3,0,0,0.531,0.0,100.0
+Cell_Phones_and_Accessories,Charging,3,2,0,1,0.2604,0.0,66.67
+Cell_Phones_and_Accessories,Delivery,3,1,0,2,0.2196,0.0,33.33
+Appliances,Delivery,2,2,0,0,0.447,0.0,100.0
+Cell_Phones_and_Accessories,Build Quality,2,1,0,1,0.1806,0.0,50.0
+Electronics,Battery,2,2,0,0,0.7862,0.0,100.0
+Home_and_Kitchen,Display,2,2,0,0,0.4666,0.0,100.0
+Cell_Phones_and_Accessories,Audio,1,1,0,0,0.5267,0.0,100.0
+Cell_Phones_and_Accessories,Camera,1,1,0,0,0.128,0.0,100.0
+Home_and_Kitchen,Battery,1,1,0,0,0.4033,0.0,100.0

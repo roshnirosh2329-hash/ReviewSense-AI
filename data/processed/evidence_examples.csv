@@ -1,0 +1,98 @@
+﻿product_category,grouped_aspect,aspect_evidence,aspect_sentiment,sentiment_score,product_id,matched_expressions,evidence_count,review_index
+Appliances,Price,Good price for coffee filters.,Positive,0.4404,B003AXVADA,good price,1,23
+Appliances,Noise,They stopped the loud screeching noise that was coming from our dryer since the old ones were away.,Negative,-0.2263,B07PJTSTWV,noise,1,58
+Appliances,Delivery,They were half the price with free prime shipping vs the online parts store!,Positive,0.5562,B07PJTSTWV,shipping,1,58
+Appliances,Display,Like that the bottom is screen like the sides.,Positive,0.6124,B07RNJY499,screen,1,60
+Appliances,Noise,"it is noisy, it's more of a white noise than anything else.",Negative,-0.1779,B08R58Z27X,noise,1,79
+Appliances,Display,It's easy to adjust the temperature with the digital display.,Positive,0.4404,B08JNS4F9Z,display,1,81
+Appliances,Display,"When doing that, that sometimes dislodges the little filter screen.",Neutral,0.0,B07SHKBXP5,screen,1,84
+Appliances,Delivery,"The fact that the seller does not pay for return shipping makes me to believe they do not back up their product (our local post office told us that | the package is super light--which would normally qualify for 1st class shipping--this item's oversized packaging requires it be returned via Priority shipping, costing nearly $11).",Positive,0.3378,B07Z2RX4MR,shipping,2,102
+Appliances,Price,Good price and seems to do the job except it leaves behind a slightly metallic taste to the water.,Positive,0.4404,B0BVFV4JD7,good price,1,138
+Appliances,Noise,"And Those made noise, and the paint would rub off, and I had to paint them a few more times.",Neutral,0.0,B09LM3ZW5N,noise,1,144
+Appliances,Price,Good price,Positive,0.4404,B06Y24QGGB,good price,1,146
+Appliances,Display,"This VICKS HEALTHCHECK HUMIDITY AND TEMPERATURE MONITOR is a simple device that only does two things--display temperature (F. | Beneath the display screen is a printed ""key"" that explains the ranges of relative humidity: 0% to 30% is too dry (dry eyes, nose & throat); 30% to 50% is the comfort zone (healthy breathing); and 50% to 85% is too humid for everyday (best for coughs & colds). | Out of the box, the monitor took a few hours to display the correct room temperature | More importantly, the relative humidity display is totally consistent with the automatic humidity settings on my new whole-room humidifier.",Positive,0.4183,B0000TN7NS,display | screen,5,156
+Appliances,Display,"Once shut these will store in whatever method you usually use- box, basket, display rack etc.",Neutral,0.0,B09W3YPC6N,display,1,189
+Cell_Phones_and_Accessories,Display,The YouTube video helped a ton with installing the new screen. | Highly recommend using a how to video when replacing your screen. | I did use additional tools from my home to successfully installed a new screen. | The glass Screen for the iPhone was beautiful and worked great. | The screen protector that was additional came cracked (Not a big deal as it was extra in my eyes). | So yes I modified the screen and instructions | My screen replacement was very successful and I’m very happy with how it turned out.,Positive,0.3991,B0BBGGC8F2,glass screen | new screen | screen | screen protector,11,202
+Cell_Phones_and_Accessories,Delivery,Fast shipping was great!,Positive,0.6588,B0BX2GG16C,fast shipping | shipping,2,205
+Cell_Phones_and_Accessories,Delivery,Fast shipping & east to install!,Neutral,0.0,B09DCT39P2,fast shipping | shipping,2,206
+Cell_Phones_and_Accessories,Display,Pull the tab off and lay the glass screen on the phone. | Took ten minutes and I have no bubbles or dust under the screen from what I can see.,Negative,-0.0987,B00UH8KUMS,glass screen | screen,3,219
+Cell_Phones_and_Accessories,Charging,Fast charging,Neutral,0.0,B085HFJCKW,charging,1,223
+Cell_Phones_and_Accessories,Display,"Screen is small and phone is slow, laggy and won't charge",Neutral,0.0,B07WLLLTNZ,screen,1,235
+Cell_Phones_and_Accessories,Display,Nice phone with decent sized screen.,Positive,0.4215,B08J4JYD47,screen,1,236
+Cell_Phones_and_Accessories,Display,"Doesn't cover the entire screen, does its job of being a reflective surface",Neutral,0.0,B00O2HJNJG,screen,1,250
+Cell_Phones_and_Accessories,Display,"Wished the front part extended above the screen of my phone, so I wouldn't have to worry about scratches.",Positive,0.3412,B00KKRRT0C,screen,1,253
+Cell_Phones_and_Accessories,Display,The screen protector is complicated to put on,Neutral,0.0,B0BST1WHNG,screen | screen protector,2,275
+Cell_Phones_and_Accessories,Display,playing a game tapping on the screen.,Positive,0.2023,B09TZQDTLQ,screen,1,290
+Cell_Phones_and_Accessories,Display,Works well with fingerprint reader and touch screen. | Also the first set I got didn't stick to the screen and just popped off like the glue was old.,Positive,0.3025,B0BC1R1LLF,screen | touch screen,3,291
+Cell_Phones_and_Accessories,Display,"Once it was on the phone, the touch screen didn’t work properly. | It would take multiple “.touches “ to get the screen to recognize the “touch”.",Neutral,0.0,B0B7N6BZ2G,screen | touch screen,3,296
+Cell_Phones_and_Accessories,Delivery,Quick shipping!,Neutral,0.0,B08VHWV56Q,shipping,1,304
+Cell_Phones_and_Accessories,Display,One to clean the screen and one to dry it.,Positive,0.4019,B08VHWV56Q,screen,1,304
+Cell_Phones_and_Accessories,Display,Good screen protector.,Positive,0.4404,B07FM7YVS3,screen | screen protector,2,306
+Cell_Phones_and_Accessories,Display,The price was also great for two screen protectors. | Touch screen works great with this and so far it seems durable protectong the screen.,Positive,0.6249,B0BST1WHNG,screen | screen protectors | touch screen,4,309
+Cell_Phones_and_Accessories,Display,"I've had this for a year now and it's saved my screen from lots of bumps, hits, and scratches.",Positive,0.4215,B016CDCAQA,screen,1,313
+Cell_Phones_and_Accessories,Camera,even the word boys is cut out to ensure room for the camera.,Positive,0.128,B091C162PV,camera,1,314
+Cell_Phones_and_Accessories,Build Quality,I haven't had this long enough to comment on durability.,Neutral,0.0,B087JM5JK7,durability,1,316
+Cell_Phones_and_Accessories,Display,"SCREEN PROTECTOR ISN'T GOOD, CASE IS OK",Negative,-0.0531,B06XXR99Q6,screen | screen protector,2,324
+Cell_Phones_and_Accessories,Charging,Highly recommend for anyone looking for a charging station.,Positive,0.4201,B0B3RKHQ5X,charging,1,333
+Cell_Phones_and_Accessories,Battery,"I have a relatively new iPhone XR, and the battery life is far superior to my old iPhone 5S, it still will wear down, especially if I am using the video feature when I am out and about.",Positive,0.5423,B07KWX2MHJ,battery life,1,335
+Cell_Phones_and_Accessories,Battery,This is a great extended battery pack.,Positive,0.6249,B07PFMJ3XG,battery pack,1,336
+Cell_Phones_and_Accessories,Audio,And the name Panasonic assures sound quality as well.,Positive,0.5267,B00L47Q4HG,sound quality,1,339
+Cell_Phones_and_Accessories,Build Quality,I like the durability and the stand.,Positive,0.3612,B098QD9V45,durability,1,346
+Cell_Phones_and_Accessories,Display,Scratch 1 Screen Protector. | I let the screen protector cure from 1PM to 0600 next day.,Neutral,0.0,B07H36MNN1,screen | screen protector,4,353
+Cell_Phones_and_Accessories,Display,"Followed directions, even cleaned it screen with my Glass cleaner (new) rag. | I have updated the rating based on the assistance and what seems like a bit more improved screen protector. | The shower was running to put some humidity in the air, I used rubbing alcohol after the screen cleaner and we vacuumed the room prior.",Positive,0.4434,B074YXH9WX,screen | screen protector,4,358
+Cell_Phones_and_Accessories,Display,"Great privacy screen, accurate cut and very easy to install.",Positive,0.7346,B07X8LK9WZ,screen,1,360
+Cell_Phones_and_Accessories,Display,ive never cracked a screen before ..,Neutral,0.0,B01EBHQJH0,screen,1,376
+Cell_Phones_and_Accessories,Display,ive been using cell phones for yearsssssssssssssssss and NEVER once broke a screen and im disappointed that this was no better (bubble wise and lint wise) than the cheaper ones .....,Positive,0.4635,B01EBI0LQY,screen,1,377
+Cell_Phones_and_Accessories,Display,Ive had it on my phone 1 day & now I've got to spend $100 for a new screen. | My daughter dropped my phone & my screen cracked in 3 places.,Neutral,0.0,B07BFPKTYG,new screen | screen,3,386
+Cell_Phones_and_Accessories,Battery,Will couple this will a battery pack. | It will also work good to strap it to top of his backpack and get a longer cable to place battery pack inside the top pocket of his pack to be able to take advantage of the sunny spots on the trail.,Positive,0.4259,B012YZXMZS,battery pack,2,392
+Cell_Phones_and_Accessories,Display,Skinomi is my go to for screen protectors. | they provide amazing coverage/protection & your phone still remains fully functional when using touch screen (especially with fingerprint touch). | I will always recommend Skinomi to anyone looking for a great quality screen protector.,Positive,0.4503,B09SGVDM8Q,screen | screen protector | screen protectors | touch screen,6,393
+Cell_Phones_and_Accessories,Charging,Fits the phone like a glove & doesn't prohibit wireless charging.,Positive,0.3612,B00PG7ITIC,charging,1,396
+Cell_Phones_and_Accessories,Display,I have tried so many screen protectors in my life | This screen protector is easy to apply & from what I can tell is very durable.,Positive,0.2202,B00NAJ07QU,screen | screen protector | screen protectors,4,398
+Electronics,Delivery,Idk if they were damaged in shipping or what,Negative,-0.5106,B07N69T6TM,shipping,1,401
+Electronics,Charging,It doesn’t come with a charging base,Neutral,0.0,B07CML419K,charging,1,405
+Electronics,Audio,first is sound quality.,Neutral,0.0,B0047T79VS,sound quality,1,413
+Electronics,Camera,I am not sure how much protection this provides - certainly less than a camera bag -,Positive,0.1124,B08P3VMW76,camera,1,425
+Electronics,Audio,Sound quality of my dt 990 much improved compared to just hooking up to my phone.,Positive,0.4767,B08932J7NC,sound quality,1,432
+Electronics,Charging,Fast charging,Neutral,0.0,B08BRJ98H3,charging,1,444
+Electronics,Audio,Great sound quality.,Positive,0.6249,B09HDZ8FQY,great sound quality | sound quality,2,452
+Electronics,Display,No ceiling or wall mounting hardware included for the screen.,Negative,-0.296,B00852JEPW,screen,1,456
+Electronics,Charging,The charging light is visible as there is an opening for it built into the case so you can see when it is light up red or green and the charging port is accessible so you don’t have to remove them to charge them.,Neutral,0.0,B09DSSQ52Q,charging,1,465
+Electronics,Display,The projection screen itself is not wrinkle free and the stand is super flimsy. | I'm just going to end up using some heavy duty velcro strips to hang the screen without the stand.,Positive,0.1477,B07TPLH5YK,screen,2,468
+Electronics,Display,I love my new larger screen Kindle.,Positive,0.6369,B00VKIY9RG,screen,1,470
+Electronics,Display,just screen is a little dark.,Neutral,0.0,B083Z3QCY6,screen,1,484
+Electronics,Camera,the camera was faulty: had to return item :(,Negative,-0.6369,B01MZ45YUU,camera,1,501
+Electronics,Camera,Great camera!,Positive,0.6588,B074V4CWFD,camera,1,502
+Electronics,Price,begain to loose their continuity: I read upom the TP-LINK Router and liked the specs and the price wasn't bad either: connected the first time and have not expirienced any problems even when we lost power...,Positive,0.5119,B002WBX7TQ,price wasn,1,508
+Electronics,Display,"sometimes in my room I watch movies on my computer: this adapter allows me to watch on a bigger screen: since the tv I'm using is an older model, this adapter is perfect: clear picture",Positive,0.743,B0092TGP4A,screen,1,511
+Electronics,Display,used this cable to connect office wide screen tv to my computer.,Neutral,0.0,B07BYZBG2X,screen | screen tv,2,514
+Electronics,Delivery,NO DAMAGE IN SHIPPING AND ARIVED WITH IN THE TIME SPECIFICED.,Positive,0.3875,B003UT2C4U,shipping,1,517
+Electronics,Price,This is exactly what we needed for our new Arlo Cameras and the best price!,Positive,0.6696,B071CMGRLL,best price,1,521
+Electronics,Audio,Good picture and better sound quality than I expected.,Positive,0.7003,B0945WPX5W,better sound quality | sound quality,2,532
+Electronics,Audio,This is a great little speaker. | There are more expensive speakers available that have better sound quality -,Positive,0.5019,B0B3T4JWN9,better sound quality | sound quality | speaker,3,535
+Electronics,Battery,Very good battery life as well.,Positive,0.6478,B0B3T4JWN9,battery life,1,535
+Electronics,Audio,Easy to use - great battery life - pretty good sound for such a small speaker!,Positive,0.9245,B0935ZDCYD,speaker,1,537
+Electronics,Battery,Easy to use - great battery life - pretty good sound for such a small speaker!,Positive,0.9245,B0935ZDCYD,battery life,1,537
+Electronics,Display,Really fast and has a crisp/clear display,Neutral,0.0,B075LX7S6B,display,1,538
+Electronics,Camera,I don’t want this camera if I can’t get more than 12 seconds of video.,Positive,0.0772,B09V28P31X,camera,1,544
+Electronics,Audio,Easy to use good sound quality nice and small perfect For the deck,Positive,0.9062,B0BW4PFM58,sound quality,1,551
+Electronics,Audio,do discernable lag in spite of 30' length good audio and video quality,Negative,-0.4404,B08N51H3LB,audio,1,554
+Electronics,Charging,We are continuing to use it at our charging station.,Neutral,0.0,B0BRKGSJKH,charging,1,559
+Electronics,Camera,"not for the camera I got it for, it's too big.",Neutral,0.0,B00IYM0Y2A,camera,1,564
+Electronics,Price,Best price drive and it's FAST.,Positive,0.6369,B09KM3BZSS,best price,1,579
+Electronics,Price,This would be ok if the price wasn't so high and it wasn't advertised as having it.,Positive,0.296,B0992TJFM3,price wasn,1,580
+Electronics,Audio,I have 2 JBL and an LG portable Bluetooth speaker and this was too large for any of them.,Neutral,0.0,B07ZWCTNJH,speaker,1,581
+Electronics,Audio,"I have an LG SK9Y and I ran the speaker level inputs from the stock subwoofer out of that and into one channel of this device, then ran a short Shielded RCA to the LFE input on the Klipsch 12"" 450 watt home audio subwoofer and it works wonderfully.",Positive,0.5994,B07VKFSLKN,audio | home audio | speaker,3,582
+Electronics,Audio,this is the first home audio product I have owned of theirs and I am super happy. | I removed the speaker cables and fed them into a Low level line converter and that runs to the LFE input on the subwoofer. | I would recommend this sub for any home audio system.,Positive,0.4188,B00MJ1YR8Y,audio | home audio | speaker,5,583
+Home_and_Kitchen,Display,I like that it’s loud enough that if my pups are outside & I am in my living room or just outside on my patio with them & my screen door is open then they & often I can still hear it.,Positive,0.3612,B08CSZDXZY,screen,1,603
+Home_and_Kitchen,Display,The mesh screen is perfect for dangle earrings.,Positive,0.5719,B00SI2PUXE,screen,1,620
+Home_and_Kitchen,Price,Good price.,Positive,0.4404,B01AJKV5U4,good price,1,627
+Home_and_Kitchen,Delivery,Fast shipping!,Neutral,0.0,B08KVN4NS3,fast shipping | shipping,2,638
+Home_and_Kitchen,Delivery,"Super FAST shipping too, came 2 days earlier than expected.",Positive,0.5994,B08F4JRTFR,fast shipping | shipping,2,639
+Home_and_Kitchen,Design,Poor design.,Negative,-0.4767,B013R3Q7B2,poor design,1,678
+Home_and_Kitchen,Battery,"Battery life is great and it's really light, which is important as she's very weak right now.",Positive,0.4033,B07Q4VP27M,battery life,1,746
+Home_and_Kitchen,Delivery,It would packed well and obviously didn’t happen during shipping.,Positive,0.2732,B08XZ5VGTP,shipping,1,755
+Home_and_Kitchen,Delivery,sturdy enough that they’ll survive shipping.,Neutral,0.0,B0859YKH6N,shipping,1,781
+Home_and_Kitchen,Price,Def a good product at a good price!!,Positive,0.7494,B09KSBSXV7,good price,1,782
+Home_and_Kitchen,Delivery,"They were packaged beyond well, lots of styrofoam to soften the blows of shipping and the corners were doubly protected.",Positive,0.6124,B07KGMVC9Z,shipping,1,785
+Home_and_Kitchen,Price,Excellent quality for an excellent price!,Positive,0.8268,B07KGMVC9Z,excellent price,1,785
+Home_and_Kitchen,Price,"Excellent rug for an excellent price, highly suggest!",Positive,0.8268,B0CB9K7LBB,excellent price,1,790

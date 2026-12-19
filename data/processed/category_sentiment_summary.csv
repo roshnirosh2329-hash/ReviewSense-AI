@@ -1,0 +1,13 @@
+﻿product_category,aspect_sentiment,review_count,percentage
+Appliances,Negative,4,6.06
+Appliances,Neutral,21,31.82
+Appliances,Positive,41,62.12
+Cell_Phones_and_Accessories,Negative,10,10.64
+Cell_Phones_and_Accessories,Neutral,23,24.47
+Cell_Phones_and_Accessories,Positive,61,64.89
+Electronics,Negative,10,11.24
+Electronics,Neutral,18,20.22
+Electronics,Positive,61,68.54
+Home_and_Kitchen,Negative,23,17.42
+Home_and_Kitchen,Neutral,13,9.85
+Home_and_Kitchen,Positive,96,72.73
