@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;width:100%;min-height:100%;background:transparent;color:white;font-family:Arial,sans-serif;overflow-x:hidden}
+.aira-container{width:100%;min-height:300px;padding:18px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.aira-title{color:#f5d889;font-size:27px;font-weight:700;letter-spacing:5px;margin-bottom:5px;text-shadow:0 0 12px #e8bd55}.aira-subtitle{font-size:13px;color:white;margin-bottom:20px;letter-spacing:1px}
+#airaButton{width:116px;height:116px;border-radius:50%;border:2px solid #d9eaff;background:radial-gradient(circle at 35% 25%,#547ba9,#203c64 75%);display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative;outline:none;box-shadow:0 0 8px #d9eaff,0 0 18px #8ab8ff88,0 0 35px #e8bd5555,inset 0 0 15px #ffffff22}#airaButton:before{content:"";position:absolute;inset:-8px;border:1px solid #f5d889aa;border-radius:50%;box-shadow:0 0 15px #e8bd5588;animation:ringGlow 4s ease-in-out infinite}#airaButton:after{content:"";position:absolute;inset:-15px;border:1px solid #f5d88944;border-radius:50%;animation:outerGlow 5s ease-in-out infinite}#airaButton svg{width:83px;height:83px;overflow:visible;animation:flowerFloat 4s ease-in-out infinite;filter:drop-shadow(0 0 5px #ffffff88)}.flower-rotation{transform-origin:60px 60px;animation:flowerRotate 35s linear infinite}.flower-petals{transform-origin:60px 60px;animation:petalBreath 4s ease-in-out infinite}.flower-center{transform-origin:60px 60px;animation:centerGlow 3s ease-in-out infinite alternate}#airaButton.active{box-shadow:0 0 15px #fff0bd,0 0 30px #f5d889,0 0 55px #e8bd55aa,inset 0 0 20px #ffffff44}#airaButton.active .flower-rotation{animation-duration:18s}#airaStatus{margin-top:22px;min-height:19px;color:#f5d889;font-size:13px;letter-spacing:.5px;text-shadow:0 0 9px #e8bd5588}#airaMessage{max-width:90%;margin-top:6px;min-height:17px;color:#e6dfcf;font-size:11px;line-height:1.5}
+@keyframes flowerRotate{to{transform:rotate(360deg)}}@keyframes flowerFloat{0%,100%{transform:translateY(0) scale(.98)}50%{transform:translateY(-4px) scale(1.03)}}@keyframes petalBreath{0%,100%{transform:scale(.98)}50%{transform:scale(1.035)}}@keyframes centerGlow{from{opacity:.85}to{opacity:1}}@keyframes ringGlow{0%,100%{transform:scale(.98);opacity:.5}50%{transform:scale(1.04);opacity:1}}@keyframes outerGlow{0%,100%{transform:scale(.98);opacity:.2}50%{transform:scale(1.05);opacity:.65}}
+#airaModal{display:none;width:100%;max-width:1700px;margin:24px auto 0;background:#f4f6fa;color:#19243a;border:1px solid #dce4ef;border-radius:16px;overflow:visible;text-align:left;box-shadow:0 15px 45px #0005}#airaModal.open{display:block}.modal-content{width:100%;min-height:500px;margin:0;background:#f4f6fa;color:#19243a;border-radius:16px;overflow:visible;display:flex;flex-direction:column}.modal-header{flex-shrink:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 25px;background:linear-gradient(120deg,#101f3d,#1c3965);color:white}.modal-brand h2{margin:0;color:#f5d889;font-size:23px;letter-spacing:1px}.modal-brand span{display:block;color:#d0dced;font-size:12px;margin-top:5px}#closeModal{background:#ffffff16;border:1px solid #ffffff66;color:white;border-radius:9px;width:45px;height:45px;cursor:pointer;font-size:23px;font-weight:bold}.shopping-body{flex:1;min-height:0;overflow:visible;padding:25px;overscroll-behavior:auto}.welcome{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px}.welcome h3{font-size:23px;color:#182c4b;margin:0 0 5px}.welcome p{color:#718096;font-size:13px;margin:0}.ai-badge{padding:9px 14px;border-radius:20px;background:#e7f0ff;color:#2360a7;font-size:12px;font-weight:bold}#loadingText{display:none;color:#245b99;margin:15px 0;padding:15px;background:white;border-radius:8px;font-size:13px}.section{margin:38px 0;padding-bottom:8px}.section-head h3{font-size:22px}.shopping-body{padding:30px 32px}.footer{margin-top:40px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 15px}.section-head h3{color:#1c304e;font-size:20px;margin:0}.muted{color:#748197;font-size:12px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{background:white;border:1px solid #e1e6ef;border-radius:13px;padding:14px;min-width:0;display:flex;flex-direction:column}.card:hover{box-shadow:0 9px 25px #1d355715}.image-wrap{height:190px;background:#f7f8fb;border-radius:9px;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:12px}.image-wrap img{width:100%;height:100%;object-fit:contain;padding:8px}.placeholder{color:#9aa8bb;font-size:12px;text-align:center;padding:15px}.tag{display:inline-block;width:max-content;max-width:100%;padding:5px 8px;border-radius:5px;background:#eaf1fa;color:#31577f;font-size:10px;margin:3px 3px 7px 0}.card h4{color:#1b2c47;font-size:15px;line-height:1.45;margin:4px 0 8px;overflow-wrap:anywhere}.brand{color:#738198;font-size:12px}.price{color:#183e6e;font-size:20px;font-weight:700;margin:10px 0 5px;overflow-wrap:anywhere}.detail{color:#596a81;font-size:12px;line-height:1.55;overflow-wrap:anywhere;white-space:pre-wrap;margin:5px 0}.detail b{color:#344761}.link{display:block;text-align:center;margin-top:auto;padding:11px 8px;background:#1d5da5;color:white;border-radius:8px;text-decoration:none;font-size:12px;font-weight:bold}.link:hover{background:#16477f}.verify{font-size:10px;color:#96600d;background:#fff3df;padding:5px 7px;border-radius:5px;width:max-content;margin:4px 0}.verify.yes{color:#187344;background:#e5f7ed}.panel{background:white;border:1px solid #e0e6ef;border-radius:12px;overflow:hidden;margin-top:14px}.panel-title{padding:15px 18px;background:#eaf1fa;color:#203a5c;font-size:15px;font-weight:bold}.table-wrap{overflow-x:auto}.table-wrap table{width:100%;border-collapse:collapse;min-width:520px;color:#344761}.table-wrap th,.table-wrap td{border-bottom:1px solid #e9edf3;padding:12px;text-align:left;font-size:12px;vertical-align:top;overflow-wrap:anywhere}.table-wrap th{background:#f5f7fb;color:#274b75}.table-wrap td:first-child{font-weight:bold}.insight-box{background:white;border:1px solid #e0e6ef;border-radius:12px;padding:17px;color:#4a5c73;font-size:13px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}.insight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.insight-card{background:white;border:1px solid #e0e6ef;border-radius:10px;padding:14px}.insight-card h4{margin:0 0 8px;color:#203a5c;font-size:14px}.insight-card p{margin:0;color:#596a81;font-size:12px;line-height:1.6;white-space:pre-wrap}.search-row{display:flex;gap:10px;margin:0 0 15px}#productSearch,#sortProducts{padding:12px;border:1px solid #d5dce8;border-radius:9px;background:white;color:#26364e;font-size:13px}#productSearch{flex:1;min-width:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 17px}.stat{background:white;border:1px solid #e0e6ef;border-radius:10px;padding:13px}.stat span{display:block;color:#8190a5;font-size:10px;margin-bottom:7px}.stat strong{color:#1d3557;font-size:19px;overflow-wrap:anywhere}#noProducts{display:none;padding:30px;text-align:center;background:white;border:1px dashed #cbd5e2;border-radius:12px;color:#78869a;font-size:13px}#airaAnswerText:empty{display:none}.footer{margin-top:25px;padding:14px;background:#eaf0f8;color:#64758c;border-radius:8px;text-align:center;font-size:11px;line-height:1.5}.loading-dot{display:inline-block;width:7px;height:7px;background:#d5a63e;border-radius:50%;margin-right:7px;animation:pulse 1s infinite alternate}@keyframes pulse{to{opacity:.3}}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:750px){#airaModal{padding:0;border-radius:10px}.modal-content{height:auto;border-radius:10px}.modal-header{padding:13px}.modal-brand h2{font-size:17px}.shopping-body{padding:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:9px}.image-wrap{height:145px}.card h4{font-size:13px}.price{font-size:17px}.search-row{flex-direction:column}.welcome h3{font-size:19px}.stats{gap:7px}.stat{padding:10px 8px}.stat strong{font-size:15px}.insight-grid{grid-template-columns:1fr}}@media(max-width:380px){.grid{grid-template-columns:1fr}.image-wrap{height:185px}}
+
+/* Transparent midnight-blue glass comparison table with subtle gold accents */
+.comparison-panel{background:rgba(11,40,82,.34);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(214,181,109,.42);border-radius:13px;padding:16px;margin-top:14px;color:#f4f7ff}
+.comparison-intro{margin:0 0 12px;color:#d5e2f5;font-size:13px;line-height:1.6}
+.comparison-table-wrap{width:100%;max-width:100%;overflow-x:auto;border:1px solid rgba(190,215,255,.25);border-radius:10px;background:rgba(7,27,58,.28)}
+.comparison-table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;color:#f4f7ff}
+.comparison-table th,.comparison-table td{padding:13px 14px;border-bottom:1px solid rgba(190,215,255,.18);border-right:1px solid rgba(190,215,255,.14);text-align:left;vertical-align:top;white-space:normal;overflow-wrap:anywhere;word-break:normal;line-height:1.55;font-size:13px}
+.comparison-table thead th{position:sticky;top:0;background:rgba(18,55,99,.82);color:#f2d99d;font-size:13px;font-weight:700}
+.comparison-table tbody td{background:rgba(17,49,88,.34);color:#edf4ff}
+.comparison-table tbody tr:nth-child(even) td{background:rgba(44,75,116,.32)}
+.comparison-table tbody td:first-child{font-weight:700;color:#f0d99e}
+.comparison-table tbody td:nth-child(2){font-weight:600;color:#d7e5f8}
+.comparison-table tr:hover td{background:rgba(74,111,158,.38)}
+.comparison-table tr:last-child td{border-bottom:0}
+.comparison-table th:last-child,.comparison-table td:last-child{border-right:0}
+
+
+/* ReviewSense AI: answer-only midnight blue glass theme */
+#airaModal{display:none;width:100%;max-width:1700px;margin:20px auto 0;background:rgba(7,27,58,.94);color:#f4f7ff;border:1px solid rgba(214,181,109,.42);border-radius:16px;overflow:hidden;text-align:left;box-shadow:0 15px 45px #0006;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#airaModal.open{display:block}
+.modal-content{width:100%;min-height:160px;margin:0;background:linear-gradient(145deg,rgba(7,27,58,.96),rgba(11,40,82,.94));color:#f4f7ff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+#scrollAnswerNotice{padding:13px 20px!important;background:rgba(8,42,78,.9)!important;color:#f0d99e!important;text-align:center;font-weight:700;font-size:14px;border-bottom:1px solid rgba(214,181,109,.35)!important}
+.modal-header{flex-shrink:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 25px;background:linear-gradient(120deg,#071b3a,#0b2852);color:white;border-bottom:1px solid rgba(214,181,109,.32)}
+.modal-brand h2{margin:0;color:#f0d99e;font-size:23px;letter-spacing:1px}
+.modal-brand span{display:block;color:#d5e2f5;font-size:12px;margin-top:5px}
+.shopping-body{flex:1;min-height:0;overflow:visible;padding:22px 25px;background:transparent}
+#loadingText{display:none;color:#f0d99e;margin:12px 0;padding:14px 16px;background:rgba(17,49,88,.55);border:1px solid rgba(190,215,255,.22);border-radius:10px;font-size:13px}
+#answerOnlySection{display:block!important;margin:8px 0 4px;padding:0}
+#answerOnlySection .section-head{margin:0 0 12px}
+#answerOnlySection .section-head h3{color:#f0d99e;font-size:20px;margin:0}
+#airaAnswerText{display:block;background:rgba(11,40,82,.42);border:1px solid rgba(214,181,109,.38);border-radius:13px;padding:20px;color:#f4f7ff;font-size:14px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;min-height:64px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#airaAnswerText:empty{display:block}
+.footer{margin-top:16px;padding:12px 14px;background:rgba(11,40,82,.34);border:1px solid rgba(190,215,255,.16);color:#b9cce4;border-radius:9px;text-align:center;font-size:11px;line-height:1.5}
+@media(max-width:750px){#airaModal{margin:12px auto;border-radius:11px}.modal-content{border-radius:11px}.modal-header{padding:14px}.modal-brand h2{font-size:18px}.shopping-body{padding:14px}#airaAnswerText{padding:15px;font-size:13px}}
+/* Long shining golden border */
+.aira-answer,
+.answer-container {
+    border: 2px solid #D6B56D !important;
+    border-radius: 18px;
+    box-shadow:
+        0 0 8px rgba(214, 181, 109, 0.65),
+        0 0 18px rgba(214, 181, 109, 0.35),
+        inset 0 0 8px rgba(214, 181, 109, 0.12);
+    position: relative;
+}
+
+/* Golden shine animation */
+@keyframes goldenShine {
+    0%, 100% {
+        box-shadow: 0 0 7px rgba(214, 181, 109, 0.4);
+    }
+    50% {
+        box-shadow:
+            0 0 14px rgba(255, 215, 130, 0.9),
+            0 0 28px rgba(214, 181, 109, 0.6);
+    }
+}
+
+.aira-answer,
+.answer-container {
+    animation: goldenShine 2.5s infinite ease-in-out;
+}
+</style></head>
+<body>
+<div class="aira-container"><div class="aira-title">AIRA</div><div class="aira-subtitle">Think Smart</div>
+<button id="airaButton" type="button" aria-label="Start or stop AIRA"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="petalWhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff"/><stop offset="55%" stop-color="#fffefa"/><stop offset="100%" stop-color="#e9e9e9"/></linearGradient><radialGradient id="yellowCenter"><stop offset="0%" stop-color="#fff5b5"/><stop offset="65%" stop-color="#f5d16b"/><stop offset="100%" stop-color="#d9a83c"/></radialGradient></defs><g class="flower-rotation"><g class="flower-petals" fill="url(#petalWhite)" stroke="#f4f0df" stroke-width=".45"><ellipse cx="60" cy="32" rx="7.5" ry="18"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(30 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(60 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(90 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(120 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(150 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(180 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(210 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(240 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(270 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(300 60 60)"/><ellipse cx="60" cy="32" rx="7.5" ry="18" transform="rotate(330 60 60)"/></g><g class="flower-center"><circle cx="60" cy="60" r="8.5" fill="url(#yellowCenter)"/></g></g></svg></button>
+<div id="airaStatus">Tap the flower to awaken AIRA</div><div id="airaMessage"></div></div>
+<div id="airaModal"><div class="modal-content">
+<div id="scrollAnswerNotice">✦ AIRA: Your answer is ready.</div>
+<div class="modal-header"><div class="modal-brand"><h2>✦ AIRA Answer</h2><span>Your AI-powered product research assistant</span></div></div>
+<div class="shopping-body">
+<div id="loadingText"><span class="loading-dot"></span>AIRA is preparing your answer...</div>
+<section id="answerOnlySection" class="section"><div class="section-head"><h3>✦ AIRA's Response</h3></div><div id="airaAnswerText" class="insight-box" aria-live="polite">Ask AIRA a question to get started.</div></section>
+<div class="footer">AIRA Product Intelligence · Answers are based on information available from the connected sources. If information cannot be fetched, AIRA will say so.</div>
+</div></div></div>
+<script>
+const $=id=>document.getElementById(id),button=$('airaButton'),modal=$('airaModal');
+const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+const languageOptions={'english':['English','en-IN'],'ಕನ್ನಡ':['Kannada','kn-IN'],'kannada':['Kannada','kn-IN'],'hindi':['Hindi','hi-IN'],'हिंदी':['Hindi','hi-IN'],'telugu':['Telugu','te-IN'],'తెలుగు':['Telugu','te-IN'],'tamil':['Tamil','ta-IN'],'தமிழ்':['Tamil','ta-IN'],'malayalam':['Malayalam','ml-IN'],'മലയാളം':['Malayalam','ml-IN'],'bengali':['Bengali','bn-IN'],'বাংলা':['Bengali','bn-IN'],'korean':['Korean','ko-KR'],'한국어':['Korean','ko-KR'],'한국말':['Korean','ko-KR']};
+const prompts={English:'Lovely! We will speak in English. What would you like to know?',Kannada:'ಚೆನ್ನಾಗಿದೆ! ಈಗ ಕನ್ನಡದಲ್ಲಿ ಮಾತನಾಡೋಣ. ಏನು ತಿಳಿದುಕೊಳ್ಳಲು ಬಯಸುತ್ತೀರಿ?',Hindi:'बहुत अच्छा! अब हम हिंदी में बात करेंगे। आप क्या जानना चाहेंगे?',Telugu:'చాలా బాగుంది! ఇప్పుడు తెలుగులో మాట్లాడుకుందాం. మీరు ఏమి తెలుసుకోవాలనుకుంటున్నారు?',Tamil:'மிகவும் நன்று! இனி தமிழில் பேசலாம். நீங்கள் என்ன தெரிந்து கொள்ள விரும்புகிறீர்கள்?',Malayalam:'വളരെ നല്ലത്! ഇനി നമുക്ക് മലയാളത്തിൽ സംസാരിക്കാം. നിങ്ങൾക്ക് എന്താണ് അറിയേണ്ടത്?',Bengali:'দারুণ! এবার আমরা বাংলায় কথা বলব। আপনি কী জানতে চান?',Korean:'좋아요! 이제 한국어로 이야기해요. 무엇을 알고 싶으세요?'};
+let active=false,awaitingAnswer=false,selectedLanguage='English',selectedCode='en-IN',recognition=null,voices=[],speechSession=0,lastAnswerId='',lastAnswerText='',currentAlternatives=[];
+function setStatus(a,b=''){$('airaStatus').textContent=a;$('airaMessage').textContent=b;resizeFrame()}
+function resizeFrame(){requestAnimationFrame(()=>{const h=Math.max(300,document.documentElement.scrollHeight,document.body.scrollHeight);window.parent.postMessage({isStreamlitMessage:true,type:'streamlit:setFrameHeight',height:h},'*')})}
+function sendToStreamlit(value){window.parent.postMessage({isStreamlitMessage:true,type:'streamlit:setComponentValue',value},'*')}
+function loadVoices(){if('speechSynthesis'in window)voices=window.speechSynthesis.getVoices()}if('speechSynthesis'in window){loadVoices();window.speechSynthesis.onvoiceschanged=loadVoices}
+function stopRecognition(){if(!recognition)return;const old=recognition;recognition=null;old.onresult=old.onerror=old.onend=old.onstart=null;try{old.abort()}catch(e){}}
+function stopSpeech(){speechSession++;if('speechSynthesis'in window)window.speechSynthesis.cancel();button.classList.remove('active')}
+function speak(text,code,callback){if(!active)return;if(!('speechSynthesis'in window)){if(callback)callback();return}stopRecognition();stopSpeech();const session=speechSession,u=new SpeechSynthesisUtterance(text);u.lang=code||selectedCode;const base=u.lang.split('-')[0].toLowerCase(),matching=voices.filter(v=>v.lang.toLowerCase().startsWith(base));u.voice=matching.find(v=>/female|woman|samantha|aria|jenny|zira|susan|sonia|libby/i.test(v.name))||matching[0]||null;u.rate=.88;u.pitch=1.12;button.classList.add('active');u.onend=()=>{if(!active||session!==speechSession)return;button.classList.remove('active');if(callback)callback()};u.onerror=()=>{if(active&&session===speechSession){button.classList.remove('active');if(callback)callback()}};speechSynthesis.speak(u)}
+function listen(code,stage,retry=0){if(!active||awaitingAnswer)return;if(!SpeechRecognition){setStatus('Voice recognition unavailable','Please open AIRA in Google Chrome.');return}stopRecognition();const r=new SpeechRecognition();recognition=r;r.lang=code;r.continuous=false;r.interimResults=false;r.maxAlternatives=5;r.onstart=()=>{if(recognition!==r)return;button.classList.add('active');setStatus(stage==='language'?'Listening for your language...':'AIRA is listening...',stage==='language'?'Say English, Kannada, Hindi, Telugu, Tamil, Malayalam, Bengali or Korean.':'Speak your question now.')};r.onresult=e=>{if(recognition!==r)return;const a=Array.from(e.results[0]).map(x=>x.transcript.trim()).filter(Boolean);stopRecognition();button.classList.remove('active');stage==='language'?processLanguage(a):submitQuestion(a[0]||'')};r.onerror=e=>{if(recognition!==r)return;button.classList.remove('active');if(e.error==='not-allowed'||e.error==='service-not-allowed'){stopRecognition();setStatus('Microphone permission denied','Allow microphone access in browser settings.')}};r.onend=()=>{if(recognition===r)recognition=null;button.classList.remove('active');if(active&&!awaitingAnswer&&retry<3)setTimeout(()=>{if(active&&!awaitingAnswer)listen(code,stage,retry+1)},700)};try{r.start()}catch(e){recognition=null;setStatus('Could not start microphone','Check microphone permission and try again.')}}
+function processLanguage(alts){let match=null;for(const transcript of alts){const a=transcript.toLowerCase().normalize('NFC').replace(/[.,!?;:]/g,' ').trim();for(const key of Object.keys(languageOptions)){if(a===key||a.includes(key)){match=languageOptions[key];break}}if(match)break}if(!match){speak('I did not catch the language. Please say English, Kannada, Hindi, Telugu, Tamil, Malayalam, Bengali or Korean.','en-IN',()=>listen('en-IN','language'));return}selectedLanguage=match[0];selectedCode=match[1];setStatus(selectedLanguage+' selected','Now ask your question. AIRA is ready.');sendToStreamlit({event:'language_selected',language:selectedLanguage,language_code:selectedCode});speak(prompts[selectedLanguage],selectedCode,()=>listen(selectedCode,'question'))}
+function submitQuestion(q){q=String(q||'').trim();if(!q){listen(selectedCode,'question');return}awaitingAnswer=true;stopRecognition();modal.classList.add('open');$('loadingText').style.display='block';clearDashboard();setStatus('AIRA is thinking...','Your question has been sent.');sendToStreamlit({event:'question',question:q,language:selectedLanguage,language_code:selectedCode,request_id:Date.now().toString(),submitted:true});resizeFrame()}
+function text(v){if(v===null||v===undefined||v==='')return 'Not available';if(Array.isArray(v))return v.length?v.map(x=>typeof x==='object'?JSON.stringify(x):String(x)).join('\n• '):'Not available';if(typeof v==='object'){try{return JSON.stringify(v,null,2)}catch(e){return 'Not available'}}return String(v)}
+function url(v){try{const u=new URL(v);return ['http:','https:'].includes(u.protocol)?u.href:''}catch(e){return ''}}
+function title(p){return text(p.title||p.name||p.product_name||'Product')}
+function price(p){return p.price??p.displayed_price??p.amount??null}
+function numericPrice(p){if(p.price_verified!==true||price(p)==null)return null;const n=Number(String(price(p)).replace(/[^0-9.]/g,''));return Number.isFinite(n)?n:null}
+function numericRating(p){const n=Number(p.rating);return p.rating!=null&&Number.isFinite(n)?n:null}
+function detail(parent,label,value){if(value==null||value===''||(Array.isArray(value)&&!value.length))return;const p=document.createElement('p');p.className='detail';const b=document.createElement('b');b.textContent=label+': ';p.append(b,document.createTextNode(text(value)));parent.append(p)}
+function card(p,best=false){const c=document.createElement('article');c.className='card';const iw=document.createElement('div');iw.className='image-wrap';const src=url(p.image_url||p.image||p.thumbnail);if(src){const im=document.createElement('img');im.src=src;im.alt=title(p);im.loading='lazy';im.onerror=()=>{iw.innerHTML='<div class="placeholder">Product image unavailable</div>'};iw.append(im)}else iw.innerHTML='<div class="placeholder">▧<br>Product image unavailable</div>';c.append(iw);const tag=document.createElement('span');tag.className='tag';tag.textContent=best?'BEST MATCHING LISTING':text(p.category||'ALTERNATIVE');c.append(tag);const h=document.createElement('h4');h.textContent=title(p);c.append(h);if(p.brand){const b=document.createElement('div');b.className='brand';b.textContent='Brand: '+text(p.brand);c.append(b)}const pr=document.createElement('div');pr.className='price';pr.textContent=price(p)==null?'Price unavailable':(p.price_verified===true?text(price(p)):'Unverified: '+text(price(p)));c.append(pr);const vb=document.createElement('span');vb.className='verify '+(p.price_verified===true?'yes':'');vb.textContent=p.price_verified===true?'✓ Verified price':price(p)==null?'Price unavailable':'⚠ Price not verified';c.append(vb);const rating=document.createElement('p');rating.className='detail';rating.textContent=numericRating(p)==null?'Rating unavailable':'★ '+numericRating(p).toFixed(1)+' / 5'+(p.rating_verified===true?' · Verified':' · Unverified');c.append(rating);detail(c,'Model',p.model);detail(c,'Variant',p.variant);detail(c,'Specifications',p.specifications||p.specs);detail(c,'Description',p.description||p.snippet);detail(c,'Pros',p.pros);detail(c,'Cons',p.cons);detail(c,'Availability',p.availability);const a=url(p.url||p.source_url||p.product_url||p.link);if(a){const link=document.createElement('a');link.className='link';link.href=a;link.target='_blank';link.rel='noopener noreferrer';link.textContent='View Source / Product ↗';c.append(link)}else{const no=document.createElement('span');no.className='verify';no.textContent='Source link unavailable';c.append(no)}return c}
+function clearDashboard(){$('airaAnswerText').textContent='';$('loadingText').style.display='block';$('scrollAnswerNotice').textContent='✦ AIRA is preparing your answer...';currentAlternatives=[]}
+function stats(products){$('totalProducts').textContent=products.length;const ratings=products.filter(p=>p.rating_verified===true).map(numericRating).filter(x=>x!==null);$('topRating').textContent=ratings.length?Math.max(...ratings).toFixed(1)+' ★':'—';const prices=products.map(numericPrice).filter(x=>x!==null);$('priceRange').textContent=prices.length?Math.min(...prices).toLocaleString()+' – '+Math.max(...prices).toLocaleString():'No verified prices'}
+function renderAlternatives(){const q=$('productSearch').value.trim().toLowerCase(),sort=$('sortProducts').value;let list=currentAlternatives.filter(p=>!q||[p.title,p.name,p.brand,p.model,p.category,p.description,p.specifications].map(text).join(' ').toLowerCase().includes(q));if(sort==='price-low')list.sort((a,b)=>(numericPrice(a)??Infinity)-(numericPrice(b)??Infinity));if(sort==='price-high')list.sort((a,b)=>(numericPrice(b)??-Infinity)-(numericPrice(a)??-Infinity));if(sort==='rating-high')list.sort((a,b)=>(b.rating_verified?numericRating(b)??-Infinity:-Infinity)-(a.rating_verified?numericRating(a)??-Infinity:-Infinity));if(sort==='name')list.sort((a,b)=>title(a).localeCompare(title(b)));$('productGrid').replaceChildren(...list.map(p=>card(p)));$('resultsCount').textContent=list.length+' result'+(list.length===1?'':'s');$('noProducts').style.display=list.length?'none':'block'}
+function renderComparison(products, comparison) {
+  let rows = [];
+  if (Array.isArray(comparison)) rows = comparison;
+  else if (comparison && Array.isArray(comparison.products)) rows = comparison.products;
+  else rows = products || [];
+  rows = rows.filter(p => p && typeof p === 'object');
+  if (rows.length < 2) return;
+
+  const section = $('comparisonSection');
+  const container = $('comparisonContainer');
+  section.hidden = false;
+  container.replaceChildren();
+
+  const panel = document.createElement('div');
+  panel.className = 'comparison-panel';
+  const intro = document.createElement('p');
+  intro.className = 'comparison-intro';
+  intro.textContent = 'Compare the available product information below. Missing details are marked as Not available.';
+  panel.appendChild(intro);
+
+  const wrap = document.createElement('div');
+  wrap.className = 'comparison-table-wrap';
+  const table = document.createElement('table');
+  table.className = 'comparison-table';
+
+  const header = document.createElement('thead');
+  const headerRow = document.createElement('tr');
+  ['Product', 'Feature', 'Details'].forEach(label => {
+    const th = document.createElement('th');
+    th.textContent = label;
+    headerRow.appendChild(th);
+  });
+  header.appendChild(headerRow);
+  table.appendChild(header);
+
+  const fields = [
+    ['Brand', 'brand'],
+    ['Price', 'price'],
+    ['Price verification', 'price_verified'],
+    ['Customer rating', 'rating'],
+    ['Rating verification', 'rating_verified'],
+    ['Model', 'model'],
+    ['Variant', 'variant'],
+    ['Specifications', 'specifications'],
+    ['Description', 'description'],
+    ['Advantages', 'pros'],
+    ['Disadvantages', 'cons'],
+    ['Availability', 'availability'],
+    ['Source', 'source']
+  ];
+
+  const body = document.createElement('tbody');
+  rows.forEach(product => {
+    fields.forEach(([label, key]) => {
+      const tr = document.createElement('tr');
+      const productCell = document.createElement('td');
+      productCell.textContent = title(product);
+      const featureCell = document.createElement('td');
+      featureCell.textContent = label;
+      const detailCell = document.createElement('td');
+
+      let value = key === 'price' ? price(product) : product[key];
+      if (key === 'specifications' && !value) value = product.specs;
+      if (key === 'description' && !value) value = product.snippet;
+      if (key === 'source' && !value) value = product.source_url || product.url || product.product_url;
+      if (key === 'price' && value != null && product.price_verified !== true) {
+        value = 'Unverified: ' + text(value);
+      }
+      if (key.endsWith('_verified')) {
+        value = value === true ? 'Verified' : value === false ? 'Not verified' : 'Not supplied';
+      }
+      detailCell.textContent = text(value);
+      tr.append(productCell, featureCell, detailCell);
+      body.appendChild(tr);
+    });
+  });
+  table.appendChild(body);
+  wrap.appendChild(table);
+  panel.appendChild(wrap);
+  container.appendChild(panel);
+}
+
+function renderReviews(args){const review=args.review_intelligence||args.reviews||args.review_analysis||args.sentiment_analysis||null;$('reviewsSection').hidden=false;if(!review){$('reviewsContent').innerHTML='<div class="insight-box">Customer review intelligence is not available in the supplied results yet. AIRA will not invent sentiment, complaints or review counts. Connect actual review data to populate this section.</div>';return}const box=document.createElement('div');box.className='insight-box';if(typeof review==='string')box.textContent=review;else{const summary=review.summary||review.overall_summary||review.analysis||'';const sentiment=review.sentiment||review.sentiment_distribution||'';const positive=review.positive_themes||review.pros||'';const negative=review.negative_themes||review.cons||'';const count=review.review_count??review.total_reviews;box.textContent=[summary?'Summary: '+text(summary):'',sentiment?'Sentiment: '+text(sentiment):'',positive?'Positive themes: '+text(positive):'',negative?'Negative themes: '+text(negative):'',count!=null?'Reviews analysed: '+count:''].filter(Boolean).join('\n\n')||JSON.stringify(review,null,2)}$('reviewsContent').replaceChildren(box)}
+function renderProsCons(products,args){const source=args.pros_cons||args.product_analysis||null;let p=source;if(!p&&products.length)p={pros:products[0].pros,cons:products[0].cons};const pros=p?.pros||p?.advantages||null,cons=p?.cons||p?.disadvantages||null;$('prosConsSection').hidden=false;function block(label,value){const d=document.createElement('div');d.className='insight-card';const h=document.createElement('h4');h.textContent=label;const body=document.createElement('p');body.textContent=text(value);d.append(h,body);return d}$('prosConsContent').replaceChildren(block('✓ Pros',pros||'No verified pros supplied by the source.'),block('! Cons',cons||'No verified cons supplied by the source.'))}
+function splitSpeechText(value,maxLength=220){const words=String(value||'').split(/\s+/);const chunks=[];let current='';for(const word of words){const next=current?current+' '+word:word;if(next.length>maxLength&&current){chunks.push(current);current=word}else current=next}if(current)chunks.push(current);return chunks}
+function speakAll(value,code){if(!active||!('speechSynthesis'in window))return;stopRecognition();stopSpeech();const session=speechSession;const chunks=splitSpeechText(value);let index=0;button.classList.add('active');function next(){if(!active||session!==speechSession)return;if(index>=chunks.length){button.classList.remove('active');return}const u=new SpeechSynthesisUtterance(chunks[index++]);u.lang=code||selectedCode;const base=u.lang.split('-')[0].toLowerCase(),matching=voices.filter(v=>v.lang.toLowerCase().startsWith(base));u.voice=matching.find(v=>/female|woman|samantha|aria|jenny|zira|susan|sonia|libby/i.test(v.name))||matching[0]||null;u.rate=.88;u.pitch=1.12;u.onend=next;u.onerror=next;speechSynthesis.speak(u)}next()}
+function handleStreamlitResponse(args){
+ if(!args||typeof args!=='object')args={};
+ if(args.loading){awaitingAnswer=true;$('loadingText').style.display='block';$('scrollAnswerNotice').textContent='✦ AIRA is preparing your answer...';setStatus('AIRA is thinking...','Please wait for the response.');resizeFrame();return}
+ const answer=String(args.answer||args.response||args.message||'').trim();
+ const error=String(args.error||args.error_message||'').trim();
+ const noAnswer= !answer || /^(error|failed|no answer|not available)$/i.test(answer);
+ const displayText=noAnswer ? (error ? 'I could not fetch an answer from the available sources. '+error : 'I could not fetch an answer from the available sources. Please try asking again.') : answer;
+ const answerId=String(args.answer_id||'');
+ const signature=answerId||displayText;
+ if(signature===lastAnswerId&&!args.force_update)return;
+ lastAnswerId=signature;lastAnswerText=displayText;awaitingAnswer=false;
+ $('loadingText').style.display='none';modal.classList.add('open');
+ $('scrollAnswerNotice').textContent='✦ AIRA: Your answer is ready.';
+ $('airaAnswerText').textContent=displayText;
+ document.querySelector('.modal-brand h2').textContent='✦ AIRA Answer';
+ setStatus(noAnswer?'AIRA could not fetch the answer':'AIRA has answered',noAnswer?'No answer was returned by the available sources.':'Your answer is displayed below.');
+ resizeFrame();
+ if(active)speakAll('Your answer is ready. '+displayText,args.speech_language||selectedCode);
+}
+
+function startConversation(){if(!SpeechRecognition){setStatus('Voice recognition unavailable','Please use Google Chrome.');return}if(!('speechSynthesis'in window)){setStatus('Voice playback unavailable','Your browser does not support speech.');return}active=true;awaitingAnswer=false;stopRecognition();stopSpeech();setStatus('AIRA is awakening...','Get ready to speak.');speak('Hello! I am AIRA. Which language would you like to speak?','en-IN',()=>listen('en-IN','language'))}
+function stopConversation(){active=false;awaitingAnswer=false;stopRecognition();stopSpeech();setStatus('AIRA is resting','Tap the flower whenever you want to talk.')}
+button.addEventListener('click',()=>active?stopConversation():startConversation());
+window.addEventListener('message',e=>{const d=e.data;if(d&&d.type==='streamlit:render'){handleStreamlitResponse(d.args||{});resizeFrame()}});window.parent.postMessage({isStreamlitMessage:true,type:'streamlit:componentReady',apiVersion:1},'*');resizeFrame();
+</script></body></html>

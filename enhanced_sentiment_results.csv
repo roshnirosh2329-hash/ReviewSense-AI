@@ -1,0 +1,671 @@
+﻿review_index,grouped_aspect,matched_expressions,aspect_evidence,sentiment_score,aspect_sentiment,evidence_count,product_category,product_id
+12,Design,appearance,*Both the barrier cream and the hand cream have the nice side effect of reducing the appearance of wrinkles/aging on your hands.,0.6705,Positive,1,All_Beauty,B082VKPJV5
+17,Design,appearance,these two little wigglets literally lost their appearance,-0.2585,Negative,1,All_Beauty,B082XMSHQY
+36,Price,excellent price,Excellent price and works....,0.5719,Positive,1,All_Beauty,B001CE31XQ
+43,Price,good price,I am glad to find it on Amazon and still at a good price.,0.765,Positive,1,All_Beauty,B095XFSK8W
+49,Price,good price,"Smells wonderful, a good amount at a good price.",0.8591,Positive,1,All_Beauty,B001AYAEYM
+49,Delivery,fast shipping | shipping,Fast shipping.,0.0,Neutral,2,All_Beauty,B001AYAEYM
+53,Delivery,fast delivery,Fast delivery AA++,0.0,Neutral,1,All_Beauty,B015GEZOAU
+120,Charging,charging,"First of all, there is a sticker over the charging lights, so you will want to remove that. | Speaking of charging, one thing this shaver is missing is a cradle for charging.",-0.076,Negative,2,All_Beauty,B01MTQW0BK
+123,Price,discounted price,I was given the opportunity to purchase this product at a discounted price in exchange for my unbiased review.,0.4404,Positive,1,All_Beauty,B00Z5WJIHO
+126,Build Quality,build,"It has ingredients to help repair skin, to build and maintain skin barrier, to help brighten skin, to calm the skin, to hydrate the skin.",0.8442,Positive,1,All_Beauty,B073ZR1XLQ
+169,Price,current price,The current price of $12.99 comes to $1.86 per scrunchie if one receives seven (and not eight) scrunchies.,0.0,Neutral,1,All_Beauty,B08YX4HYTK
+179,Delivery,fast shipping | shipping,"Received exactly as described, fast shipping.",0.0,Neutral,2,All_Beauty,B0878QQGHF
+183,Charging,charging,"So it sits there, neatly and quietly charging til I figure out if it will work for my polymer clay stuff.",0.34,Positive,1,All_Beauty,B000NY66DS
+232,Price,current price,"For the current price of $11.99, this is decent diaper rash cream.",-0.4019,Negative,1,All_Beauty,B08WPXVK2P
+265,Design,appearance,I've used it for well over six weeks now and have noticed a reduction in the appearance of the fine lines around my eyes and the puffiness under my eyes.,0.4404,Positive,1,All_Beauty,B00WVN9F32
+269,Charging,charging,There is no charging.,-0.296,Negative,1,All_Beauty,B0085MKOTW
+271,Price,current price,The current price of $6.98 is reasonable for this.,0.0,Neutral,1,All_Beauty,B08XZT4FLY
+272,Delivery,shipping,& shipping was very fast.,0.0,Neutral,1,All_Beauty,B01N4SHVCI
+273,Price,great price,"We don't have a lot of stores in our area for buying sewing or craft supplies, so I was so happy to find these for such a great price on Amazon.",0.8895,Positive,1,All_Beauty,B06WWL6NLH
+275,Build Quality,build,Those creams all build a richer lather than this shave soap.,0.5267,Positive,1,All_Beauty,B002A5OLHQ
+279,Display,screen,"the Cap that I was sent is definitely a screen print which I guess is, OK?",0.4019,Positive,1,All_Beauty,B09XF4N47C
+294,Build Quality,build,I bought this to keep my hair away from my face hoping it would NOT leave a heavy build up. | not causing a heavy build up!,0.2246,Positive,2,All_Beauty,B079TZZM5V
+299,Noise,noise,This not only makes noise (i.e.,0.0,Neutral,1,All_Beauty,B08ZVJP6D3
+299,Price,current price,The current price of $11.99 is pricey for this,0.0,Neutral,1,All_Beauty,B08ZVJP6D3
+309,Price,good price,"In this box, that btw is perfect as a gift as well, you get 10 masks for just $24, which I think is a very good price and allows you to do something good for your skin for some time.",0.9299,Positive,1,All_Beauty,B07V1QTSQ1
+313,Price,low price,"The band is slightly thicker than most lashes, and you get quite a few for a low price.",-0.2732,Negative,1,All_Beauty,B00FQD0LNW
+319,Price,good price,I got them for a good price for how nice they are.,0.6908,Positive,1,All_Beauty,B00ZUD4B5C
+339,Delivery,fast shipping | shipping,Fast shipping,0.0,Neutral,2,All_Beauty,B072M2F78S
+355,Price,excellent price,Excellent price.,0.5719,Positive,1,All_Beauty,B013F9YRNI
+359,Build Quality,build,"Also, I'm able to 'store' it on my shower walls, rather than leaving it stuck to the lip of the bathtub (which I'm guessing will lead to less mold build-up.) I live out in the country, so mold just happens, periodically.",-0.25,Negative,1,All_Beauty,B07RHL64VV
+368,Price,current price,The current price of $38.40 is pricey for this,0.0,Neutral,1,All_Beauty,B08MCDB52J
+396,Delivery,shipping,I do not know if it occurred during shipping (the product shifted) or if its normal,0.0,Neutral,1,All_Beauty,B08HVRP54L
+407,Price,pricing,"I am very surprised that I like this serum as much as I do, and I am more surprised at the competitive pricing for the entire line.",0.764,Positive,1,All_Beauty,B00LHZC4GA
+408,Price,great price,and great price!,0.6588,Positive,1,All_Beauty,B0116QOQ7Y
+428,Price,current price,The current price of $7.99 is reasonable for this set,0.0,Neutral,1,All_Beauty,B08HMJT41C
+438,Battery,battery operated,So much better than a battery operated toothbrush.,0.4902,Positive,1,All_Beauty,B0002M5JNY
+451,Display,screen,"Then, I went through their website email screen, filled out the information, and still haven't heard from them in almost two weeks.",0.0,Neutral,1,All_Beauty,B001MA5TFI
+453,Price,current price,The current price of $12.59 ($13.99 minus 10%) is on the pricey side of competitive for this as it comes to $6.30 per body brush.,0.1779,Positive,1,All_Beauty,B08LGG9GSG
+483,Price,reasonable price,"I paid just over $19 for the 6-pack of these, which I assumed was a reasonable price.",0.0,Neutral,1,All_Beauty,B01AX2X5W4
+493,Price,discounted price,I purchased this product at a discounted price in exchange for my honest review.,0.5423,Positive,1,All_Beauty,B01ETY733E
+497,Price,decent price,It's an okay foundation for a decent price.,0.2263,Positive,1,All_Beauty,B095JYJJBH
+510,Noise,noise,These help reduce noise,0.4019,Positive,1,Amazon_Fashion,B015HJHE8O
+543,Camera,camera,PHOTO My camera is messed up and I can only take up close pics without full length ability right now.,-0.5207,Negative,1,Amazon_Fashion,B08BHQ7W2T
+564,Price,good price,"Good price , timely delivery and packaging.",0.4404,Positive,1,Amazon_Fashion,B01GN6CI3Q
+589,Price,great price,Genuine Trollbead -great price!,0.6588,Positive,1,Amazon_Fashion,B01IATME0G
+594,Delivery,shipping,I paid $66.99 free shipping for this umbrella.,0.5106,Positive,1,Amazon_Fashion,B01MDRQW0Z
+633,Design,nice design,"Nice design, good quality, vintage look well made.",0.7783,Positive,1,Amazon_Fashion,B00D436V1W
+660,Audio,sound quality,The sound quality is about what I expected.,0.0,Neutral,1,Amazon_Fashion,B01MR5MVRN
+709,Price,price point,"The dress is actually an excellent quality, especially for this price point.",0.5719,Positive,1,Amazon_Fashion,B07RJMB8TW
+729,Price,great price,Great price!,0.6588,Positive,1,Amazon_Fashion,B0861HRS18
+737,Delivery,shipping,The packaging was very protective of the glasses for shipping.,0.0,Neutral,1,Amazon_Fashion,B08M5P4CW4
+752,Build Quality,durability,Love the look and durability.,0.6369,Positive,1,Amazon_Fashion,B07DHLB63N
+767,Design,design looks,This item is made well and the design looks nice.,0.5994,Positive,1,Amazon_Fashion,B07T5339JS
+810,Noise,noise,One thing that I did notice when using these packs is that the zippers make a considerable amount of noise.,0.0,Neutral,1,Amazon_Fashion,B0855R98M2
+811,Display,screen,These glasses really do help with screen fatigue and with trying to wind down at night.,0.2449,Positive,1,Amazon_Fashion,B07VWV3MXJ
+821,Design,appearance,was a bit loose in my stomach which gave the appearance of a maternity shirt.,-0.3182,Negative,1,Amazon_Fashion,B07CWN734Y
+842,Price,low price,I suppose it is decent for the low price.,-0.2732,Negative,1,Amazon_Fashion,B07FPBK3F2
+864,Camera,camera,My cell camera stinks,-0.25,Negative,1,Amazon_Fashion,B0927BYMQL
+864,Design,great design,"This is a nice, well made shirt with a great design.",0.8402,Positive,1,Amazon_Fashion,B0927BYMQL
+877,Build Quality,build,"For my build, I am about 12 lbs overweight.",-0.3612,Negative,1,Amazon_Fashion,B07QM437KC
+879,Build Quality,durability,I am also pleased with the durability.,0.4404,Positive,1,Amazon_Fashion,B07H7PSGKC
+881,Price,great price,Great price and nice quality,0.7845,Positive,1,Amazon_Fashion,B07G6PTM7Q
+909,Price,great price,"i ended up getting these which are SUPER durable, all seven colors for a great price: [[ASIN:B00TUUOCUA Play Silks 7-Color Chiffon Cloth Set]] the other weird/great thing i wouldn't have expected is that the chiffon DOESN'T WRINKLE like silk does--like AT ALL.",0.8757,Positive,1,Amazon_Fashion,B004DR692O
+915,Price,price point,if you're happy with the price point and you need something that will do here ya go.,0.5719,Positive,1,Amazon_Fashion,B09SHS2Z7J
+974,Design,appearance,"This is one of my favorite brands of compression socks, so far, as to both appearance and functionality.",0.4588,Positive,1,Amazon_Fashion,B083NYJHZK
+997,Price,great price | price point,"All and all, this is a lovely, large wrap that's so soft and will provide some warmth during the cooler months at a great price point (especially considering the fact that I've lost a couple over time - I'll be sad",0.7579,Positive,2,Amazon_Fashion,B07W1KHP15
+1002,Price,great price,Great price.,0.6249,Positive,1,Baby_Products,B00VGRLHB2
+1004,Design,great design,It's a great design.,0.6249,Positive,1,Baby_Products,B016MPPDE4
+1004,Price,reasonable price,You get a lot of them for a pretty reasonable price.,0.4939,Positive,1,Baby_Products,B016MPPDE4
+1009,Price,current price,I consider the current price of $63.99 competitively priced considering the exceptional quality and unique design of this unit.,0.0,Neutral,1,Baby_Products,B09NDF3J2Q
+1009,Design,unique design,I consider the current price of $63.99 competitively priced considering the exceptional quality and unique design of this unit.,0.0,Neutral,1,Baby_Products,B09NDF3J2Q
+1017,Price,current price,It is also cheap at the current price $14.11 for four 28 ounce bottles of liquid bath soap.,0.0,Neutral,1,Baby_Products,B0719Q5HY4
+1032,Price,current price,"At the current price of $14.99, this is on the high side of competitively priced.",0.0,Neutral,1,Baby_Products,B0BHTJJSDQ
+1040,Noise,noise,It makes noise and crinkles every single time the baby moves.,0.0,Neutral,1,Baby_Products,B01N6CLRUA
+1066,Build Quality,build,I use a screwdriver to build.,0.0772,Positive,1,Baby_Products,B0B7K7TDGY
+1067,Display,screen,This Coppertone seems to be a new type of spray sun screen for active kids that sweat! | Use a cream sun screen.,0.2287,Positive,2,Baby_Products,B0756NDWBK
+1070,Price,great price,I thought all wipes were basically alike and took advantage of the great price for tjis Amazon brand.,0.7783,Positive,1,Baby_Products,B00OPH8CFE
+1079,Price,good price,"These are easy to use, work great and seem like a pretty good price.",0.9393,Positive,1,Baby_Products,B009TJ3J60
+1085,Price,current price,The current price of $14.90 for 2.5 ounces is competitively priced.,0.0,Neutral,1,Baby_Products,B0B1DX1SVQ
+1093,Delivery,fast shipping | shipping,Fast shipping.,0.0,Neutral,2,Baby_Products,B078KG4KD1
+1094,Price,best price,"Finally, Amazon has the best price on these compared to all the other stores.",0.7096,Positive,1,Baby_Products,B005ALUNS8
+1100,Price,reasonable price,"the quality, generous pockets and reasonable price can't be beat!",0.5562,Positive,1,Baby_Products,B01HEMZ330
+1118,Price,current price,"At the current price of $26, this is super expensive and is the only reason I deducted one star.",0.5994,Positive,1,Baby_Products,B099NTCD6H
+1119,Price,price point,"At this price point, I would've expected that little bit of extra fabric to cover it up like many other strollers have.",0.3612,Positive,1,Baby_Products,B00HQW9MCC
+1124,Price,price point,Definitely worth it's price point.,0.5574,Positive,1,Baby_Products,B0828M8G61
+1138,Design,nice design,It has a nice design on it.,0.4215,Positive,1,Baby_Products,B00J80IY1U
+1143,Delivery,fast shipping | shipping,"It is super cute, and fast shipping by the seller- my son just didnt like it.",0.6994,Positive,2,Baby_Products,B01MZD4HFK
+1169,Price,current price,The current price of $19.95 ($24.95 minus $5) for 2 comes to $9.98 per cloth which is competitively priced.,0.0,Neutral,1,Baby_Products,B09QFVKQ8G
+1193,Noise,noise,"The sound is very jittery, like the audio files were not recorded properly, just get a smart speaker and play ambient noise from Spotify.",0.7832,Positive,1,Baby_Products,B07HKPXKCD
+1193,Audio,audio | speaker,"The sound is very jittery, like the audio files were not recorded properly, just get a smart speaker and play ambient noise from Spotify.",0.7832,Positive,2,Baby_Products,B07HKPXKCD
+1196,Price,current price,"For the current price of $9.97, this is a perfect training cup for toddlers who are just learning to drink.",0.5719,Positive,1,Baby_Products,B09BW3N4NQ
+1208,Audio,audio,listening to the old audio baby monitor (i was at the dr.) my mom didnt hear my son wake up and walk out of our house and head down the 1/4 mile long driveway.,0.0,Neutral,1,Baby_Products,B0007OD8SU
+1216,Price,current price,The current price of $15.99 comes to $5.33 per bib which is about $2 more than most silicone bubs sell for.,0.0,Neutral,1,Baby_Products,B0B5ZS2FS3
+1223,Price,better price,Great product even better price when purchased on Prime Day $13!!!!,0.8469,Positive,1,Baby_Products,B010OVXFCY
+1241,Price,current price,at the current price of $9.99 this is only a bar to be purchased as a gift for a new mom as it is way too expensive in my opinion.,0.4404,Positive,1,Baby_Products,B0B73KMQJ6
+1256,Price,current price,The current price of $9.99 is on the high side of competitively priced for this.,0.0,Neutral,1,Baby_Products,B0B2LG7HNH
+1257,Price,reasonable price,"these fit well for us, have less leaks than others we have tried and just plain do the job at a reasonable price.",0.5574,Positive,1,Baby_Products,B01N1ZJMUW
+1285,Design,unique design,Forget that they had a unique design to the market.,-0.2263,Negative,1,Baby_Products,B07DP1H8B4
+1289,Build Quality,build,"It is also HMO, which is using human milk to help build up the immune system.",0.5994,Positive,1,Baby_Products,B07N4LL847
+1292,Display,screen,"Until it does absorb, my fingers just feel greasy and there was a funky film on my phone's screen and my coffee cup.",-0.1027,Negative,1,Baby_Products,B00O0GO3NU
+1296,Display,display,more as a display.,0.0,Neutral,1,Baby_Products,B00KOJYECW
+1300,Noise,noise | white noise,"Inside the box, you get a leaflet that tells you about the line and also include a qr code to get an app for white noise and instructions on how to swaddle.",0.0,Neutral,2,Baby_Products,B072ZQHZ73
+1308,Price,current price,The current price of $14.99 is reasonable for this.,0.0,Neutral,1,Baby_Products,B09TK5R397
+1311,Display,display,I put it on my lifesize giraffe to display the length and hood.,0.0,Neutral,1,Baby_Products,B097XWWYXK
+1311,Price,current price,The current price of $11.95 is competitively priced for this.,0.0,Neutral,1,Baby_Products,B097XWWYXK
+1320,Price,current price,The current price of $13.99 comes to a slightly pricey $3.50 each one. | This [[ASIN:B09XR1KQPK teether set]] comes with six teethers for the current price of $11.99 which brings them to $2 each.,0.0,Neutral,2,Baby_Products,B09VF9DM86
+1322,Price,great price,great price,0.6249,Positive,1,Baby_Products,B0012LXZ4O
+1339,Price,price perfect,"As a nursing (or bottle feeding) pillow, the [[ASIN:B00LUBWTOS Fisher-Price Perfect Position 4-in-1 Nursing Pillow]] is an interesting design having a low and alternate high end of the horseshoe shape.",0.6486,Positive,1,Baby_Products,B00LUBWTOS
+1345,Price,best price,Best price I've been able to find for these.,0.6369,Positive,1,Baby_Products,B009TJ3J60
+1352,Battery,battery pack,I like that you can completely take the battery pack out.,0.3612,Positive,1,Baby_Products,B013MBAX9G
+1363,Price,current price,The current price of $13.99 is a competitively priced $7 each one.,0.0,Neutral,1,Baby_Products,B09BZPWJ4X
+1374,Price,current price,The current price of $5.99 comes to $1.50 per bib which is very reasonable.,0.0,Neutral,1,Baby_Products,B0B7BCG5LK
+1384,Price,current price,The current price of $39.59 ($44.59 minus $5) is competitively priced and is the typical price of what many of the others are selling for on the market.,0.0,Neutral,1,Baby_Products,B092HKKD3J
+1386,Price,great price,Great item great price,0.8481,Positive,1,Baby_Products,B003N9M6YI
+1416,Price,better price | current price,"The current price of $29.99 is way too pricey for this as it comes to $15 per box if I exclude the disposable wipe bags. | If the wipe box fit tissues and had a tight seal to keep wipes moist over a longer period as well as had a better price, I would have rated this 5 stars.",0.2658,Positive,2,Baby_Products,B093WCVQGR
+1424,Price,current price,"If you're considering this Stroller Strides model, the first thing to note is it comes with a console for drinks, so that more than covers the current price difference between this and the Flex.",0.0,Neutral,1,Baby_Products,B01BSPDQBU
+1434,Charging,charging,"- One USB cablee for a battery pack (not included) with USB access on the outside of the bag for charging a cell phone, etc.",0.0,Neutral,1,Baby_Products,B093ZV98BW
+1434,Battery,battery pack,"- One USB cablee for a battery pack (not included) with USB access on the outside of the bag for charging a cell phone, etc.",0.0,Neutral,1,Baby_Products,B093ZV98BW
+1434,Price,current price,The current price of $35.99 ($39.99 minus 10%) is about right for this pack.,0.0,Neutral,1,Baby_Products,B093ZV98BW
+1444,Price,good price,Product is as described and good price,0.4404,Positive,1,Baby_Products,B004GJXM0G
+1450,Price,great price,Great price and recommended!,0.7345,Positive,1,Baby_Products,B07B21VZ21
+1452,Design,great design,These bottles are also super cute as well as having great design.,0.9201,Positive,1,Baby_Products,B01LPWSZ9Y
+1454,Battery,battery life,We have been using it for a few months and I realized the reason the battery life didn't last as long was because my husband left it on sometimes after getting our daughter up from a nap.,0.0,Neutral,1,Baby_Products,B00ECHYTBI
+1454,Camera,camera,And after setting up a second camera it is super easy to switch from camera 1 to camera 2.,0.7783,Positive,1,Baby_Products,B00ECHYTBI
+1458,Price,current price,"The current price of $16.99 is too expensive for this in my opinion, esp.",0.0,Neutral,1,Baby_Products,B09F6G6BJ8
+1468,Design,cute design,Safe for baby and cute design,0.7096,Positive,1,Baby_Products,B00KKCLKKC
+1478,Price,current price,The current price is actually $51.99 ($79.99 minus 35%),0.0,Neutral,1,Baby_Products,B09PRHFYMQ
+1500,Price,current price,The current price of $17.09 ($17.99 minus 5%) is on the high side of competitively priced for this.,0.0,Neutral,1,Beauty_and_Personal_Care,B08XYY9C3V
+1506,Price,current price,The current price of $49.99 is a bit pricey for this.,0.0,Neutral,1,Beauty_and_Personal_Care,B0B9CC75VJ
+1511,Build Quality,build,"I inserted the heat grate first, then submerged my hands (dipping several times until I had a thick wax build-up on each hand), and then inserted them into the disposable mitts.",0.4939,Positive,1,Beauty_and_Personal_Care,B09NSNBJFF
+1511,Price,current price,The current price of $99.99 ($109.99 minus $10) is competitively priced for this,0.0,Neutral,1,Beauty_and_Personal_Care,B09NSNBJFF
+1512,Price,current price,The current price of $15 comes to a reasonable $5 per bar.,0.0,Neutral,1,Beauty_and_Personal_Care,B083XDNQRJ
+1513,Price,current price,The current price of $21.59 ($23.99 minus 10%) is competitively priced for this.,0.0,Neutral,1,Beauty_and_Personal_Care,B09V7VMY6K
+1514,Price,current price,The current price or $7.49 is too expensive for this brush.,0.0,Neutral,1,Beauty_and_Personal_Care,B094K1D7V1
+1517,Price,current price,I think the current price of $9.99 is reasonable for this set.,0.0,Neutral,1,Beauty_and_Personal_Care,B07WD87Q8Y
+1523,Price,current price,The current price of $8.95 comes to a competitively priced $2.24 per tube.,0.0,Neutral,1,Beauty_and_Personal_Care,B095KRL4QN
+1524,Price,great price,"it is well packaged, arrive promptly and is a great price for a super good product.",0.9186,Positive,1,Beauty_and_Personal_Care,B001PRJ9XQ
+1526,Price,current price,The current price of $6.99 is competitive.,0.1779,Positive,1,Beauty_and_Personal_Care,B08DF5TJK4
+1536,Price,current price,The current price of $9.87 makes them a reasonable $2.47 apiece.,0.0,Neutral,1,Beauty_and_Personal_Care,B08BZ7D9GN
+1540,Price,current cost,The current cost of $15.99 for 12 bombs comes to a competitively priced $1.33 per bomb.,-0.4939,Negative,1,Beauty_and_Personal_Care,B09CLCPHBH
+1541,Price,current price,The current price of $45 is a bit pricey,0.0,Neutral,1,Beauty_and_Personal_Care,B0B81K6ZF5
+1545,Battery,battery life,Long battery life.,0.0,Neutral,1,Beauty_and_Personal_Care,B09ZPB9CY4
+1548,Price,current price,The current price of $9.99 comes to a slightly pricey $1 per mini clip.,0.0,Neutral,1,Beauty_and_Personal_Care,B08ZMJJ279
+1549,Price,current price,the resealable bag is not sturdy and rips easily and the current price of $6.50 for 60 wipes comes to $.11 cents each wipe which is very expensive for this.,0.34,Positive,1,Beauty_and_Personal_Care,B08MKJTNH8
+1556,Design,new design,My bottle came with the new design and full label on it instead of the older design that had the painted feathers on the bottle.,0.0,Neutral,1,Beauty_and_Personal_Care,B003ZVYQRY
+1557,Price,current price,"For the current price of $8.99, which comes to $.3 cents per wand, I thought this was going to be close to garbage.",0.0,Neutral,1,Beauty_and_Personal_Care,B09JVYZ81P
+1560,Price,current price,The current price of $37.99 is pricey,0.0,Neutral,1,Beauty_and_Personal_Care,B096G33LC8
+1569,Price,current price,The current price of $11.19 ($13.99 minus 20%) comes to a reasonable $1.40 per band.,0.0,Neutral,1,Beauty_and_Personal_Care,B08XZGKHNN
+1573,Price,current price,The current price of $48.50 is pricey,0.0,Neutral,1,Beauty_and_Personal_Care,B0BPZC2671
+1577,Price,great price,Great price.,0.6249,Positive,1,Beauty_and_Personal_Care,B005CPZK26
+1584,Price,current price,The current price of $16.99 comes to a pricey $5.66 per tiny bar.,0.0,Neutral,1,Beauty_and_Personal_Care,B0B86WHTHZ
+1587,Price,current price,The current price of $15.87 is on the high side of competitively priced.,0.0,Neutral,1,Beauty_and_Personal_Care,B08J4J9FR6
+1588,Price,current price,The only reason I rated this 4 stars is because they are expensive at the current price of $32.99 it comes to $.07 cents per wipe.,0.0,Neutral,1,Beauty_and_Personal_Care,B084X5WMD8
+1590,Price,current price,The current price of $8 for 5.1 ounces is competitively priced with named brands.,0.0,Neutral,1,Beauty_and_Personal_Care,B07MHGDLC1
+1601,Price,current price,The current price of $12.99 is competitively priced at $2.17 per clip.,0.0,Neutral,1,Beauty_and_Personal_Care,B08R3FWG1C
+1603,Price,current price,The current price of $13.25 is outrageous for this sponge in my opinion.,-0.4588,Negative,1,Beauty_and_Personal_Care,B07Z9PK7H7
+1604,Price,current price,The current price of $17.09 ($18.99 minus 10%) is pricey for this,0.0,Neutral,1,Beauty_and_Personal_Care,B08W1ZZZ5C
+1605,Price,current price,"At the current price of $25.99, it comes to $5.20 per brush.",0.0,Neutral,1,Beauty_and_Personal_Care,B0936DMLQK
+1608,Price,current price,The current price of $19.99 is pricey for this as it comes to $5 per ounce.,0.0,Neutral,1,Beauty_and_Personal_Care,B09YL4P2JL
+1610,Price,current price,The current price of $8.55 is a reasonably priced $.71 cents per clip.,0.0,Neutral,1,Beauty_and_Personal_Care,B091NTGBL3
+1623,Price,current price | pricing,"At the current price of $140 this is outrageously expensive | Besides the pricing, the other negative is the bottle.",-0.4339,Negative,2,Beauty_and_Personal_Care,B07Q3Y38YP
+1624,Price,great price,Have been wearing this fragrance for years and this is a great price.,0.6249,Positive,1,Beauty_and_Personal_Care,B002WJHJZQ
+1625,Build Quality,build,"You can not build this mascara, if you do, you lashes will stick together in a bad way.",-0.5423,Negative,1,Beauty_and_Personal_Care,3621813292
+1626,Price,current price,The current price of $13.99 ($16.99 minus $3) comes to almost $1.56 per bath bomb which is cheaper than usual,-0.4939,Negative,1,Beauty_and_Personal_Care,B095RX7P4Q
+1633,Price,current price,The current price of $13.59 comes to a reasonable $1.70 per band.,0.0,Neutral,1,Beauty_and_Personal_Care,B08XQPLSYY
+1644,Price,current price,At the current price of $11.99 this is a very reasonable buy for 18 relatively soft make-up brushes.,0.0,Neutral,1,Beauty_and_Personal_Care,B07K3T88YS
+1647,Price,current price,The current price of $16.35 is on the pricey side of competitive for this set.,0.1779,Positive,1,Beauty_and_Personal_Care,B0877665SB
+1663,Design,appearance,I am pleased with the quality of the product and feel it has improved the appearance of my skin.,0.7184,Positive,1,Beauty_and_Personal_Care,B00V47EZ9U
+1664,Price,current price,The current price of $9.99 is excellent for this tweezer set.,0.5719,Positive,1,Beauty_and_Personal_Care,B08TBFWRL5
+1667,Design,appearance,I put this in my 18 year old's bathroom because she is not as concerned with the appearance (acrylic base) as I am.,0.0,Neutral,1,Beauty_and_Personal_Care,B07F3WM9CR
+1671,Price,current price,"The current price of $22.49 ($24.99 minus 10%) comes to $1.41 per ""pencil.""",0.0,Neutral,1,Beauty_and_Personal_Care,B097GW8MQ1
+1672,Price,current price,The current price of $12.99 comes to a reasonable $1.08 per wand.,0.0,Neutral,1,Beauty_and_Personal_Care,B09R1JRBSB
+1673,Price,current price,The current price of $35 is very pricey for this 8.75 fluid ounce pump bottle.,0.0,Neutral,1,Beauty_and_Personal_Care,B0BFG72JJ4
+1675,Price,current price,"At the current price of $27.99, this is an excellent deal for a blow dryer / brush combo unit.",0.5719,Positive,1,Beauty_and_Personal_Care,B09XH4NJ1H
+1682,Price,current price,The current price of $29.99 would be typical if I liked it.,0.4215,Positive,1,Beauty_and_Personal_Care,B0BDHYQ9WF
+1690,Price,good price,"I gave it 4 star, as it is a good regular everyday Hair Dryer with a good price.",0.7003,Positive,1,Beauty_and_Personal_Care,B00AILKE6G
+1694,Price,price makes,the price makes up for it.,0.0,Neutral,1,Beauty_and_Personal_Care,B07J5JNT1P
+1702,Price,current price,The current price of $14.99 for 4 ounces is competitively priced.,0.0,Neutral,1,Beauty_and_Personal_Care,B09V99BSC4
+1705,Price,current cost,The current cost of $24.15 ($25.97 minus 7%) for 12 bombs comes to a competitively priced $2.01 per bomb.,-0.4939,Negative,1,Beauty_and_Personal_Care,B09711BPLZ
+1708,Price,current price,The current price of $23.96 ($29.95 minus 20%) is competitively priced.,0.0,Neutral,1,Beauty_and_Personal_Care,B07C7TPBSR
+1710,Price,current price,The current price of $24.99 for 34 total ounces is competitively priced.,0.0,Neutral,1,Beauty_and_Personal_Care,B0B1383TRZ
+1711,Price,current price,This is pricey at the current price of $28.80 ($36.00 minus 20%),0.0,Neutral,1,Beauty_and_Personal_Care,B08TM7FDKS
+1713,Price,current price,"At the current price of $13.48 ($14.98 minus 10%), this is competitively priced for 16 fluid ounces.",0.0,Neutral,1,Beauty_and_Personal_Care,B09NLGB1SS
+1716,Design,appearance,It did give an appearance of a little thicker hair,0.0,Neutral,1,Beauty_and_Personal_Care,B01NA9PWGL
+1718,Display,screen | touch screen,The touch screen tips on the gloves are really helpful- definitely an added bonus!,0.8709,Positive,2,Beauty_and_Personal_Care,B07Y1LHFZ4
+1721,Price,current price,The current price of $22.99 is competitively priced for this.,0.0,Neutral,1,Beauty_and_Personal_Care,B09ZLDY857
+1723,Price,current price,The current price of $26.99 ($29.99 minus 10%) is a bit pricey for this,0.0,Neutral,1,Beauty_and_Personal_Care,B09M5KZ9BW
+1725,Price,current price,"Also, the current price of $6.99 is reasonably priced at $1.75 per clip.",0.0,Neutral,1,Beauty_and_Personal_Care,B08MVY8C9X
+1732,Price,current price,The current price of $15.99 comes to $2 per lackluster bath bomb.,-0.4939,Negative,1,Beauty_and_Personal_Care,B097QVY3RP
+1739,Price,great price,Great price.,0.6249,Positive,1,Beauty_and_Personal_Care,B000ORY7GW
+1745,Price,current price,The current price of $13.99 comes to $3.50 per clip which is competitively priced due to the beauty of these.,0.5859,Positive,1,Beauty_and_Personal_Care,B094FQGN3K
+1747,Price,current price,The current price of $16.99 is too expensive for this due to the case.,0.0,Neutral,1,Beauty_and_Personal_Care,B08KS6CWFG
+1759,Price,current price,The current price of $14.39 is commensurate with the quality of this ensemble.,0.0,Neutral,1,Beauty_and_Personal_Care,B08TCHLSZ5
+1776,Price,current price,The current price of $11.99 comes to a pricey $5.50 per bar.,0.0,Neutral,1,Beauty_and_Personal_Care,B08X9H6D2T
+1789,Price,current price,The current price of $8.39 is a bit pricey for this,0.0,Neutral,1,Beauty_and_Personal_Care,B08S1R1CS4
+1795,Price,current price,At the current price of $17.99 each brush comes to about $1.20 apiece which is super cheap.,0.5994,Positive,1,Beauty_and_Personal_Care,B081N7YVCX
+1800,Price,current price,"If this had better zippers, then the current price of $9.99 would be reasonable.",0.4404,Positive,1,Beauty_and_Personal_Care,B089LL3452
+1815,Price,current price,The current price of $10 is about double the price I would expect to pay for this type of brush.,-0.1027,Negative,1,Beauty_and_Personal_Care,B09PBBWTJR
+1816,Price,current price,"Also, the current price of $16.99 is a bit much for this ensemble.",0.0,Neutral,1,Beauty_and_Personal_Care,B08WYZ6ZSR
+1818,Price,current price,The current price of $6.55 ($7.99 minus 8%) is pricey for this when the same [[ASIN:B08F58QG32 brush]] with different color bristles sells for only $3.79.,0.0,Neutral,1,Beauty_and_Personal_Care,B094W88GLY
+1832,Price,current price,The current price of $14.95 is also competitive.,0.1779,Positive,1,Beauty_and_Personal_Care,B08C7H72Q8
+1834,Price,current price,The current price of $14.99 is super EXPENSIVE for this brush as most brushes like these range from $5.99 to $7.99.,0.7703,Positive,1,Beauty_and_Personal_Care,B087ZPNMSK
+1858,Price,current price,The current price of $9.99 for this quality set is competitively priced.,0.0,Neutral,1,Beauty_and_Personal_Care,B09LSZPX74
+1875,Price,current price,The current price of $79.99 for 3.4 fluid ounces is competitively priced.,0.0,Neutral,1,Beauty_and_Personal_Care,B084ZKTQSK
+1876,Price,current price,the current price of $10 for this one bar of soap is way too expensive in my opinion.,0.0,Neutral,1,Beauty_and_Personal_Care,B09FF1H7RG
+1881,Design,new design,"This is seriously a terrific new design for hairdryers, and will now replace my old one thta was terrific",0.6705,Positive,1,Beauty_and_Personal_Care,B07FJBZT3B
+1889,Delivery,shipping,It seemed to have made it through shipping without issue and the powders were still intact and in place.,0.2023,Positive,1,Beauty_and_Personal_Care,B01KPUWNVI
+1889,Price,premium price | price point,this is kind of marginal for such a premium price. | She said she does get better powders at a much lower price and much better products at this price point.,0.2787,Positive,2,Beauty_and_Personal_Care,B01KPUWNVI
+1891,Build Quality,build,I did have to try to go over the edges to smooth it down because there was a slight build up which was noticeable.,0.0,Neutral,1,Beauty_and_Personal_Care,B06XDTH5VV
+1893,Price,current price,The current price of $13.95 for 12 ounces is pricey,0.0,Neutral,1,Beauty_and_Personal_Care,B09WZ576VD
+1900,Price,current price,The current price of $8.99 is reasonable for four as it comes to $2.25 per pair.,0.0,Neutral,1,Beauty_and_Personal_Care,B08Y94HRT3
+1920,Price,current price,The current price of $12.59 ($17.99 minus 30%) is very expensive for these sponges and is the only reason I took off one star.,0.0,Neutral,1,Beauty_and_Personal_Care,B0BFFPPXLC
+1921,Price,current price,The current price of $8.99 is competitive for this as it comes to $4.50 per bar.,0.1779,Positive,1,Beauty_and_Personal_Care,B096DDK7M5
+1931,Price,current price,I personally feel the current price of $9.99 is expensive for two blending sponges as that comes to $5 each.,0.0,Neutral,1,Beauty_and_Personal_Care,B08BHLW7KW
+1944,Price,good price,Good price for a 4 pack especially with subscribe and save!,0.75,Positive,1,Beauty_and_Personal_Care,B07N6W7RPC
+1956,Price,great price,Great price for a two pack and it works!!,0.6892,Positive,1,Beauty_and_Personal_Care,B00TJ6WLN0
+1959,Price,current price | price point,"At the current price of $7.99, this manicure kit is a perfect basic kit. | This is a basic kit and I would have rated this 5 stars at the current price point if it were not for tweezer grip.",0.1906,Positive,3,Beauty_and_Personal_Care,B09XTZXC93
+1961,Price,current price,The current price of $7.70 is competitively priced for this brush.,0.0,Neutral,1,Beauty_and_Personal_Care,B09KGFMKG9
+1969,Price,current price,"[[VIDEOID:6f9dd63ada8df8a61f673f2263ce1a59]] At the current price of $29.99, I had high expectations for this bath bomb set.",-0.4939,Negative,1,Beauty_and_Personal_Care,B09KXJY1C1
+1974,Price,current price,The current price of $13.63 ($14.98 minus 9%) is competitively priced for this double lined cap.,0.0,Neutral,1,Beauty_and_Personal_Care,B092D31VQK
+1980,Price,current price,The current price of $13.99 comes to $7 per clip which is competitive.,0.1779,Positive,1,Beauty_and_Personal_Care,B08H87TXV4
+1987,Price,current price,The current price of $ 21.84 ($22.99 minus 5%) comes to a reasonable $1.82 per bath bomb which is cheaper than most on the market.,-0.4939,Negative,1,Beauty_and_Personal_Care,B08YYKF3HN
+2010,Price,reasonable price,I am a fan of cookbooks and when I was presented an opportunity to buy all 5 of the cookbooks in this series at a very reasonable price I jumped at the chance.,0.7269,Positive,1,Books,0871975386
+2024,Design,appearance,the paths of Griessel and the avenger collide when a young prostitute lures them both into a dangerous plan - and the two find themselves with a heart-stopping problem that no system of justice could ever make right.' Benny Griessel made a first appearance in 2001's DEAD BEFORE DYING.,-0.873,Negative,1,Books,0802156924
+2025,Design,appearance,"you can make these differences work spectacularly by choosing the right knitting technique: (1) going for stripes by adjusting your gauge or adding solid-color yarns; (2) adding bobbles, cables, or other textural effects to consume yarn at different rates; (3) using slipped stitches or surface floats to mix up colors; (4) using tucked-stitch patterns to stack colors; (5) alternating mismatched handpainted skeins to achieve a consistent appearance; (6) using the multicolor yarn for portions of a Fair Isle design; or (7) adding holes with lace patterns.",0.3182,Positive,1,Books,082308552X
+2068,Design,appearance,This is definitely aesthetically created for a grade school level with the juvenile photos/outer appearance in the book itself.,0.5719,Positive,1,Books,0711254044
+2091,Build Quality,build,"He's a nice guy with a large build, in protecting a woman he is sweet on from her violent ex gets arrested by plainclothes cops because he doesn't know who they are.",-0.296,Negative,1,Books,1400069866
+2118,Audio,audio,"There is also an audio CD that features all 41 songs, so you can listen as you read/play along.",0.0,Neutral,1,Books,1882146174
+2139,Display,screen,"Another section that shows its age involves direct screen writes, again going back to the days prior to 32-bit Windows.",0.0,Neutral,1,Books,0766846822
+2166,Price,discounted price,A good read all in all at a discounted price.,0.4767,Positive,1,Books,1250147603
+2198,Display,screen,"It has a less-than-professional look in places, where an image should have printed in color or on glossy paper and as a result is unclear, or a screen-captured chart is slightly out of focus due to poor resolution.",-0.6249,Negative,1,Books,1491939206
+2227,Build Quality,build,It is more encouraging you to look at things and develop your own plan and build your own mothering confidence.,0.7902,Positive,1,Books,1595553231
+2250,Noise,noise,"Wow, what amazing story telling, where the author kept the props very simple and everything was focused on what the woman revealed to us through her daily and repetitive routine, her conversation with her husband (who for all we know was paralysed by a flying bullet) and the background noise from the war.",0.6486,Positive,1,Books,1590513444
+2274,Build Quality,build,Build your own super powers!,0.636,Positive,1,Books,0399168680
+2312,Build Quality,build,"You never see the outside or the inside of there home they build, or the barn, or pastureland, garden, or the set up to this venture of Living off grid.",0.0,Neutral,1,Books,1624145388
+2357,Design,appearance,"Despite these few missteps, I still enjoyed reading of Bruno's adventures and of the reappearance from one of his colleagues from Sarajevo, not to mention the appearance of a new character who quickly stole my heart.",0.872,Positive,1,Books,0385349521
+2361,Display,screen,"I can see how it could be adapted for the screen in such a way, especially since the story does lend itself to movie adaption.",0.0,Neutral,1,Books,1612183530
+2363,Noise,noise,"the Las Torres is in an unbeatable location, and despite the huge crowds and summer festival in full swing on the Plaza Mayor, there was virtually no outside noise.",0.0098,Neutral,1,Books,1566918847
+2391,Build Quality,build,"[[VIDEOID:b90224b85b544e698099b92b99c52a88]] If either you or your child wants to learn how to think like a LEGO Master Builder, then STAR WARS: BUILD YOUR OWN ADVENTURE is a good place to start. | The packet includes a rebel recruit mini-figure (“Zin Evalon”), and enough bricks to build his Y-Wing fighter (see the book’s front cover for a picture of the model).",0.2384,Positive,2,Books,1465450459
+2409,Price,decent price,finding a good quality one at a decent price is sometimes hard.,0.3612,Positive,1,Books,159359304X
+2433,Build Quality,build,"Here are several of many important points that really resonate with me: 1- ""When there's a gap between what you say and what you do, it undermines your integrity, making it harder for people to trust you."" 2- ""Leadership amounts to wanting more for our people than what we want from them."" 3 - ""You must first look inward and lead yourself before you will be great at leading others."" 4- ""Your willingness to share determines how effectively you will build trust with others.",0.9595,Positive,1,Books,1885167873
+2439,Price,current price,At the current price (about $10) this book is a bargain.,0.2023,Positive,1,Books,1620872609
+2478,Design,appearance,"Young, also called ""Hobbit houses"" due to their fairytale appearance.",0.0,Neutral,1,Books,0472115049
+2509,Design,appearance,He takes more pride in his appearance when he leaves the house for class or work.,0.4005,Positive,1,Clothing_Shoes_and_Jewelry,B08N61KQKV
+2554,Price,good price,"Very happy, and at a good price.",0.7841,Positive,1,Clothing_Shoes_and_Jewelry,B095CKHYG1
+2583,Price,discounted price,*I purchased this at a discounted price in exchange for my honest & unbiased review.,0.5267,Positive,1,Clothing_Shoes_and_Jewelry,B01E3NOIZ2
+2600,Delivery,shipping | slow shipping,I will probably not consider things from this vendor again due to the low quality and slow shipping.,-0.2732,Negative,2,Clothing_Shoes_and_Jewelry,B007FRUWV8
+2698,Build Quality,durability,Love the durability!,0.6696,Positive,1,Clothing_Shoes_and_Jewelry,B00XWACCEW
+2740,Display,screen,The Hilfiger name is embroidered instead of screen printed and looks very nice.,0.4754,Positive,1,Clothing_Shoes_and_Jewelry,B07BS2BW34
+2769,Design,appearance,elegant/casual in appearance and it holds a good amount of my products.,0.4404,Positive,1,Clothing_Shoes_and_Jewelry,B0768QY91K
+2845,Build Quality,durability,I’m not sure about durability,-0.2411,Negative,1,Clothing_Shoes_and_Jewelry,B015JEEO8K
+2862,Price,good price,"Cute,Good price wish they had more colors",0.4019,Positive,1,Clothing_Shoes_and_Jewelry,B07ZHYQJBT
+2879,Price,low price,Classy blouse at a low price!,0.2714,Positive,1,Clothing_Shoes_and_Jewelry,B07PLLWH1Y
+2901,Price,excellent price,Excellent price for this item.,0.5719,Positive,1,Clothing_Shoes_and_Jewelry,B00KMA7OMK
+2902,Display,screen,Makes the perfect blank if your a screen printer ..,0.5719,Positive,1,Clothing_Shoes_and_Jewelry,B06XSS931G
+2902,Delivery,shipping | slow shipping,slow shipping,0.0,Neutral,2,Clothing_Shoes_and_Jewelry,B06XSS931G
+2942,Display,screen,The image screen print is well done.,0.2732,Positive,1,Clothing_Shoes_and_Jewelry,B0B5KBL2SK
+2949,Price,great price | price point,Great Price Point.,0.6249,Positive,2,Clothing_Shoes_and_Jewelry,B0719KWD2S
+3000,Price,reasonable price,"good product, reasonable price.",0.4404,Positive,1,Grocery_and_Gourmet_Food,B071K17BC8
+3004,Price,current price | high price,3 stars overall due to the high price. | At the current price of $14.25 ($15 minus 5%) comes to $2.38 per can.,0.0,Neutral,2,Grocery_and_Gourmet_Food,B09DYBLCDY
+3005,Delivery,shipping,"Nice lemon flavor, crisp cookie, good quantity also, no breakage in shipping.",0.5423,Positive,1,Grocery_and_Gourmet_Food,B00N0497I4
+3010,Price,great price | price good,Great price Good flavors Easy to grab and go Kids love them I freeze them and put them in their lunchbox to keep things cool also,0.9485,Positive,2,Grocery_and_Gourmet_Food,B074PY4Y6J
+3028,Price,premium price,Terrible ingredients like corn syrup..premium price !!,-0.2924,Negative,1,Grocery_and_Gourmet_Food,B079TY4T7C
+3033,Price,current price,"Both varieties taste the same and pack the same nutriional punch except that at the current price of $14.99 for 24 ounces it is a lot more and a lot cheaper than their organic variety. | In summary, at current price of $14.99 this is very reasonable for a 24 ounce bag.",0.0,Neutral,2,Grocery_and_Gourmet_Food,B07D8J2887
+3052,Price,good price,Good price,0.4404,Positive,1,Grocery_and_Gourmet_Food,B0041WW6EQ
+3100,Price,great price,Great product at a great price,0.8481,Positive,1,Grocery_and_Gourmet_Food,B005CD4196
+3107,Delivery,fast delivery,Excellent quality and fast delivery,0.5719,Positive,1,Grocery_and_Gourmet_Food,B0738R2QH3
+3122,Price,fair price,"Excellent caramels, high quality at a fair price.",0.7184,Positive,1,Grocery_and_Gourmet_Food,B079TRNVHX
+3123,Price,current price,The current price of $19.95 ($29.95 minus $10) is competitively priced for this set.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B09K9V3QWP
+3144,Price,current price,"Also, the current price of $14.99 is reasonable for that amount.",0.0,Neutral,1,Grocery_and_Gourmet_Food,B09XVPDJL8
+3149,Price,current price,the current price of $8.54 for one pound is very pricey for this.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B097RZV79H
+3172,Price,high price,had to pay a very high price to get it.,-0.1027,Negative,1,Grocery_and_Gourmet_Food,B0118BNRUY
+3191,Price,great price,Great flavor and great price.,0.8481,Positive,1,Grocery_and_Gourmet_Food,B07S5LF1NL
+3193,Price,good price,Good price.,0.4404,Positive,1,Grocery_and_Gourmet_Food,B00CM36GC4
+3204,Price,price point,not over fill you either can't beat the price point,0.0,Neutral,1,Grocery_and_Gourmet_Food,B01FNVH6PW
+3222,Price,flavor great price | great price,"Natural flavored, wonderful flavor great price for the size and quality",0.8834,Positive,2,Grocery_and_Gourmet_Food,B000VDZGP0
+3230,Price,current price,The current price of $19.87 comes to almost $.55 cents per K-cup.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B09PM8HJN5
+3269,Delivery,shipping,because the plant was prepared perfectly for shipping it was fine.,0.7845,Positive,1,Grocery_and_Gourmet_Food,B00NYNTRPO
+3295,Price,current price,The current price of $8.99 comes to $2.25 per ounce.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B09W8LXBPN
+3300,Price,fair price,Great taste and fair price.,0.7506,Positive,1,Grocery_and_Gourmet_Food,B00EDHWBW6
+3308,Price,premium price,I am thrilled to find it and was willing to pay a premium price for SPAM Jalapeno.,-0.186,Negative,1,Grocery_and_Gourmet_Food,B07G9929R8
+3308,Delivery,shipping,"the shipping part was awful - Came in just a loosely sealed plastic bag, inside an envelope type shipping bag.",-0.4588,Negative,1,Grocery_and_Gourmet_Food,B07G9929R8
+3337,Price,great price,Great product at a great price!,0.8588,Positive,1,Grocery_and_Gourmet_Food,B07RRZLLHQ
+3349,Delivery,fast delivery,fast delivery.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B0010XVRXK
+3359,Price,current price,The current price of $12.87 comes to 4.29 per box or $.27 cents per tea bag.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B08VN2RGRK
+3378,Price,pricing,Some of these teas I bought in bulk for future use at better pricing.,0.4939,Positive,1,Grocery_and_Gourmet_Food,B014RU082S
+3394,Price,current price,The current price of $14.96 for 1.76 ounces is on the high side of competitively priced.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B096QZTXSV
+3407,Price,great price,Love these because of the great price and can take them to our elementary school parties and such they are compliant with the no peanut/treenut policy!,0.8777,Positive,1,Grocery_and_Gourmet_Food,B00934JI0M
+3425,Price,current price | pricing,The current price of $27.89 comes to $5.27 per ounce which is expensive | on par with the pricing of higher quality teas.,0.0386,Neutral,2,Grocery_and_Gourmet_Food,B09DSVNQFB
+3462,Price,discounted price,*I purchased this at a discounted price in exchange for my honest & unbiased review.,0.5267,Positive,1,Grocery_and_Gourmet_Food,B00U0ISEUK
+3475,Price,current price,The current price of $11.69 ($12.99 minus 10%) comes to $.69 cents per ounce as it is a 16.9 fluid-ounce bottle.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B09RY15H7S
+3478,Price,pricing,Really hard to find locally and pricing this way sucks,-0.4927,Negative,1,Grocery_and_Gourmet_Food,B07XVFN4DZ
+3490,Price,current price,The current price of $23.99 comes to $.96 cents per serving.,0.0,Neutral,1,Grocery_and_Gourmet_Food,B08S33BTF1
+3500,Price,current price,The current price of $17.98 ($19.98 minus $2) is reasonable if purchasing this as a regular scale only.,0.0,Neutral,1,Health_and_Household,B09NZMFMZ2
+3505,Price,good price,Plenty of bags at a good price.,0.4404,Positive,1,Health_and_Household,B013H12DLM
+3512,Price,current price,The current price of $16.97 is also competitively priced.,0.0,Neutral,1,Health_and_Household,B09R6S66B1
+3514,Price,current price,The current price of $7.99 is an expensive,0.0,Neutral,1,Health_and_Household,B09P1JDH5W
+3517,Price,current price,The current price of $6.99 is appropriately priced for this case.,0.0,Neutral,1,Health_and_Household,B097JZHN5P
+3523,Price,current price,The current price of $54.99 comes to a competitively priced $1.83 per gift bag for such a large size.,0.4404,Positive,1,Health_and_Household,B094XB7R27
+3526,Price,current price,The current price of $16.99 comes to $.34 cents each.,0.0,Neutral,1,Health_and_Household,B093Q5SYZ8
+3533,Price,current price,The current price of $13.45 is a competitive $.84 cents per roll.,0.1779,Positive,1,Health_and_Household,B08H3RY683
+3535,Price,current price,The current price of $12.99 for 20 pieces comes to $.65 cents per piece which is competitively priced.,0.0,Neutral,1,Health_and_Household,B08W2J5DC6
+3536,Price,current price,The current price of $8.54 ($8.99 minus 5%) comes to $.07 cents per bag.,0.0,Neutral,1,Health_and_Household,B096BNDXNZ
+3540,Price,current price,"Overall, this is good and at the current price of $15.99 is competitively priced for a medium support brace such as this.",0.6808,Positive,1,Health_and_Household,B09XT23M2V
+3543,Price,price range,Normally my Norelco's were around the $40-60 price range and would last (battery/blades) about 2-3 years.,0.0,Neutral,1,Health_and_Household,B003V3476G
+3546,Design,unique design,This is a very unusual pill case with a unique design.,0.0,Neutral,1,Health_and_Household,B08KVZWYQ5
+3546,Price,current price,The current price of $11.99 is competitive for this.,0.1779,Positive,1,Health_and_Household,B08KVZWYQ5
+3548,Display,display | display medium,"From a strength and showcase perspective, they are very good heavy-duty bags which are perfect for gifting items that one wants to put on display. | Obviously it is best to display an item with tissue paper which I did not do in my photo. | They are about three-quarter the size of a supermarket paper bag, so they can display medium gifts such as vases (depending on the dimensions) and equivalent items.",0.3787,Positive,4,Health_and_Household,B09QJMP5TJ
+3548,Price,current price,The current price of $17.59 ($21.99 minus 20%) comes to a competitively priced $1.76 per bag.,0.0,Neutral,1,Health_and_Household,B09QJMP5TJ
+3549,Price,current price | excellent price,The current price of $8.99 ($9.99 minus 10%) is an excellent price.,0.5719,Positive,2,Health_and_Household,B09YPQ5K6B
+3557,Price,current price,At the current price of $4.59 comes to $1.15 per roll.,0.0,Neutral,1,Health_and_Household,B0BD4H44X2
+3560,Price,current price,The current price of $16.99 is on the low side of competitively priced.,-0.2732,Negative,1,Health_and_Household,B09Q1NQYZT
+3565,Price,current price,The current price of $15.46 (that's $16.99 plus 9% off) is competitive,0.1779,Positive,1,Health_and_Household,B08CRRTFMM
+3582,Price,current price,At the current price of $7.99 this comes to $.33 cents per roll or $.7 cents per yard which is very reasonable and also commensurate with the quality.,0.0,Neutral,1,Health_and_Household,B094N5TQ8P
+3587,Price,current price,The current price of $24.99 is competitively priced.,0.0,Neutral,1,Health_and_Household,B09VL63MDZ
+3588,Price,current price,The current price of $29.99 for 10 bottles comes to $3 per bottle or a little less than $.38 cents per ounce.,0.0,Neutral,1,Health_and_Household,B0887YYP7Z
+3590,Price,current price,The current price of 14.99 for 24 boxes comes to almost $.63 cents per mini bag-type box.,0.0,Neutral,1,Health_and_Household,B09B3HGRXZ
+3591,Price,current price,The current price of $99.99 ($129.99 minus $20) is a typical price.,0.0,Neutral,1,Health_and_Household,B08S6KCQDS
+3593,Price,current price,This monitor is basic and the current price of $29.66 is competitive for this.,0.1779,Positive,1,Health_and_Household,B08GCPJ8C1
+3593,Battery,battery operated | battery operation,"Unfortunately, it does not come with a case and it is battery operated | It is great for portability, comes with a hard case, and is battery operated only. | In addition to battery operation it comes with an AC adapter, two very flimsy cuffs, and a case. | There’s no case and it is battery operated only. | It comes with a carrying case and it is battery operated only.",-0.0128,Neutral,5,Health_and_Household,B08GCPJ8C1
+3599,Price,current price,the current price of $18.99 comes to $ 3.17 per gift bag which is way too expensive.,0.4404,Positive,1,Health_and_Household,B097DLHDV5
+3601,Price,current price,At the current price of $8.99 it comes to $1.50 per roll which is on the very high side of competitively priced.,0.0,Neutral,1,Health_and_Household,B0922HGBNZ
+3603,Price,current price,The current price of $8.39 ($11.99 minus 30%) comes to $2.10 per bag which is expensive,0.0,Neutral,1,Health_and_Household,B09MY6XMWC
+3605,Price,current price,The current price of $19.99 is expensive,0.0,Neutral,1,Health_and_Household,B09TCJ8VP4
+3610,Display,asobilor large display | display | display makes | display readout | display upper | display upper arm | large display | large display upper | lcd display | lcd display readout | screen | urbest large display,"- The LCD Display readout is large for easy reading. | - The display is large. | I was able to clear the readings by pressing the MEM key and then the POWER button and holding both until I got a --- on the screen and everything zeroed out. | The LCD Display is large and easy to read. | The drawbacks are that I could not get the monitor to pair with the app with Bluetooth on and the angle of the display makes it difficult to read unless it is tilted back. | (3 stars) [[ASIN:B091CKDZ9R Asobilor Large Display Upper Arm BP Monitor]] – This monitor has two user modes with 90 readings per user. | The display is large for easy reading. | (2 stars) [[ASIN:B09DPPF2ZD URBEST Large Display Upper Arm BP Monitor]] – This monitor has two user modes with 90 readings per user. | The LCD Display is large | The LCD Display is large and easy to read and color coded in orange, green, and red based on the hypertension level—which is EXCELLENT. | It has a large display and takes two AAA batteries NOT included. | The LCD Display is large, easy to read, and color coded in orange/yellow, green, and red based on the hypertension level. | The LCD Display is large, easy to read, and the hypertension level is highlighted in black along the bar.",0.2722,Positive,50,Health_and_Household,B09T6TYKQD
+3610,Price,current price,The current price of $26.60 is reasonable for this.,0.0,Neutral,1,Health_and_Household,B09T6TYKQD
+3610,Battery,battery operated | battery operation,"Unfortunately, it does not come with a case and it is battery operated | It is great for portability, comes with a hard case, and is battery operated only. | In addition to battery operation, it comes with an AC adapter, two very flimsy cuffs, and a case. | There’s no case and it is battery operated only. | It comes with a carrying case and it is battery operated only. | It is only battery operated via 4 AAA batteries and only has one user mode with 99 memory points.",-0.0107,Neutral,6,Health_and_Household,B09T6TYKQD
+3610,Design,cuff design,"Unfortunately, the BP is actually 20 points lower than it should be for the top number (systolic pressure) and 0 to 5 points lower for the bottom number (diastolic pressure) mostly due to the unit/cuff design that does not allow for a secure fit.",-0.5523,Negative,1,Health_and_Household,B09T6TYKQD
+3623,Price,current price,The current price of $34.99 is pricey for this.,0.0,Neutral,1,Health_and_Household,B07DNHP516
+3626,Price,current price,"At the current price of $9.99, they come to $2.50 each which I do not consider worth it.",-0.1695,Negative,1,Health_and_Household,B09GW93BRV
+3633,Price,current price | price range,"At the current price of $53.99 ($59.99 minus 10%), this is an expensive targeted massager. | At this price range, the controls need to be available at all times.",0.0,Neutral,2,Health_and_Household,B09JT15JQF
+3636,Noise,noise | white noise,I have been sleeping with white noise machines for years now. | Charger works great and white noise has loads of settings/sounds which is wonderful.,0.4158,Positive,4,Health_and_Household,B09VF74QWN
+3644,Noise,noise | white noise,"[[VIDEOID:424af2a2bc6564c1dddfb03dea1cd88]] This sound machine comes with a total of nine sounds (white noise, sea waves, crickets, rain, forest birds sound, streams sound, and three different lullabies).",0.0,Neutral,2,Health_and_Household,B093GGWVQF
+3644,Battery,battery operated,It is battery operated and is packaged with a USB cable,0.0,Neutral,1,Health_and_Household,B093GGWVQF
+3644,Price,current price,The current price of $17.99 ($19.99 minus 10%) is reasonable for this if it fully worked to my satisfaction,0.4404,Positive,1,Health_and_Household,B093GGWVQF
+3645,Noise,noise | white noise,"Full disclosure, I have been using white noise to help supplement and aid my restful sleep for many, many years. | This white noise machine is great with a great variety of sounds.",0.7425,Positive,4,Health_and_Household,B096NQSDDM
+3647,Price,current price,The current price of $16.49 is reasonable for this as it comes to $8.25 per cinch-strap pouch.,0.0,Neutral,1,Health_and_Household,B095RFT592
+3649,Price,current price,The current price of $9 is on the price side of competitive.,0.1779,Positive,1,Health_and_Household,B08ZG8LBXT
+3658,Price,current price,The current price of $13.29 ($13.99 minus 5%) is expensive and on the high end of competitively priced.,0.0,Neutral,1,Health_and_Household,B09CYCPQ3B
+3664,Price,current price,The current price of $8.99 for 12 comes to $.80 cents per box.,0.0,Neutral,1,Health_and_Household,B09BM67H39
+3671,Price,current price,The current price of $25.99 is also reasonably priced for this patient bed positioner as many of this type sell for about $5-$7 more.,0.0,Neutral,1,Health_and_Household,B09XDPF3QK
+3677,Price,current price,"Also, the current price of $23.99 for 150 wipes (3 packages of 50) is super expensive as well and comes to $.16 per wipe.",0.7184,Positive,1,Health_and_Household,B08CYD3WQ2
+3680,Price,good price,"Has a nice pleasant smell, good price and nicely packaged for shipping",0.8979,Positive,1,Health_and_Household,B07N8SJ5GF
+3680,Delivery,shipping,"Has a nice pleasant smell, good price and nicely packaged for shipping",0.8979,Positive,1,Health_and_Household,B07N8SJ5GF
+3683,Audio,audio,Quality was horrible on this one and there are no audio outputs.,-0.6908,Negative,1,Health_and_Household,B0078LSTWU
+3685,Price,excellent price,48 clothes at an excellent price!,0.6114,Positive,1,Health_and_Household,B001F0RBT2
+3705,Price,current price,"Obviously, the current price of $13.99 comes to $4.66 per odor eliminator.",0.0,Neutral,1,Health_and_Household,B09Z9XKC14
+3708,Display,asobilor large display | display | display makes | display readout | display upper | display upper arm | large display | large display upper | lcd display | lcd display readout | urbest large display,"- The LCD Display readout is large for easy reading. | - The display is large. | The LCD Display is large and easy to read. | The drawbacks are that I could not get the monitor to pair with the app with Bluetooth on and the angle of the display makes it difficult to read unless it is tilted back. | (3 stars) [[ASIN:B091CKDZ9R Asobilor Large Display Upper Arm BP Monitor]] – This monitor has two user modes with 90 readings per user. | The display is large for easy reading. | (2 stars) [[ASIN:B09DPPF2ZD URBEST Large Display Upper Arm BP Monitor]] – This monitor has two user modes with 90 readings per user. | The LCD Display is large | The LCD Display is large and easy to read and color coded in orange, green, and red based on the hypertension level—which is EXCELLENT. | It has a large display and takes two AAA batteries NOT included. | The LCD Display is large, easy to read, and color coded in orange/yellow, green, and red based on the hypertension level. | The LCD Display is large, easy to read, and the hypertension level is highlighted in black along the bar.",0.2766,Positive,51,Health_and_Household,B09VZF237H
+3708,Price,current price,The current price of $17.99 ($19.99 minus 10%) is reasonable for this.,0.0,Neutral,1,Health_and_Household,B09VZF237H
+3708,Battery,battery operated | battery operation,"Unfortunately, it does not come with a case and it is battery operated | It is great for portability, comes with a hard case, and is battery operated only. | In addition to battery operation, it comes with an AC adapter, two very flimsy cuffs, and a case. | There’s no case and it is battery operated only. | It comes with a carrying case and it is battery operated only. | It is only battery operated via 4 AAA batteries and only has one user mode with 99 memory points.",-0.0107,Neutral,6,Health_and_Household,B09VZF237H
+3708,Design,cuff design,"Unfortunately, the BP is actually 20 points lower than it should be for the top number (systolic pressure) and 0 to 5 points lower for the bottom number (diastolic pressure) mostly due to the unit/cuff design that does not allow for a secure fit.",-0.5523,Negative,1,Health_and_Household,B09VZF237H
+3711,Price,current price,The current price of $15.99 is competitive.,0.1779,Positive,1,Health_and_Household,B09MBZQNDB
+3714,Build Quality,build,"The Finish jet Dry Dishwasher Cleaner, really removed the hard water calcium build up in the machine.",0.0094,Neutral,1,Health_and_Household,B004S0DZ0A
+3716,Price,fair price,Not mention the fair price.,-0.2411,Negative,1,Health_and_Household,B06XKV9DY7
+3718,Battery,battery level,The cross bottom is the battery level and the cross top is the torque pressure indicator.,-0.1027,Negative,1,Health_and_Household,B08F47KTKN
+3723,Price,good price,Good price and the product works well.,0.6124,Positive,1,Health_and_Household,B06XZ2GXS7
+3725,Build Quality,build | medium build,I tried this on my boyfriend and it was difficult to use because he is of medium build.,-0.3612,Negative,2,Health_and_Household,B09FLFXBMV
+3730,Charging,charging,these are in no way worth the $22.99 they are charging.,-0.434,Negative,1,Health_and_Household,B08ZCD113W
+3732,Price,current price,The current price of $9.40 ($9.89 minus 5%) is pricey for what this is.,0.0,Neutral,1,Health_and_Household,B09ZTX9HP2
+3733,Price,great price,"at a great price and is comparable to the name brand, just not for me.",0.6249,Positive,1,Health_and_Household,B0711QN1ZQ
+3740,Price,good price,"All those great vitamin levels, in a good quantity and at a good price!",0.908,Positive,1,Health_and_Household,B002H0KZ9M
+3745,Price,current price,The current price of $24.64 is competitively priced for a pair of sleeves.,0.0,Neutral,1,Health_and_Household,B08DG77M5X
+3747,Price,current price,"Also, the current price of $39.95 is a pricey $13.32 per roll-on for an aroma that is short-lived.",0.0,Neutral,1,Health_and_Household,B09QDRR1R5
+3751,Price,great price,great price too!,0.6588,Positive,1,Health_and_Household,B076ZT3QFD
+3757,Price,good price,Very good price for the quality.,0.4927,Positive,1,Health_and_Household,B000GDI2F6
+3759,Display,asobilor large display | display | display makes | display readout | display upper | display upper arm | large display | large display upper | lcd display | lcd display readout | urbest large display,Other monitors usually display an average after three readings. | - The LCD Display readout is large for easy reading | - The display is large. | - The display readability is muted by the backlight as a result of other faded numbers shining through. | The LCD Display is large | The drawbacks are that I could not get the monitor to pair with the app with Bluetooth on and the angle of the display makes it difficult to read unless it is tilted back. | The LCD Display is large and easy to read. | (3 stars) [[ASIN:B091CKDZ9R Asobilor Large Display Upper Arm BP Monitor]] – This monitor has two user modes with 90 readings per user. | The display is large for easy reading. | (2 stars) [[ASIN:B09DPPF2ZD URBEST Large Display Upper Arm BP Monitor]] – This monitor has two user modes with 90 readings per user.,0.1709,Positive,37,Health_and_Household,B09GVR6X6W
+3759,Price,current price,The current price of $26.99 ($29.99 minus 10%) is competitively priced.,0.0,Neutral,1,Health_and_Household,B09GVR6X6W
+3759,Battery,battery operated | battery operation,"Unfortunately, it does not come with a case and it is battery operated | It is great for portability, comes with a hard case, and is battery operated only. | In addition to battery operation, it comes with an AC adapter, two very flimsy cuffs, and a case. | There’s no case and it is battery operated only. | It comes with a carrying case and it is battery operated only. | It is only battery operated via 4AAA batteries and only has one user mode with 99 memory points.",-0.0107,Neutral,6,Health_and_Household,B09GVR6X6W
+3759,Design,cuff design,"Unfortunately, the BP is actually 20 points lower than it should be for the top number (systolic pressure) and 0 to 5 points lower for the bottom number (diastolic pressure) mostly due to the unit/cuff design that does not allow for a secure fit.",-0.5523,Negative,1,Health_and_Household,B09GVR6X6W
+3762,Price,current price,This comes in a 240-count two pack (480 sheets total) for the current price of $11.29.,0.0,Neutral,1,Health_and_Household,B07DC8G3JK
+3763,Display,screen,"We are guilty of looking at a screen thru-out an entire day.. | After doing research; I found out hue, light, screen brightness from computers could be causing a lot of these physical issues. | These also can get worse and without altering/limiting screen time. | All pretty trustable sources!) Suggested solutions were a Light blocking film to cover entire screen (my family hated- as they found it hard to see screen clearly from all angles.) So, the other suggestion was wearing Blue Light Blocking glasses and it led us to these! | working on screen for 1-2hr. | Overall, these are definitely worth giving a try if, anyone is noticing the side effects of increased on screen time and headaches.",0.0757,Positive,6,Health_and_Household,B082S9XRFD
+3763,Price,price point,Price point seems fair for the results one may receive...,0.3182,Positive,1,Health_and_Household,B082S9XRFD
+3776,Price,current price,The current price of $19.94 ($20.99 minus 5%) for 12 boxes comes to a slightly pricey $1.66 per box.,0.0,Neutral,1,Health_and_Household,B09LHC94KW
+3792,Design,appearance,She is noticing some improvement with the appearance of her teeth.,0.4588,Positive,1,Health_and_Household,B07CMQ2H62
+3795,Price,current price,The current price of $14.59 ($15.59 minus $1) is competitively priced at $.91 cents per box.,0.0,Neutral,1,Health_and_Household,B08RMPYNCB
+3800,Price,current price,The current price of $8.99 ($9.99 minus 10%) comes to $.75 cents per sheet.,0.0,Neutral,1,Health_and_Household,B099ZPKVWN
+3802,Display,display | display makes,"the LED display is vibrant and easy to read, it fades out at the bottom because there is not enough tilt. | Also, the tilt of the display makes the BP readings fade out at the bottom. | If the “Smart” feature worked for me and the tilt of the display was more angled this would have gotten 4 stars. | The drawbacks are that I could not get the monitor to pair with the app with Bluetooth on and the angle of the display makes it difficult to read unless it is tilted back.",0.0034,Neutral,6,Health_and_Household,B08DTWKYC9
+3802,Price,current price,The current price of $45.99 is too expensive for this unit in my opinion.,0.0,Neutral,1,Health_and_Household,B08DTWKYC9
+3802,Battery,battery operated | battery operation,"Unfortunately, it does not come with a case and it is battery operated | It is great for portability, comes with a hard case, and is battery operated only. | In addition to battery operation it comes with an AC adapter, two very flimsy cuffs, and a case. | There’s no case and it is battery operated only. | It comes with a carrying case and it is battery operated only. | It is only battery operated via 4AAA batteries and only has one user mode with 99 memory points.",-0.0107,Neutral,6,Health_and_Household,B08DTWKYC9
+3818,Display,display | lcd display,The LCD display is large as is the cuff size that will fit most individuals. | The LCD Display is medium | the display on the cuff is small. | The LCD Display is large and easy to read.,0.229,Positive,7,Health_and_Household,B096KF63NJ
+3818,Price,current price,The current price of $31.99 ($39.99 minus 20%) is competitively priced.,0.0,Neutral,1,Health_and_Household,B096KF63NJ
+3818,Battery,battery operated | battery operation,"It does not come with a case and it is battery operated | It is great for portability, comes with a hard case, and is battery operated. | In addition to battery operation, it comes with an AC adapter, two very flimsy cuffs, and a case.",0.1906,Positive,3,Health_and_Household,B096KF63NJ
+3818,Charging,charging,This is rechargeable and comes with the USB Type C cable for charging.,0.0,Neutral,1,Health_and_Household,B096KF63NJ
+3832,Price,current price,The current price of $27.50 comes to $6.88 per mask which is on the high side of competitively priced.,0.0,Neutral,1,Health_and_Household,B0927WLZR4
+3834,Build Quality,build | medium build,I tried this on my boyfriend and it was pretty easy to use and he is of medium build.,0.7269,Positive,2,Health_and_Household,B092M7C6PS
+3854,Price,good price,It works very good for me and I think it's a good price for this one.,0.7264,Positive,1,Health_and_Household,B085VG2MM2
+3856,Price,current price,There are three in the package and the current price of $16.16 ($17.95 minus 10%) is about right at $5.39 per mask.,0.0,Neutral,1,Health_and_Household,B08L1JJ6JW
+3858,Price,current price,"At the current price of $25.80, this comes to $2.15 per packet which is reasonable.",0.0,Neutral,1,Health_and_Household,B0BB9TXLYN
+3859,Price,current price,The current price of $14.99 for 320 wipes comes to $.5 cents per wipe which is reasonable considering most wipes sell for $.7 to $.10 cents per wipe.,0.0,Neutral,1,Health_and_Household,B0977W8JCK
+3860,Price,current price,The current price of $13.99 is competitive.,0.1779,Positive,1,Health_and_Household,B08LP73N15
+3862,Price,current price,The current price of $15.99 is pricey,0.0,Neutral,1,Health_and_Household,B08DHZVGMW
+3873,Price,current price,The current price of $12.99 is a bit pricey and is the only reason I rated this 4 stars.,0.0,Neutral,1,Health_and_Household,B08GHJFNCK
+3876,Price,current price,The current price of $9.99 is reasonably priced for this.,0.0,Neutral,1,Health_and_Household,B0B9N47G2X
+3886,Price,current price,The current price of $17.79 is competitively priced for this.,0.0,Neutral,1,Health_and_Household,B094JS3D4D
+3887,Price,current price,The current price of $19.25 is competitive as it comes to about $6.42 per foot.,0.1779,Positive,1,Health_and_Household,B08CN6ZTTP
+3892,Price,great price,"These are a great price, and I get allot More for less money.",0.6249,Positive,1,Health_and_Household,B08KJ5MSGT
+3893,Price,pricing,Have always used this product and will order from now on three amazon it’s better pricing and it comes in 3 pack,0.5574,Positive,1,Health_and_Household,B00W2EWL22
+3894,Price,current price,The current price of $13.59 (that's $16.99 plus 20% off) is competitive for this.,0.1779,Positive,1,Health_and_Household,B08RDQZQBD
+3900,Price,current price,The current price of $37.98 ($39.98 minus 5%) is on the high side of competitively priced for this patient bed positioner.,0.0,Neutral,1,Health_and_Household,B09PBHQCQJ
+3921,Charging,charging,"It comes with a user pamphlet, the gun, A/C charging cable, six massage tools, and a posture brace that is not explained in the manual",-0.34,Negative,1,Health_and_Household,B09HCM7GCJ
+3921,Battery,battery level,"Once the unit turns on, the battery level is displayed on the LED.",0.0,Neutral,1,Health_and_Household,B09HCM7GCJ
+3921,Price,current price,The current price of $49.99 ($69.99 minus $20) is excellent for this gun.,0.3182,Positive,1,Health_and_Household,B09HCM7GCJ
+3925,Price,current price,The current price of $17.99 ($19.99 minus 10) is very reasonable as others are selling for about $3-$5 higher.,0.0,Neutral,1,Health_and_Household,B08PQN1XFN
+3926,Price,current price,At the current price of $37.99 these come to $.8 cents per wipe.,0.0,Neutral,1,Health_and_Household,B09BCPK7PL
+3930,Design,design does,The bi-focal design does take getting used to.,0.0,Neutral,1,Health_and_Household,B0BR9C88LW
+3930,Price,current price,The current price of $16.99 ($19.99 minus 15%) comes to $4.25 a pair which is competitively priced for four pairs of reading glasses.,0.0,Neutral,1,Health_and_Household,B0BR9C88LW
+3931,Price,current price,"Second, the current price of $5.99 is about $2 too much for this one bag.",0.0,Neutral,1,Health_and_Household,B097GTV7F3
+3939,Battery,battery life,60min battery life- I wish was longer between charges.,0.1531,Positive,1,Health_and_Household,B0B9GBJRXF
+3939,Charging,charging,charging if close to outlet.,0.0,Neutral,1,Health_and_Household,B0B9GBJRXF
+3957,Price,current price,The current price of $8.99 ($9.99 minus 10%) is reasonably priced for this pill organizer.,0.0,Neutral,1,Health_and_Household,B08YDWRDKP
+3961,Price,current price,the current price of $7.99 is pricey.,0.0,Neutral,1,Health_and_Household,B09C2WZ6R8
+3965,Price,excellent price,Excellent price!!,0.6467,Positive,1,Health_and_Household,B00AUKKAX2
+3970,Price,current price,The current price of $14.99 comes to $.50 cents per bag which is competitively priced.,0.0,Neutral,1,Health_and_Household,B09DSZGDX8
+3974,Price,current price,At the current price of $20.89 ($21.99 minus 5%) for 12 boxes this comes to a reasonable $.44 cents per box.,0.0,Neutral,1,Health_and_Household,B09HMHHKLY
+3980,Price,current price,The current price of $7.12 ($7.49 minus 5%) is competitively priced at almost $.71 per bag.,0.0,Neutral,1,Health_and_Household,B091JTJSHH
+3987,Price,current price,ESSENTIAL OILS - Lilac - Violet - Gardenia - Neroli - Lily - Rose - Plumeria - Cherry Blossom - Jasmine - Tuberose The current price of $11.98 for 10 5ml bottles of essential oils comes to $1.20 per bottle.,0.0,Neutral,1,Health_and_Household,B09ZQPPTK9
+3990,Price,current price,The current price of $29.99 comes to a $1.50 per candle which I do consider slightly pricey for a bulk selection.,0.0,Neutral,1,Health_and_Household,B08TC83QSR
+3991,Price,current price,The current price of $24.29 ($26.99 minus 10%) is competitively priced for this.,0.0,Neutral,1,Health_and_Household,B0B1Q4545H
+4000,Delivery,quick delivery,Price was very good and super quick delivery.,0.8104,Positive,1,Health_and_Personal_Care,B07115XR3T
+4051,Price,good price,Good price.,0.4404,Positive,1,Health_and_Personal_Care,B08BMHLV4T
+4054,Delivery,shipping,"Super quick shipping, will buy them again when needed.",0.5994,Positive,1,Health_and_Personal_Care,B085SY1HDW
+4064,Delivery,quick delivery,Very quick delivery.,0.0,Neutral,1,Health_and_Personal_Care,B083NMF7H2
+4065,Delivery,fast delivery,"Great product, price and fast delivery.",0.6249,Positive,1,Health_and_Personal_Care,B0711MLY5F
+4090,Build Quality,build,"It's pretty cool, especially with cold season coming upon us I want to get a head of the game and build his little immune system.",0.7722,Positive,1,Health_and_Personal_Care,B01JGTJU60
+4095,Build Quality,build,My family constantly has problems with ear wax build up.,-0.4019,Negative,1,Health_and_Personal_Care,B07T4NNSSS
+4100,Display,screen,Great to relax you for sleep or a amid afternoon break when your eyes are tired from the computer screen.,0.6249,Positive,1,Health_and_Personal_Care,B08ZNMNDDB
+4129,Price,reasonable price,The replacement brush heads are available on Amazon for an incredibly reasonable price!,0.2481,Positive,1,Health_and_Personal_Care,B07MG4GZWW
+4140,Price,reasonable price,"Great design, reasonable price.",0.6249,Positive,1,Health_and_Personal_Care,B07XG76Q7P
+4140,Design,great design,"Great design, reasonable price.",0.6249,Positive,1,Health_and_Personal_Care,B07XG76Q7P
+4162,Design,appearance,"I've only tried it out so far, I am pleased with its appearance and solidity.",0.4404,Positive,1,Health_and_Personal_Care,B018WO3E7G
+4168,Price,current price,at the current price of $10.79 ($11.99 minus 10%) for 6 bags it comes to a pricey $1.80 per bag.,0.0,Neutral,1,Health_and_Personal_Care,B08K8GX1CX
+4182,Build Quality,build,I felt like I was suffering from build up on my tongue it felt awful,-0.5574,Negative,1,Health_and_Personal_Care,B072RCCSBV
+4206,Delivery,shipping,Great shipping.,0.6249,Positive,1,Health_and_Personal_Care,B00L3W7L2Y
+4215,Design,appearance,Nice appearance and great packaging.,0.7845,Positive,1,Health_and_Personal_Care,B088C4QPP4
+4226,Delivery,fast delivery,Fast delivery and work steadily.,0.0,Neutral,1,Health_and_Personal_Care,B01MXYB81A
+4227,Noise,noise | noise canceling,I'm going to look for active noise canceling buds instead.,0.4019,Positive,2,Health_and_Personal_Care,B0BJ2269M9
+4231,Price,current cost,The current cost of $ 19.99 for 3 bombs comes to a very expensive $6.66 per bomb.,-0.4939,Negative,1,Health_and_Personal_Care,B09BCW2ZXF
+4264,Charging,charging,"One star off easy of use for no instructions in the package and that the charging base doesn't fit in the travel case. | Note that the charging base is tiny, very easy to place. | Doesn't come with USB charging block, does come with the USB cable. | Since everyone has too many USB charging blocks I don't see that as a negative.",-0.1835,Negative,4,Health_and_Personal_Care,B07MG4GZWW
+4269,Build Quality,build,The build quality is excellent.,0.5719,Positive,1,Health_and_Personal_Care,B00VXJ09R6
+4273,Delivery,fast delivery,Great product and fast delivery.,0.6249,Positive,1,Health_and_Personal_Care,B01IEU0LOM
+4277,Price,good price | price point | reasonable price,"I am commenting on this for being a good size, with great ingredients, effective results, and at a reasonable price ($20 is a good price point for this).",0.9186,Positive,3,Health_and_Personal_Care,B077BTR9H4
+4286,Price,great price,"Very nice, exactly what i expected great price!",0.8169,Positive,1,Health_and_Personal_Care,B08WC1CTWG
+4298,Price,current price,The current price of $13.98 comes to an expensive $6.99 per mitt.,0.0,Neutral,1,Health_and_Personal_Care,B08QG3FBVK
+4343,Noise,noise,there is none of the annoying noise associated with the leakage.,0.3089,Positive,1,Health_and_Personal_Care,B015HLAO84
+4354,Price,low price,So glad to have found this supplement in a large quantity at a low price!,0.358,Positive,1,Health_and_Personal_Care,B001QJ6WPQ
+4355,Noise,noise,"I think the use of noise cancelling is a little lost in translation | When I travel and am in a secured place it's nice to be able to block out all the noise and get some good rest. | To be noise cancelling they would have to produce a counter noise, so the use of that term is incorrect",0.0151,Neutral,3,Health_and_Personal_Care,B0817SPHLY
+4358,Noise,noise | noise canceling,Not the best in noise canceling,-0.5216,Negative,2,Health_and_Personal_Care,B079TZSQ5B
+4413,Price,current price,"For the current price of $44, I am disappointed in this sleep mask.",-0.4767,Negative,1,Health_and_Personal_Care,B0B1TWKNDC
+4415,Camera,camera,Y whole family uses them for everything from glasses to camera lenses.,0.0,Neutral,1,Health_and_Personal_Care,B08683VKC7
+4418,Price,price range,"if this is all you can afford, I suggest you buy another similar product in this price range + supplement it with secondary face mask pathogen barriers as found on credible internet sites.",0.0,Neutral,1,Health_and_Personal_Care,B0896QCY6K
+4429,Noise,noise,The earmuffs are pretty noise insulating | do not block out all noise.,0.4175,Positive,2,Health_and_Personal_Care,B08224MF5C
+4457,Display,screen,"So comfortable, so nice looking and feeling, I feel like a 50s screen star, I'm just a glamorous napper.",0.9305,Positive,1,Health_and_Personal_Care,B07RD9YLG8
+4476,Price,current price,"The current price of $9.99 for this ensemble is excellent and the mask alone is worth that price. | If they left out the other junk, I would have rated this 5 stars at the current price of $9.99.",0.2787,Positive,2,Health_and_Personal_Care,B09RTRFNJL
+4490,Price,better price,at a better price.,0.4404,Positive,1,Health_and_Personal_Care,B07SKXXPMZ
+4523,Price,reasonable price,it has a well-rounded selection for a reasonable price.,0.0,Neutral,1,Software,B00G6CLN3Y
+4523,Camera,camera,"want to step up from your simple minimalistic editing program that came with your camera, for example, this is a good choice.",0.4939,Positive,1,Software,B00G6CLN3Y
+4523,Display,screen,The video was done using the Live Screen Capturing application that came with Pinnacle Studio.,0.0,Neutral,1,Software,B00G6CLN3Y
+4529,Price,great price,Great Price and I love Roxio with the Photo Suit.,0.8519,Positive,1,Software,B004QMT9D2
+4563,Audio,audio,New to audio book.,0.0,Neutral,1,Software,B004GJ6BY0
+4570,Audio,speaker,"I tried it in a number of settings, including playing a song streamed from my phone (the same device on which this app resides) to a bluetooth speaker.",0.2732,Positive,1,Software,B00I57UBOU
+4570,Display,display | screen | screen shots,See the screen shots for what it actually does - I love the simplicity and ease of use. | Therein is one of the areas where this can be improved: freeze the display with a pause and show the history of the notes being played.,0.7447,Positive,3,Software,B00I57UBOU
+4586,Price,great price,this is a great game at a great price.,0.8481,Positive,1,Software,B004HE5TAG
+4592,Display,screen | screen shots,"(sorry, pics were taken with my phone of my tablet and not screen shots)",-0.0772,Negative,2,Software,B0093BM38O
+4605,Camera,camera,"I either have to find a way to convert them to DVD, or plug the computer into the TV and go through all that configuration, or plug the camera into the TV and figure out why it's not working.",0.0,Neutral,1,Software,B00C56PM8M
+4605,Display,display,"I have testing streaming to an LG TV, and the TV simply tells me the feed is coming in, and do I want to display it.",0.0772,Positive,1,Software,B00C56PM8M
+4610,Price,decent price,It's a great concept and a decent price,0.6249,Positive,1,Software,B002GHT6O6
+4615,Camera,camera,I use this to monitor the camera on my driveway.,0.0,Neutral,1,Software,B004VD3YIM
+4617,Display,screen,"Unfortunately, the first screen to come up informed me that updates require a monthly or annual subscription, on top of the $299 software toll.",-0.1531,Negative,1,Software,B078PFWX2Z
+4662,Display,screen,The time will come up from that screen.,0.0,Neutral,1,Software,B013FBJ2XG
+4668,Display,display,Nice display showing note playback in real-time.,0.4215,Positive,1,Software,B01AOA9RUE
+4680,Price,high price,There is too much pushing to buy at too high price in my view.,0.0,Neutral,1,Software,B00JRSXIZ0
+4684,Display,screen,Screen turned black.,0.0,Neutral,1,Software,B01C9MG3LQ
+4716,Display,screen,Just a little too much search/find/screen-to-screen to get to where you want to be.,0.0772,Positive,1,Software,B0064E7WMU
+4738,Display,screen,"The app is laggy, it glitches and sometimes automatically shuts down or never seems to load past the opening screen. | It is very simple to use and I like the LiveTV viewing feature on the home screen.",0.1806,Positive,2,Software,B009P8EMCK
+4749,Build Quality,build,Will you take a risk and roll on and on or will you play it safe and build your score slow,0.4939,Positive,1,Software,B004V5PW4Y
+4757,Display,screen,The little animation that appears on the main screen makes it easy and convenient to use when you are finished with a &#34;session&#34;.,0.4404,Positive,1,Software,B007KBLHK4
+4770,Display,screen,blank screen.,0.0,Neutral,1,Software,B016HIOXJM
+4774,Audio,audio,"The Vidbox Audio Recorder is a nifty piece of software and hardware to transfer your cassettes, 8 tracks and LP's to mp3 or wav format, ensuring that the music you have held on to for so long can be listened to on your pc, a cd or a music player, like an iPod.",0.743,Positive,1,Software,B01M13NM8H
+4814,Display,screen,"Instead of organized text listings which are very easy to search and navigate, there are only large icons, which appear to be organized quite randomly, and you can only see a few items on a screen.",0.4927,Positive,1,Software,B00E81O27Y
+4847,Display,screen,"I have been seeing the Update nag screen for months only to find that in September 2014, Quicken 2014 is unusable.",-0.3612,Negative,1,Software,B00E7X9WZU
+4904,Display,display | large display,"this one is not bad, as long as you're using a device with a decently large display (Nexus 7 and larger, in my opinion)",0.431,Positive,2,Software,B004XMWJIC
+4950,Display,screen,no more blue screen of death.,-0.7269,Negative,1,Software,B004Q0PT3I
+4999,Price,great price,great price for all these figures.,0.6249,Positive,1,Toys_and_Games,B00CQHZ2LW
+5004,Delivery,shipping | shipping box,It was even wrapped in it's own plastic packaging to separate it from the other items in the shipping box from Amazon.,0.1779,Positive,2,Toys_and_Games,B0093PUC0Q
+5007,Build Quality,build,This was a good build and amazing value.,0.8442,Positive,1,Toys_and_Games,B0B9XN7KZH
+5052,Price,low price,Definetly a great toy at an amazingly low price.,0.4033,Positive,1,Toys_and_Games,B00Y8YOEOM
+5058,Delivery,quick delivery,Quick delivery and merchandise as described and pictured.,0.0,Neutral,1,Toys_and_Games,B075KNPPG4
+5063,Build Quality,build,This is a nice build in that it has an easy to assemble dragon which should be very popular with new builders. | it was a little too easy for our Tweens and pretty much was instantly regulated to the spare parts bin and was quickly cannabalized into a new build.,0.7669,Positive,2,Toys_and_Games,B07WJJPSF4
+5064,Price,fisher price | price point,For a price point of $30 I was expecting a strong durable toddler toy.. | Overall product has much less substance to it structure- I imagine fisher price as the standard in solid/quality..,0.2553,Positive,2,Toys_and_Games,B08YGLW9RQ
+5064,Audio,speaker,I do appreciate 2 volume settings- speaker is adequate..,0.5574,Positive,1,Toys_and_Games,B08YGLW9RQ
+5064,Noise,noise,its mostly clear so it’s not just chaotic noise.,0.6402,Positive,1,Toys_and_Games,B08YGLW9RQ
+5065,Build Quality,build,"It's an imaginative strategy game where you are trying to build a space empire | And this is definitely an ""engine-building"" game where the actions you take build on all actions you took in previous turns.",0.2009,Positive,2,Toys_and_Games,B00OYUZRIW
+5074,Delivery,fast shipping | shipping,Super fast shipping.,0.5994,Positive,2,Toys_and_Games,B0832FP267
+5075,Build Quality,build,"If they have a gift for the appropriate age, I would suggest 6-10yr old could build this with ease and most likely be appreciative. | Pieces are easily connected and as stated, it doesn’t take much to build.",0.5953,Positive,2,Toys_and_Games,B07XC3HPXH
+5075,Price,decent price | price point,"So, for a decent price point..",0.0,Neutral,2,Toys_and_Games,B07XC3HPXH
+5090,Battery,battery life,Easily accessible on/off switch to save battery life when not needed.,0.6808,Positive,1,Toys_and_Games,B00UL543R0
+5093,Design,appearance,Its like floam in appearance,0.3612,Positive,1,Toys_and_Games,B083J4TXSD
+5098,Build Quality,build,It took the two of them a couple of hours to build it.,0.0,Neutral,1,Toys_and_Games,B07QTDVKK2
+5109,Build Quality,build,"the pieces were so badly manufactured, it was NOT possible to even build the T-rex model.",-0.6113,Negative,1,Toys_and_Games,B07B7S3KWB
+5109,Display,display,a dinosaur without ribs is not anything you want to display.,-0.0572,Negative,1,Toys_and_Games,B07B7S3KWB
+5112,Camera,camera,The game can be played without a phone or camera,0.34,Positive,1,Toys_and_Games,B00K3EYRAM
+5115,Build Quality,build,He doesn't seem to mind because he just loves the build.,0.5719,Positive,1,Toys_and_Games,B075QVNXMP
+5132,Build Quality,build,[[VIDEOID:89a4ca72ad2336d37125d2e26688539a]] This set was as much fun to build as to play with!,0.7177,Positive,1,Toys_and_Games,B09NRNVX6L
+5134,Price,current price,"At the current price of $10.50, I think it is a great deal.",0.6249,Positive,1,Toys_and_Games,B01N9UXZXF
+5141,Display,display,"When you’re done, you have a great model to display, and when you tire of the model, you have a lot of elements available to use for other projects of your own design.",0.6249,Positive,1,Toys_and_Games,B07D4BWZ3T
+5171,Noise,noise,"Besides the cuteness factor, there is one other quality with this tea cart that greatly adds to its appeal- it doesn't make any noise!",0.5562,Positive,1,Toys_and_Games,B003XRDA7M
+5188,Price,current price,"At the current price of $10.39 ($12.99 minus 20%), this is a good buy.",0.4404,Positive,1,Toys_and_Games,B08YWN8Y71
+5201,Price,high price,"The toy is ok, just not something we will keep coming back to over and over, and for the high price, I wouldn’t recommend them.",0.3612,Positive,1,Toys_and_Games,B084JNKRFB
+5205,Build Quality,build,"Considering you have everything you need- except the batteries- to build three night lights, the price is more than fair.",0.3774,Positive,1,Toys_and_Games,B084GDH28B
+5205,Display,display,"Your child will love this, especially knowing that they created something so cool that mom and dad want to put it on display in their bedroom.",0.8439,Positive,1,Toys_and_Games,B084GDH28B
+5209,Price,fisher price,Love to add this to my Fisher Price Nativity Set.,0.6369,Positive,1,Toys_and_Games,B00TIH5L9Q
+5210,Price,reasonable price,"Fairly well made, reasonable price",0.2732,Positive,1,Toys_and_Games,B004QX4ABC
+5222,Display,display,"the figure is beautiful, and the display box arrived in perfect condition.",0.8225,Positive,1,Toys_and_Games,B07RTLW3H7
+5228,Design,appearance,It's very loud and the plastic used in the liner is crinkly in both sound and appearance.,0.0,Neutral,1,Toys_and_Games,B00C2S97HA
+5246,Build Quality,build,mine was yellow.) I saved this for myself to build and loved it.,0.7717,Positive,1,Toys_and_Games,B07GZ4PTLK
+5246,Display,display,"The set inspires play or for me, pleasure of display for this one.",0.8402,Positive,1,Toys_and_Games,B07GZ4PTLK
+5252,Build Quality,build,"This is a fun, quick 30 minute build for anyone who’s a Lego fan.. | I love this has stepped away from the typical “build a car/build a truck“ set!",0.6752,Positive,2,Toys_and_Games,B07WHFCSQF
+5261,Price,current price,The current price of $13.49 ($14.99 minus 10%) is reasonable for this.,0.0,Neutral,1,Toys_and_Games,B0B6PMF525
+5279,Display,display,It’s one of my all-time favorite LEGO buildings--one that I have on permanent display (alongside my big Disney castle model).,0.4588,Positive,1,Toys_and_Games,B07TB4WCJM
+5280,Design,appearance,She loves being able to create fun patterns with the dots and change up the appearance from time to time.,0.8442,Positive,1,Toys_and_Games,B09XVMSTPK
+5289,Build Quality,durability,So i still can’t give this item as high of a star as I would like because of durability I would recommend it if you don’t care if you have to replace it.,0.802,Positive,1,Toys_and_Games,B01CXSZRHM
+5297,Build Quality,build,"You build a basic &#34;stunt base&#34;, then choose the build that suits your numbered experience level: High Jump (1), Criss Cross (2), Long Jump (3), or The Drop (4). | (The stunt pictured on the box is the High Jump.) Because I'm experienced with the Track Builder System, I chose to build the Long Jump. | Unfortunately, this stunt kit is also one of the most difficult to build. | (Always remember that if you can't get the car to complete the stunt--no matter how hard you try--you probably made a mistake in the build.) The parts in the &#34;stunt base&#34; (see my first photo below) click together very tightly, and more or less permanently. | The only drawback is that it's harder to build than most Hot Wheels stunts.",-0.2622,Negative,5,Toys_and_Games,B015N3ROR0
+5297,Price,low price,"This is an excellent choice for any Track Builder System layout, because of its versatility, economical use of floor space, and low price (about $24 on Amazon).",0.5106,Positive,1,Toys_and_Games,B015N3ROR0
+5305,Price,current cost,"Since I am not a doll person, I am going to assume the current cost of $59.99 is competitively priced.",0.0,Neutral,1,Toys_and_Games,B07PDHVJ9G
+5313,Price,fisher price,Fisher price activity center This is The ultimate activity center!,0.0,Neutral,1,Toys_and_Games,B077SVYQ3Y
+5318,Noise,make noise | noise,Most kids will not mind anyway- they will find the vehicle so cool and fun that they will not even notice that it doesn't make noise or have any lights.,0.7618,Positive,2,Toys_and_Games,B008B68IUY
+5326,Build Quality,build,He doesn't seem to mind because he just loves the build.,0.5719,Positive,1,Toys_and_Games,B075QVKRSK
+5355,Display,display,My son built this for display purposes.,0.0,Neutral,1,Toys_and_Games,B01N7TYK9S
+5365,Delivery,shipping | shipping box,And crushed by Stereo it was packed in same shipping box.,-0.4215,Negative,2,Toys_and_Games,B00TY40EKO
+5368,Noise,noise,"It provides a means to make a little noise and create songs, making it a good choice as a creative outlet.",0.7675,Positive,1,Toys_and_Games,B000GGBQGK
+5368,Build Quality,durability,"It is so light, in fact, that I immediately began to question the guitar's durability.",0.0,Neutral,1,Toys_and_Games,B000GGBQGK
+5371,Build Quality,build,"Personally, I'm on the fence of the Spidey jet build",0.0,Neutral,1,Toys_and_Games,B07WMLFCTQ
+5372,Battery,battery does,The battery does last quite a,0.0,Neutral,1,Toys_and_Games,B013ZB2PY4
+5380,Price,decent price,2 pumps for a decent price.,0.0,Neutral,1,Toys_and_Games,B01ISCKPNS
+5382,Noise,noise,Doesn't make any noise,0.0,Neutral,1,Toys_and_Games,B07PRCNWZ6
+5390,Price,reasonable price,Something like this at a reasonable price would be excellent.,0.7351,Positive,1,Toys_and_Games,B01AUP85F6
+5395,Price,pricing,Others have reported Dollar store pricing..,0.0,Neutral,1,Toys_and_Games,B001O2DZ8C
+5395,Delivery,shipping,"I don't have a dollar store, and paid about $2 each for the set of 4 including shipping.",0.0,Neutral,1,Toys_and_Games,B001O2DZ8C
+5401,Price,price point,$15 price point makes easy + great gift or stocking stuffer!!,0.8881,Positive,1,Toys_and_Games,B09MDQCXSW
+5406,Display,display,My son has a display set up in his room with his favorite mini-figs.,0.4588,Positive,1,Toys_and_Games,B07GXYXFYX
+5411,Build Quality,build,The printable assembly instructions that you get from the littleBits web site include a link to another bubble bot that you can build from LEGO bricks and some of the parts from this kit.,0.0,Neutral,1,Toys_and_Games,B07B4QDZ43
+5423,Display,display,they are sectioned off to their own display shelf.,0.0,Neutral,1,Toys_and_Games,B079KKQ21P
+5423,Build Quality,build,This build was no different. | In the past we have taken days to finish Mega Construx build with this many pieces,-0.148,Negative,2,Toys_and_Games,B079KKQ21P
+5430,Price,good price,Good price too.,0.4404,Positive,1,Toys_and_Games,B08J4GMVVY
+5437,Design,cute design,"Super cute design, and perfect size for adults!",0.8977,Positive,1,Toys_and_Games,B000OV0X4S
+5439,Build Quality,build,Build quality generally fine for the scope,0.2023,Positive,1,Toys_and_Games,B000N5LTZ2
+5439,Charging,charging,"Every time charging, after several seconds, the charging red light turns off automatically.",0.0,Neutral,1,Toys_and_Games,B000N5LTZ2
+5440,Price,current price,The current price of $24.99 is on the high side of competitively priced for this.,0.0,Neutral,1,Toys_and_Games,B0B1Q2V9D6
+5448,Display,screen,"By tapping the screen, you get white dots of ""snow"", and the scene changes to a winter scene.",0.0,Neutral,1,Toys_and_Games,B007ADIBXS
+5449,Price,reasonable price,"When this one was finally on sale for a reasonable price, I bought it.",0.0,Neutral,1,Toys_and_Games,1933318430
+5453,Delivery,fast shipping | shipping,Fast shipping,0.0,Neutral,2,Toys_and_Games,B00UON2OLQ
+5460,Build Quality,build,"they are getting older (21 & 18), I have found that Legos are a great to build with their younger cousins (9 & 11). | It pretty much took the two of them all day to build this from start to finish. | There is a lot to build, so they mostly ""divided and conquered"".",0.3729,Positive,3,Toys_and_Games,B07QSCLHHK
+5460,Display,display,They tried to transfer the finished set to my son's bedroom so he could display it,0.0,Neutral,1,Toys_and_Games,B07QSCLHHK
+5470,Price,better price,These are exactly like Lego with better price.,0.6597,Positive,1,Toys_and_Games,B017YHIOFO
+5487,Display,display,"When the items are assembled, kids can then display their work of art on a desktop or other flat surface, for all to see.",0.0,Neutral,1,Toys_and_Games,B0833QFCL3
+5501,Delivery,quick delivery,"Quick delivery, fixed the issue!",0.0,Neutral,1,Appliances,B082W3Z9YK
+5508,Price,price right,Refunded purchase price right away.,0.0,Neutral,1,Appliances,B085C6C7WH
+5522,Price,good price,Good price for coffee filters.,0.4404,Positive,1,Appliances,B003AXVADA
+5557,Noise,noise,They stopped the loud screeching noise that was coming from our dryer since the old ones were away.,-0.2263,Negative,1,Appliances,B07PJTSTWV
+5557,Delivery,shipping,They were half the price with free prime shipping vs the online parts store!,0.5562,Positive,1,Appliances,B07PJTSTWV
+5559,Display,screen,Like that the bottom is screen like the sides.,0.6124,Positive,1,Appliances,B07RNJY499
+5578,Noise,noise | white noise,"it is noisy, it's more of a white noise than anything else.",-0.1779,Negative,2,Appliances,B08R58Z27X
+5580,Display,display,It's easy to adjust the temperature with the digital display.,0.4404,Positive,1,Appliances,B08JNS4F9Z
+5583,Display,screen,"When doing that, that sometimes dislodges the little filter screen.",0.0,Neutral,1,Appliances,B07SHKBXP5
+5601,Delivery,shipping,"The fact that the seller does not pay for return shipping makes me to believe they do not back up their product (our local post office told us that | the package is super light--which would normally qualify for 1st class shipping--this item's oversized packaging requires it be returned via Priority shipping, costing nearly $11).",0.3378,Positive,2,Appliances,B07Z2RX4MR
+5633,Price,better price,I get a far better price from Amazon on these and they work lots better than the brand names I was buying at Walmart pre Covid19.,0.7579,Positive,1,Appliances,B0BWCL9WCH
+5637,Price,good price,Good price and seems to do the job except it leaves behind a slightly metallic taste to the water.,0.4404,Positive,1,Appliances,B0BVFV4JD7
+5642,Build Quality,build,"It’s obvious when my builder build my home that He made the space for my stove too wide, as I didn’t want the build-ins.",0.0772,Positive,1,Appliances,B0C4KDX5LZ
+5643,Noise,noise,"And Those made noise, and the paint would rub off, and I had to paint them a few more times.",0.0,Neutral,1,Appliances,B09LM3ZW5N
+5645,Price,good price,Good price,0.4404,Positive,1,Appliances,B06Y24QGGB
+5655,Display,display | screen,"This VICKS HEALTHCHECK HUMIDITY AND TEMPERATURE MONITOR is a simple device that only does two things--display temperature (F. | Beneath the display screen is a printed ""key"" that explains the ranges of relative humidity: 0% to 30% is too dry (dry eyes, nose & throat); 30% to 50% is the comfort zone (healthy breathing); and 50% to 85% is too humid for everyday (best for coughs & colds). | Out of the box, the monitor took a few hours to display the correct room temperature | More importantly, the relative humidity display is totally consistent with the automatic humidity settings on my new whole-room humidifier.",0.4183,Positive,5,Appliances,B0000TN7NS
+5670,Price,great price,And it was a great price vs.,0.6249,Positive,1,Appliances,B08FDD8GZN
+5677,Price,current price,There are 40 #4 cone coffee filters in this package for the current price of $7.,0.0,Neutral,1,Appliances,B08F9VXZBM
+5688,Display,display,"Once shut these will store in whatever method you usually use- box, basket, display rack etc.",0.0,Neutral,1,Appliances,B09W3YPC6N
+5697,Price,pricing,we will keep using them as long as they are offering lower pricing.,-0.296,Negative,1,Appliances,B0C6XG2JSG
+5701,Display,glass screen | new screen | screen | screen protector,The YouTube video helped a ton with installing the new screen. | Highly recommend using a how to video when replacing your screen. | I did use additional tools from my home to successfully installed a new screen. | The glass Screen for the iPhone was beautiful and worked great. | The screen protector that was additional came cracked (Not a big deal as it was extra in my eyes). | So yes I modified the screen and instructions | My screen replacement was very successful and I’m very happy with how it turned out.,0.3991,Positive,11,Cell_Phones_and_Accessories,B0BBGGC8F2
+5704,Delivery,fast shipping | shipping,Fast shipping was great!,0.6588,Positive,2,Cell_Phones_and_Accessories,B0BX2GG16C
+5705,Delivery,fast shipping | shipping,Fast shipping & east to install!,0.0,Neutral,2,Cell_Phones_and_Accessories,B09DCT39P2
+5718,Display,glass screen | screen,Pull the tab off and lay the glass screen on the phone. | Took ten minutes and I have no bubbles or dust under the screen from what I can see.,-0.0987,Negative,3,Cell_Phones_and_Accessories,B00UH8KUMS
+5722,Charging,charging,Fast charging,0.0,Neutral,1,Cell_Phones_and_Accessories,B085HFJCKW
+5734,Display,screen,"Screen is small and phone is slow, laggy and won't charge",0.0,Neutral,1,Cell_Phones_and_Accessories,B07WLLLTNZ
+5735,Display,screen,Nice phone with decent sized screen.,0.4215,Positive,1,Cell_Phones_and_Accessories,B08J4JYD47
+5736,Price,great price,Great price and arrived quickly.,0.6249,Positive,1,Cell_Phones_and_Accessories,B07TJ2H9JB
+5746,Delivery,quick delivery,"Quick delivery, outstanding quality and looks fantastic!!",0.8475,Positive,1,Cell_Phones_and_Accessories,B07BYPFBJ5
+5749,Display,screen,"Doesn't cover the entire screen, does its job of being a reflective surface",0.0,Neutral,1,Cell_Phones_and_Accessories,B00O2HJNJG
+5752,Display,screen,"Wished the front part extended above the screen of my phone, so I wouldn't have to worry about scratches.",0.3412,Positive,1,Cell_Phones_and_Accessories,B00KKRRT0C
+5774,Display,screen | screen protector,The screen protector is complicated to put on,0.0,Neutral,2,Cell_Phones_and_Accessories,B0BST1WHNG
+5789,Display,screen,playing a game tapping on the screen.,0.2023,Positive,1,Cell_Phones_and_Accessories,B09TZQDTLQ
+5790,Display,screen | touch screen,Works well with fingerprint reader and touch screen. | Also the first set I got didn't stick to the screen and just popped off like the glue was old.,0.3025,Positive,3,Cell_Phones_and_Accessories,B0BC1R1LLF
+5795,Display,screen | touch screen,"Once it was on the phone, the touch screen didn’t work properly. | It would take multiple “.touches “ to get the screen to recognize the “touch”.",0.0,Neutral,3,Cell_Phones_and_Accessories,B0B7N6BZ2G
+5803,Delivery,shipping,Quick shipping!,0.0,Neutral,1,Cell_Phones_and_Accessories,B08VHWV56Q
+5803,Display,screen,One to clean the screen and one to dry it.,0.4019,Positive,1,Cell_Phones_and_Accessories,B08VHWV56Q
+5805,Display,screen | screen protector,Good screen protector.,0.4404,Positive,2,Cell_Phones_and_Accessories,B07FM7YVS3
+5808,Display,screen | screen protectors | touch screen,The price was also great for two screen protectors. | Touch screen works great with this and so far it seems durable protectong the screen.,0.6249,Positive,4,Cell_Phones_and_Accessories,B0BST1WHNG
+5812,Display,screen,"I've had this for a year now and it's saved my screen from lots of bumps, hits, and scratches.",0.4215,Positive,1,Cell_Phones_and_Accessories,B016CDCAQA
+5813,Camera,camera,even the word boys is cut out to ensure room for the camera.,0.128,Positive,1,Cell_Phones_and_Accessories,B091C162PV
+5815,Build Quality,durability,I haven't had this long enough to comment on durability.,0.0,Neutral,1,Cell_Phones_and_Accessories,B087JM5JK7
+5823,Display,screen | screen protector,"SCREEN PROTECTOR ISN'T GOOD, CASE IS OK",-0.0531,Negative,2,Cell_Phones_and_Accessories,B06XXR99Q6
+5828,Design,cute design,cute design.,0.4588,Positive,1,Cell_Phones_and_Accessories,B08VRXBPM9
+5832,Charging,charging,Highly recommend for anyone looking for a charging station.,0.4201,Positive,1,Cell_Phones_and_Accessories,B0B3RKHQ5X
+5834,Battery,battery life,"I have a relatively new iPhone XR, and the battery life is far superior to my old iPhone 5S, it still will wear down, especially if I am using the video feature when I am out and about.",0.5423,Positive,1,Cell_Phones_and_Accessories,B07KWX2MHJ
+5835,Battery,battery pack,This is a great extended battery pack.,0.6249,Positive,1,Cell_Phones_and_Accessories,B07PFMJ3XG
+5838,Design,unique design,This is kind of a unique design and I now know which ones I will need going forward.,0.0,Neutral,1,Cell_Phones_and_Accessories,B00L47Q4HG
+5838,Audio,sound quality,And the name Panasonic assures sound quality as well.,0.5267,Positive,1,Cell_Phones_and_Accessories,B00L47Q4HG
+5845,Build Quality,durability,I like the durability and the stand.,0.3612,Positive,1,Cell_Phones_and_Accessories,B098QD9V45
+5852,Display,screen | screen protector,Scratch 1 Screen Protector. | I let the screen protector cure from 1PM to 0600 next day.,0.0,Neutral,4,Cell_Phones_and_Accessories,B07H36MNN1
+5857,Display,screen | screen protector,"Followed directions, even cleaned it screen with my Glass cleaner (new) rag. | I have updated the rating based on the assistance and what seems like a bit more improved screen protector. | The shower was running to put some humidity in the air, I used rubbing alcohol after the screen cleaner and we vacuumed the room prior.",0.4434,Positive,4,Cell_Phones_and_Accessories,B074YXH9WX
+5858,Build Quality,build,thin build which helps retain the mini’s profile.,0.3818,Positive,1,Cell_Phones_and_Accessories,B0BJ17N1C5
+5859,Display,screen,"Great privacy screen, accurate cut and very easy to install.",0.7346,Positive,1,Cell_Phones_and_Accessories,B07X8LK9WZ
+5875,Display,screen,ive never cracked a screen before ..,0.0,Neutral,1,Cell_Phones_and_Accessories,B01EBHQJH0
+5876,Display,screen,ive been using cell phones for yearsssssssssssssssss and NEVER once broke a screen and im disappointed that this was no better (bubble wise and lint wise) than the cheaper ones .....,0.4635,Positive,1,Cell_Phones_and_Accessories,B01EBI0LQY
+5885,Display,new screen | screen,Ive had it on my phone 1 day & now I've got to spend $100 for a new screen. | My daughter dropped my phone & my screen cracked in 3 places.,0.0,Neutral,3,Cell_Phones_and_Accessories,B07BFPKTYG
+5891,Battery,battery pack,Will couple this will a battery pack. | It will also work good to strap it to top of his backpack and get a longer cable to place battery pack inside the top pocket of his pack to be able to take advantage of the sunny spots on the trail.,0.4259,Positive,2,Cell_Phones_and_Accessories,B012YZXMZS
+5892,Display,screen | screen protector | screen protectors | touch screen,Skinomi is my go to for screen protectors. | they provide amazing coverage/protection & your phone still remains fully functional when using touch screen (especially with fingerprint touch). | I will always recommend Skinomi to anyone looking for a great quality screen protector.,0.4503,Positive,6,Cell_Phones_and_Accessories,B09SGVDM8Q
+5895,Charging,charging,Fits the phone like a glove & doesn't prohibit wireless charging.,0.3612,Positive,1,Cell_Phones_and_Accessories,B00PG7ITIC
+5897,Display,screen | screen protector | screen protectors,I have tried so many screen protectors in my life | This screen protector is easy to apply & from what I can tell is very durable.,0.2202,Positive,4,Cell_Phones_and_Accessories,B00NAJ07QU
+5900,Delivery,shipping,Idk if they were damaged in shipping or what,-0.5106,Negative,1,Electronics,B07N69T6TM
+5904,Charging,charging,It doesn’t come with a charging base,0.0,Neutral,1,Electronics,B07CML419K
+5912,Audio,sound quality,first is sound quality.,0.0,Neutral,1,Electronics,B0047T79VS
+5924,Camera,camera,I am not sure how much protection this provides - certainly less than a camera bag -,0.1124,Positive,1,Electronics,B08P3VMW76
+5931,Audio,sound quality,Sound quality of my dt 990 much improved compared to just hooking up to my phone.,0.4767,Positive,1,Electronics,B08932J7NC
+5943,Charging,charging,Fast charging,0.0,Neutral,1,Electronics,B08BRJ98H3
+5951,Audio,great sound quality | sound quality,Great sound quality.,0.6249,Positive,2,Electronics,B09HDZ8FQY
+5955,Display,screen,No ceiling or wall mounting hardware included for the screen.,-0.296,Negative,1,Electronics,B00852JEPW
+5964,Charging,charging,The charging light is visible as there is an opening for it built into the case so you can see when it is light up red or green and the charging port is accessible so you don’t have to remove them to charge them.,0.0,Neutral,1,Electronics,B09DSSQ52Q
+5964,Price,great price,Great quality for a great price.,0.8481,Positive,1,Electronics,B09DSSQ52Q
+5967,Display,screen,The projection screen itself is not wrinkle free and the stand is super flimsy. | I'm just going to end up using some heavy duty velcro strips to hang the screen without the stand.,0.1477,Positive,2,Electronics,B07TPLH5YK
+5969,Display,screen,I love my new larger screen Kindle.,0.6369,Positive,1,Electronics,B00VKIY9RG
+5983,Display,screen,just screen is a little dark.,0.0,Neutral,1,Electronics,B083Z3QCY6
+6000,Camera,camera,the camera was faulty: had to return item :(,-0.6369,Negative,1,Electronics,B01MZ45YUU
+6001,Camera,camera,Great camera!,0.6588,Positive,1,Electronics,B074V4CWFD
+6007,Price,price wasn,begain to loose their continuity: I read upom the TP-LINK Router and liked the specs and the price wasn't bad either: connected the first time and have not expirienced any problems even when we lost power...,0.5119,Positive,1,Electronics,B002WBX7TQ
+6010,Display,screen,"sometimes in my room I watch movies on my computer: this adapter allows me to watch on a bigger screen: since the tv I'm using is an older model, this adapter is perfect: clear picture",0.743,Positive,1,Electronics,B0092TGP4A
+6013,Display,screen | screen tv,used this cable to connect office wide screen tv to my computer.,0.0,Neutral,2,Electronics,B07BYZBG2X
+6016,Delivery,shipping,NO DAMAGE IN SHIPPING AND ARIVED WITH IN THE TIME SPECIFICED.,0.3875,Positive,1,Electronics,B003UT2C4U
+6020,Price,best price,This is exactly what we needed for our new Arlo Cameras and the best price!,0.6696,Positive,1,Electronics,B071CMGRLL
+6031,Audio,better sound quality | sound quality,Good picture and better sound quality than I expected.,0.7003,Positive,2,Electronics,B0945WPX5W
+6034,Audio,better sound quality | sound quality | speaker,This is a great little speaker. | There are more expensive speakers available that have better sound quality -,0.5019,Positive,3,Electronics,B0B3T4JWN9
+6034,Battery,battery life,Very good battery life as well.,0.6478,Positive,1,Electronics,B0B3T4JWN9
+6036,Audio,speaker,Easy to use - great battery life - pretty good sound for such a small speaker!,0.9245,Positive,1,Electronics,B0935ZDCYD
+6036,Battery,battery life,Easy to use - great battery life - pretty good sound for such a small speaker!,0.9245,Positive,1,Electronics,B0935ZDCYD
+6037,Display,display,Really fast and has a crisp/clear display,0.0,Neutral,1,Electronics,B075LX7S6B
+6043,Camera,camera,I don’t want this camera if I can’t get more than 12 seconds of video.,0.0772,Positive,1,Electronics,B09V28P31X
+6050,Audio,sound quality,Easy to use good sound quality nice and small perfect For the deck,0.9062,Positive,1,Electronics,B0BW4PFM58
+6053,Audio,audio,do discernable lag in spite of 30' length good audio and video quality,-0.4404,Negative,1,Electronics,B08N51H3LB
+6058,Charging,charging,We are continuing to use it at our charging station.,0.0,Neutral,1,Electronics,B0BRKGSJKH
+6063,Camera,camera,"not for the camera I got it for, it's too big.",0.0,Neutral,1,Electronics,B00IYM0Y2A
+6078,Price,best price,Best price drive and it's FAST.,0.6369,Positive,1,Electronics,B09KM3BZSS
+6079,Price,price wasn,This would be ok if the price wasn't so high and it wasn't advertised as having it.,0.296,Positive,1,Electronics,B0992TJFM3
+6080,Audio,speaker,I have 2 JBL and an LG portable Bluetooth speaker and this was too large for any of them.,0.0,Neutral,1,Electronics,B07ZWCTNJH
+6081,Audio,audio | home audio | speaker,"I have an LG SK9Y and I ran the speaker level inputs from the stock subwoofer out of that and into one channel of this device, then ran a short Shielded RCA to the LFE input on the Klipsch 12"" 450 watt home audio subwoofer and it works wonderfully.",0.5994,Positive,3,Electronics,B07VKFSLKN
+6082,Audio,audio | home audio | speaker,this is the first home audio product I have owned of theirs and I am super happy. | I removed the speaker cables and fed them into a Low level line converter and that runs to the LFE input on the subwoofer. | I would recommend this sub for any home audio system.,0.4188,Positive,5,Electronics,B00MJ1YR8Y
+6102,Display,screen,I like that it’s loud enough that if my pups are outside & I am in my living room or just outside on my patio with them & my screen door is open then they & often I can still hear it.,0.3612,Positive,1,Home_and_Kitchen,B08CSZDXZY
+6119,Display,screen,The mesh screen is perfect for dangle earrings.,0.5719,Positive,1,Home_and_Kitchen,B00SI2PUXE
+6126,Price,good price,Good price.,0.4404,Positive,1,Home_and_Kitchen,B01AJKV5U4
+6137,Delivery,fast shipping | shipping,Fast shipping!,0.0,Neutral,2,Home_and_Kitchen,B08KVN4NS3
+6138,Delivery,fast shipping | shipping,"Super FAST shipping too, came 2 days earlier than expected.",0.5994,Positive,2,Home_and_Kitchen,B08F4JRTFR
+6175,Build Quality,build,"The build seems very sturdy and high quality, I would buy this again or recommend it.",0.3612,Positive,1,Home_and_Kitchen,B082WN2KVM
+6177,Design,poor design,Poor design.,-0.4767,Negative,1,Home_and_Kitchen,B013R3Q7B2
+6213,Design,poor design,Poor design.,-0.4767,Negative,1,Home_and_Kitchen,B0816M5966
+6239,Design,appearance,The appearance is both stealth and rich.,0.5106,Positive,1,Home_and_Kitchen,B01B5CIBES
+6245,Battery,battery life,"Battery life is great and it's really light, which is important as she's very weak right now.",0.4033,Positive,1,Home_and_Kitchen,B07Q4VP27M
+6250,Price,low price,Cute and well worth the very low price.,0.5584,Positive,1,Home_and_Kitchen,B09RQJC2JQ
+6254,Delivery,shipping,It would packed well and obviously didn’t happen during shipping.,0.2732,Positive,1,Home_and_Kitchen,B08XZ5VGTP
+6271,Price,great price,They were at a great price and I see why.,0.6249,Positive,1,Home_and_Kitchen,B087NBDBSK
+6280,Delivery,shipping,sturdy enough that they’ll survive shipping.,0.0,Neutral,1,Home_and_Kitchen,B0859YKH6N
+6281,Price,good price,Def a good product at a good price!!,0.7494,Positive,1,Home_and_Kitchen,B09KSBSXV7
+6284,Delivery,shipping,"They were packaged beyond well, lots of styrofoam to soften the blows of shipping and the corners were doubly protected.",0.6124,Positive,1,Home_and_Kitchen,B07KGMVC9Z
+6284,Price,excellent price,Excellent quality for an excellent price!,0.8268,Positive,1,Home_and_Kitchen,B07KGMVC9Z
+6289,Price,excellent price,"Excellent rug for an excellent price, highly suggest!",0.8268,Positive,1,Home_and_Kitchen,B0CB9K7LBB
