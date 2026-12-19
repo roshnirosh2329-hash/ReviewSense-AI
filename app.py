@@ -8,7 +8,6 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 import streamlit.components.v1 as components
-
 from modules.aira_background import submit_answer, get_answer_status
 
 st.set_page_config(
@@ -1547,7 +1546,7 @@ elif page == "AI Product Assistant":
             st.info(
                 "AIRA did not find product results. "
                 "Try asking with the exact product names."
-            )
+    )
 
     # Processing status
     if st.session_state.aira_task is not None:
