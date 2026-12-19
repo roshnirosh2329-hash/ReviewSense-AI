@@ -1,203 +1,35 @@
 """
 AIRA Background Processing
-ReviewSense AI
+Runs customer questions in a background thread.
 
-Save this file as:
-modules/aira_background.py
+Response types:
+- shopping
+- comparison
+- reviews
+- brand
+- general
 """
 
 from concurrent.futures import ThreadPoolExecutor
 from uuid import uuid4
-import importlib
-import inspect
-import traceback
+import logging
+
+logger = logging.getLogger(__name__)
+
+_EXECUTOR = ThreadPoolExecutor(
+    max_workers=3,
+    thread_name_prefix="aira-worker"
+)
 
 
-# Run AI requests in the background
-_executor = ThreadPoolExecutor(max_workers=3)
+def _as_text(value, fallback="AIRA could not prepare an answer."):
+    if isinstance(value, str):
+        return value
 
-# Keep track of submitted tasks
-_tasks = {}
+    if isinstance(value, dict):
+        return str(value.get("answer") or fallback)
 
-
-def _import_module(module_names):
-    """Import the first available module."""
-    for module_name in module_names:
-        try:
-            return importlib.import_module(module_name)
-        except ImportError:
-            continue
-    return None
-
-
-def _call_supported(function, **kwargs):
-    """Call a function using only arguments it supports."""
-    try:
-        signature = inspect.signature(function)
-
-        if any(
-            p.kind == inspect.Parameter.VAR_KEYWORD
-            for p in signature.parameters.values()
-        ):
-            return function(**kwargs)
-
-        accepted = {
-            key: value
-            for key, value in kwargs.items()
-            if key in signature.parameters
-        }
-
-        return function(**accepted)
-
-    except (TypeError, ValueError):
-        return function(**kwargs)
-
-
-def _detect_question_type(question, language="English"):
-    """Identify the type of question."""
-
-    router = _import_module([
-        "modules.aira_intent_router",
-        "aira_intent_router",
-    ])
-
-    if router:
-        for function_name in [
-            "route_aira_question",
-            "detect_question_type",
-            "classify_question",
-        ]:
-            function = getattr(router, function_name, None)
-
-            if callable(function):
-                try:
-                    result = _call_supported(
-                        function,
-                        question=question,
-                        query=question,
-                        language=language,
-                    )
-
-                    if isinstance(result, dict):
-                        return result
-
-                    if isinstance(result, str):
-                        return {"response_type": result}
-
-                except Exception:
-                    pass
-
-    # Basic fallback routing
-    text = question.lower()
-
-    comparison_words = [
-        "compare", "comparison", "versus", "vs",
-        "difference between", "which is better",
-    ]
-
-    review_words = [
-        "review", "customer feedback", "sentiment",
-        "pros and cons", "positive", "negative",
-        "battery life", "quality", "performance",
-    ]
-
-    shopping_words = [
-        "buy", "price", "product", "recommend",
-        "best phone", "best laptop", "search",
-        "suggest", "shopping",
-    ]
-
-    if any(word in text for word in comparison_words):
-        response_type = "comparison"
-    elif any(word in text for word in review_words):
-        response_type = "reviews"
-    elif any(word in text for word in shopping_words):
-        response_type = "shopping"
-    else:
-        response_type = "general"
-
-    return {
-        "response_type": response_type,
-        "query": question,
-        "dashboard_title": "AIRA Intelligence",
-    }
-
-
-def _run_product_pipeline(question, language="English"):
-    """Try the available product intelligence modules."""
-
-    module = _import_module([
-        "modules.universal_product_intelligence",
-        "universal_product_intelligence",
-        "modules.universal_product_pipeline",
-        "universal_product_pipeline",
-    ])
-
-    if module is None:
-        return None
-
-    function_names = [
-        "run_universal_product_pipeline",
-        "run_product_intelligence",
-        "search_products_india",
-        "get_product_recommendations",
-    ]
-
-    for function_name in function_names:
-        function = getattr(module, function_name, None)
-
-        if not callable(function):
-            continue
-
-        try:
-            result = _call_supported(
-                function,
-                question=question,
-                query=question,
-                language=language,
-                max_results=8,
-            )
-
-            if isinstance(result, dict):
-                return result
-
-            if isinstance(result, list):
-                return {"products": result}
-
-        except Exception:
-            traceback.print_exc()
-
-    return None
-
-
-def _run_review_assistant(
-    question,
-    language="English",
-    category="All",
-    product_id="All",
-):
-    """Use the existing product review assistant."""
-
-    module = _import_module([
-        "modules.product_review_assistant",
-        "product_review_assistant",
-    ])
-
-    if module is None:
-        return None
-
-    function = getattr(module, "generate_answer", None)
-
-    if not callable(function):
-        return None
-
-    return _call_supported(
-        function,
-        question=question,
-        category=category,
-        product_id=product_id,
-        language=language,
-    )
+    return str(value) if value is not None else fallback
 
 
 def _run_answer(
@@ -205,126 +37,151 @@ def _run_answer(
     language="English",
     category="All",
     product_id="All",
+    previous_context=None,
 ):
-    """Main AIRA answer-processing function."""
-
     question = str(question or "").strip()
+    previous_context = previous_context or {}
 
     if not question:
         return {
             "status": "error",
-            "answer": "Please enter or speak a question.",
+            "response_type": "general",
+            "answer": "Please enter a question.",
             "products": [],
         }
 
     try:
-        routing = _detect_question_type(question, language)
+        # Identify the user's intent.
+        from modules.aira_intent_router import route_aira_question
 
-        response_type = routing.get(
-            "response_type", "general"
+        route = route_aira_question(
+            question=question,
+            language=language,
+            previous_context=previous_context,
         )
 
-        products = []
-        result = None
+        if not isinstance(route, dict):
+            route = {}
 
-        # Shopping and comparison questions
-        if response_type in [
-            "shopping",
-            "comparison",
-            "brand",
-            "product",
-        ]:
-            result = _run_product_pipeline(
-                question,
-                language,
+        response_type = route.get("response_type", "general")
+        processed_question = route.get("query") or question
+
+        # Product discovery and comparison.
+        if response_type in ("shopping", "comparison", "brand"):
+
+            from modules.universal_product_pipeline import (
+                run_universal_product_pipeline,
             )
 
-            if isinstance(result, dict):
-                products = result.get(
-                    "products",
-                    result.get("results", []),
-                ) or []
-
-        # Review/general answer fallback
-        if result is None or not isinstance(result, dict):
-            result = _run_review_assistant(
-                question=question,
+            result = run_universal_product_pipeline(
+                question=processed_question,
                 language=language,
-                category=category,
-                product_id=product_id,
+                max_results=8,
             )
 
-        # No compatible backend found
-        if result is None:
+            if not isinstance(result, dict):
+                result = {
+                    "status": "error",
+                    "answer": _as_text(result),
+                    "products": [],
+                }
+
+            products = result.get("products", [])
+
+            if not isinstance(products, list):
+                products = []
+
+            comparison = result.get("comparison")
+
+            if response_type == "comparison" and len(products) < 2:
+                answer = (
+                    "I couldn't find at least two product listings "
+                    "to compare. Please try the product names again."
+                )
+                result_status = (
+                    "no_results" if not products
+                    else "insufficient_products"
+                )
+            else:
+                answer = _as_text(result.get("answer"))
+                result_status = result.get("status", "success")
+
             return {
-                "status": "error",
+                "status": result_status,
                 "response_type": response_type,
-                "answer": (
-                    "AIRA could not connect to its answer engine. "
-                    "Please check your backend module files."
-                ),
-                "products": [],
+                "dashboard_title": route.get("dashboard_title", ""),
+                "answer": answer,
+                "query": processed_question,
+                "language": language,
+                "products": products,
+                "result_count": len(products),
+                "shopping_mode": bool(products),
+                "comparison": comparison,
+                "comparison_requested": response_type == "comparison",
+                "evidence": result.get("evidence", []),
+                "specifications": result.get("specifications", []),
+                "search": result.get("search", {}),
+                "context": {
+                    "response_type": response_type,
+                    "query": processed_question,
+                    "products": products,
+                },
             }
 
-        # Normalize the response
-        if isinstance(result, str):
-            answer = result
-            result_data = {}
-        elif isinstance(result, dict):
-            result_data = result
+        # Customer review and general-answer processing.
+        from modules.product_review_assistant import generate_answer
 
-            answer = (
-                result.get("answer")
-                or result.get("response")
-                or result.get("summary")
-                or result.get("message")
-                or "AIRA has completed your request."
-            )
+        answer_result = generate_answer(
+            question=processed_question,
+            category=category,
+            product_id=product_id,
+            language=language,
+        )
 
-            products = result.get(
-                "products",
-                result.get("results", products),
-            ) or []
+        if isinstance(answer_result, dict):
+            answer = _as_text(answer_result.get("answer"))
+            products = answer_result.get("products", [])
+            result_status = answer_result.get("status", "success")
         else:
-            answer = str(result)
-            result_data = {}
+            answer = _as_text(answer_result)
+            products = []
+            result_status = "success"
+
+        if not isinstance(products, list):
+            products = []
 
         return {
-            **result_data,
-            "status": "success",
+            "status": result_status,
             "response_type": response_type,
-            "dashboard_title": routing.get(
-                "dashboard_title",
-                "AIRA Intelligence",
-            ),
-            "answer": str(answer),
+            "dashboard_title": route.get("dashboard_title", ""),
+            "answer": answer,
+            "query": processed_question,
+            "language": language,
             "products": products,
             "result_count": len(products),
-            "shopping_mode": (
-                response_type in [
-                    "shopping",
-                    "comparison",
-                    "brand",
-                    "product",
-                ]
-            ),
-            "comparison": result_data.get(
-                "comparison",
-                {},
-            ),
-            "language": language,
+            "shopping_mode": False,
+            "comparison": None,
+            "context": {
+                "response_type": response_type,
+                "query": processed_question,
+                "products": [],
+            },
         }
 
     except Exception as error:
-        traceback.print_exc()
+        logger.exception("AIRA background answer failed")
 
         return {
             "status": "error",
+            "response_type": "general",
             "answer": (
-                "AIRA encountered an error while processing "
-                "your question: " + str(error)
+                "AIRA could not complete your request. "
+                "Please try again."
             ),
+            "error": str(error),
             "products": [],
+            "result_count": 0,
+            "shopping_mode": False,
         }
 
 
@@ -333,82 +190,78 @@ def submit_answer(
     language="English",
     category="All",
     product_id="All",
+    previous_context=None,
 ):
-    """
-    Submit a question without blocking the Streamlit interface.
+    """Submit an AIRA task and return its ID and Future."""
 
-    Returns:
-        task_id, future
-    """
+    question = str(question or "").strip()
+
+    if not question:
+        raise ValueError("Question cannot be empty.")
 
     task_id = str(uuid4())
 
-    future = _executor.submit(
+    future = _EXECUTOR.submit(
         _run_answer,
         question,
         language,
         category,
         product_id,
+        previous_context,
     )
 
-    _tasks[task_id] = future
-
-    return task_id, future
+    return {
+        "task_id": task_id,
+        "future": future,
+    }
 
 
 def get_answer_status(task):
-    """
-    Check whether an answer has completed.
+    """Check whether an AIRA background task has completed."""
 
-    Accepts either the Future returned by submit_answer()
-    or the task ID.
-    """
+    if task is None:
+        return {
+            "status": "not_started",
+            "answer": None,
+        }
+
+    if isinstance(task, dict):
+        future = task.get("future")
+    else:
+        future = task
+
+    if future is None or not hasattr(future, "done"):
+        return {
+            "status": "error",
+            "answer": {
+                "status": "error",
+                "answer": "Invalid AIRA background task.",
+                "products": [],
+            },
+        }
+
+    if not future.done():
+        return {
+            "status": "processing",
+            "answer": None,
+        }
 
     try:
-        if isinstance(task, str):
-            future = _tasks.get(task)
-        else:
-            future = task
-
-        if future is None:
-            return {
-                "status": "error",
-                "answer": "AIRA task was not found.",
-                "products": [],
-            }
-
-        if not future.done():
-            return {
-                "status": "processing",
-                "answer": "",
-                "products": [],
-            }
-
-        result = future.result()
-
-        if not isinstance(result, dict):
-            result = {
-                "status": "success",
-                "answer": str(result),
-                "products": [],
-            }
-
-        if result.get("status") == "error":
-            return {
-                **result,
-                "status": "error",
-            }
-
         return {
-            **result,
             "status": "completed",
+            "answer": future.result(),
         }
 
     except Exception as error:
-        traceback.print_exc()
+        logger.exception("Could not retrieve AIRA result")
 
         return {
             "status": "error",
-            "answer": "AIRA processing failed: " + str(error),
-            "products": [],
+            "answer": {
+                "status": "error",
+                "response_type": "general",
+                "answer": "AIRA encountered an unexpected error.",
+                "error": str(error),
+                "products": [],
+            },
         }
