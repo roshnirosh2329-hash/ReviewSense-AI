@@ -1,13 +1,7 @@
 """
 AIRA Background Processing
-Runs customer questions in a background thread.
-
-Response types:
-- shopping
-- comparison
-- reviews
-- brand
-- general
+Runs customer questions in the background.
+Project files are located in the repository root.
 """
 
 from concurrent.futures import ThreadPoolExecutor
@@ -25,10 +19,8 @@ _EXECUTOR = ThreadPoolExecutor(
 def _as_text(value, fallback="AIRA could not prepare an answer."):
     if isinstance(value, str):
         return value
-
     if isinstance(value, dict):
         return str(value.get("answer") or fallback)
-
     return str(value) if value is not None else fallback
 
 
@@ -51,8 +43,8 @@ def _run_answer(
         }
 
     try:
-        # Identify the user's intent.
-        from modules.aira_intent_router import route_aira_question
+        # Import directly from the repository root.
+        from aira_intent_router import route_aira_question
 
         route = route_aira_question(
             question=question,
@@ -66,11 +58,9 @@ def _run_answer(
         response_type = route.get("response_type", "general")
         processed_question = route.get("query") or question
 
-        # Product discovery and comparison.
         if response_type in ("shopping", "comparison", "brand"):
-
-            from modules.universal_product_pipeline import (
-                run_universal_product_pipeline,
+            from universal_product_pipeline import (
+                run_universal_product_pipeline
             )
 
             result = run_universal_product_pipeline(
@@ -87,27 +77,24 @@ def _run_answer(
                 }
 
             products = result.get("products", [])
-
             if not isinstance(products, list):
                 products = []
 
-            comparison = result.get("comparison")
-
             if response_type == "comparison" and len(products) < 2:
                 answer = (
-                    "I couldn't find at least two product listings "
-                    "to compare. Please try the product names again."
+                    "I couldn't find at least two products to compare. "
+                    "Please try the product names again."
                 )
-                result_status = (
+                status = (
                     "no_results" if not products
                     else "insufficient_products"
                 )
             else:
                 answer = _as_text(result.get("answer"))
-                result_status = result.get("status", "success")
+                status = result.get("status", "success")
 
             return {
-                "status": result_status,
+                "status": status,
                 "response_type": response_type,
                 "dashboard_title": route.get("dashboard_title", ""),
                 "answer": answer,
@@ -116,7 +103,7 @@ def _run_answer(
                 "products": products,
                 "result_count": len(products),
                 "shopping_mode": bool(products),
-                "comparison": comparison,
+                "comparison": result.get("comparison"),
                 "comparison_requested": response_type == "comparison",
                 "evidence": result.get("evidence", []),
                 "specifications": result.get("specifications", []),
@@ -128,8 +115,7 @@ def _run_answer(
                 },
             }
 
-        # Customer review and general-answer processing.
-        from modules.product_review_assistant import generate_answer
+        from product_review_assistant import generate_answer
 
         answer_result = generate_answer(
             question=processed_question,
@@ -141,17 +127,17 @@ def _run_answer(
         if isinstance(answer_result, dict):
             answer = _as_text(answer_result.get("answer"))
             products = answer_result.get("products", [])
-            result_status = answer_result.get("status", "success")
+            status = answer_result.get("status", "success")
         else:
             answer = _as_text(answer_result)
             products = []
-            result_status = "success"
+            status = "success"
 
         if not isinstance(products, list):
             products = []
 
         return {
-            "status": result_status,
+            "status": status,
             "response_type": response_type,
             "dashboard_title": route.get("dashboard_title", ""),
             "answer": answer,
@@ -192,8 +178,6 @@ def submit_answer(
     product_id="All",
     previous_context=None,
 ):
-    """Submit an AIRA task and return its ID and Future."""
-
     question = str(question or "").strip()
 
     if not question:
@@ -217,18 +201,13 @@ def submit_answer(
 
 
 def get_answer_status(task):
-    """Check whether an AIRA background task has completed."""
-
     if task is None:
         return {
             "status": "not_started",
             "answer": None,
         }
 
-    if isinstance(task, dict):
-        future = task.get("future")
-    else:
-        future = task
+    future = task.get("future") if isinstance(task, dict) else task
 
     if future is None or not hasattr(future, "done"):
         return {
